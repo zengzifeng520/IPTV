@@ -236,6 +236,10 @@
       post(tier === "trial" ? "order_create" : "qr_create", { tier: tier, phone: _ph }).then(function (d) {
         if (!d.ok) { body.innerHTML = '<p style="color:#f59e0b">' + esc(d.msg || "创建失败，请稍后再试") + '</p>'; box.hidden = false; return; }
         if (d.mode === "qr") {
+          // 后端下发的收款码是 /mcast/... 服务器绝对路径；本站部署在 GitHub Pages，
+          // 直接当 src 用会 404，需要补上接口源站域名。
+          var _qrSrc = d.qr || "";
+          if (_qrSrc.indexOf("/mcast/") === 0) _qrSrc = (window.MCAST_ORIGIN || "") + _qrSrc;
           body.innerHTML =
             '<p><b>套餐：' + esc(d.label) + '</b> · 订单号 <code>' + esc(d.order_id) + '</code> ' +
             '<button class="btn btn-sm" data-paycopy="' + esc(d.order_id) + '" type="button">复制订单号</button></p>' +
@@ -252,7 +256,7 @@
               : '<p style="color:#f59e0b;font-size:13px;line-height:1.75;margin:10px 0 6px">本次应付 <b>¥' + Number(d.amount).toFixed(2) + '</b>（整数金额已被其他未完成订单占用），请按此金额精确付款。</p>') +
             '<p id="payPollMsg" style="font-size:13px;color:var(--text-3)">正在自动检测到账…</p>' +
             '</div>' +
-            '<img src="' + esc(d.qr) + '" alt="支付宝收款码" style="width:150px;height:150px;border-radius:12px;background:#fff;padding:8px;box-sizing:border-box;object-fit:contain">' +
+            '<img src="' + esc(_qrSrc) + '" alt="支付宝收款码" style="width:150px;height:150px;border-radius:12px;background:#fff;padding:8px;box-sizing:border-box;object-fit:contain">' +
             '</div>' +
             '<p style="font-size:12.5px;color:var(--text-3)">付款后本页会自动开通并显示订阅链接，请勿关闭页面（10 分钟内有效）。</p>';
           var _oid = d.order_id, _n = 0;
