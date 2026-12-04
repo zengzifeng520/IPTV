@@ -468,6 +468,7 @@
 
 
 <script src="assets/js/theme.js?v=20261124G"></script>
+<script src="assets/js/api-base.js?v=20261204"></script>
 <script>
 (function () {
   "use strict";
@@ -477,8 +478,8 @@
     fetch(API + "/listticket?to=" + encodeURIComponent(href), { credentials: "same-origin" })
       .then(function (r) { return r.json(); })
       .then(function (d) {
-        if (d && d.ok && d.k) { location.href = href + "?k=" + encodeURIComponent(d.k); }
-        else { location.href = href; }
+        if (d && d.ok && d.k) { location.href = (window.MCAST_ORIGIN || "") + href + "?k=" + encodeURIComponent(d.k); }
+        else { location.href = (window.MCAST_ORIGIN || "") + href; }
       })
       .catch(function () { location.href = href; });
     return false;
@@ -516,7 +517,7 @@
         el("loginMsg").textContent = "";
         // _LISTNEXT 从源仓库被踢回登录页时，登录成功后直接回到目标页
         var _nx = new URLSearchParams(location.search).get("next");
-        if (_nx && _nx.indexOf("/mcast/") === 0) { location.href = _nx; return; }
+        if (_nx && _nx.indexOf("/mcast/") === 0) { location.href = (window.MCAST_ORIGIN || "") + _nx; return; }
         showDash();
       }).catch(function () { el("loginMsg").textContent = "网络错误"; });
   });
@@ -1085,7 +1086,7 @@
 
   /* _SUBMENU 菜单事件：复制走剪贴板，下载走 Blob（文件名带会员标识和到期日） */
   var subUser = null;
-  function subUrl(tok, fmt) { return location.origin + "/mcast/sub/" + tok + (fmt === "txt" ? ".txt" : ".m3u"); }
+  function subUrl(tok, fmt) { return (window.MCAST_ORIGIN || location.origin) + "/mcast/sub/" + tok + (fmt === "txt" ? ".txt" : ".m3u"); }
   function copyText(t) {
     if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(t);
     return new Promise(function (res, rej) {
