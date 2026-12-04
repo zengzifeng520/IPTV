@@ -1,0 +1,112 @@
+#EXTM3U
+#EXTINF:-1 group-title="📺 央视频道",CCTV1
+http://101.wifi98.com:9001/rtp/232.0.0.27:1234
+http://101.wifi98.com:9001/rtp/232.0.0.27:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV2
+http://119.114.57.68:4022/rtp/232.0.0.135:1234
+http://101.wifi98.com:9001/rtp/232.0.0.135:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV3
+http://119.114.57.68:4022/rtp/232.0.0.170:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV5
+http://119.114.57.68:4022/rtp/232.0.0.171:1234
+http://101.wifi98.com:9001/rtp/232.0.0.171:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV5+
+http://119.114.57.68:4022/rtp/232.0.0.93:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV6
+http://119.114.57.68:4022/rtp/232.0.0.172:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV8
+http://119.114.57.68:4022/rtp/232.0.0.173:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV9
+http://119.114.57.68:4022/rtp/232.0.0.137:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV12
+http://119.114.57.68:4022/rtp/232.0.0.139:1234
+#EXTINF:-1 group-title="📺 央视频道",CETV1
+http://119.114.57.68:4022/rtp/232.0.0.212:1234
+#EXTINF:-1 group-title="📺 央视频道",CETV2
+http://119.114.57.68:4022/rtp/232.0.0.238:1234
+#EXTINF:-1 group-title="📺 央视频道",CGTN西语
+http://119.114.57.68:4022/rtp/232.0.0.6:1234
+#EXTINF:-1 group-title="📡 卫视频道",重庆卫视
+http://119.114.57.68:4022/rtp/232.0.0.186:1234
+http://119.114.57.68:4022/rtp/232.0.0.186:1234
+#EXTINF:-1 group-title="📡 卫视频道",浙江卫视
+http://119.114.57.68:4022/rtp/232.0.0.123:1234
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.123:1234
+#EXTINF:-1 group-title="📡 卫视频道",东方卫视
+http://119.114.57.68:4022/rtp/232.0.0.122:1234
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.122:1234
+#EXTINF:-1 group-title="📡 卫视频道",北京卫视
+http://119.114.57.68:4022/rtp/232.0.0.117:1234
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.117:1234
+#EXTINF:-1 group-title="📡 卫视频道",天津卫视
+http://119.114.57.68:4022/rtp/232.0.0.125:1234
+#EXTINF:-1 group-title="📡 卫视频道",贵州卫视
+http://119.114.57.68:4022/rtp/232.0.0.181:1234
+#EXTINF:-1 group-title="📡 卫视频道",安徽卫视
+http://119.114.57.68:4022/rtp/232.0.0.141:1234
+#EXTINF:-1 group-title="📡 卫视频道",旅游卫视
+http://119.114.57.68:4022/rtp/232.0.0.26:1234
+#EXTINF:-1 group-title="📡 卫视频道",陕西卫视
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.35:1234
+#EXTINF:-1 group-title="📡 卫视频道",厦门卫视
+http://119.114.57.68:4022/rtp/232.0.0.160:1234
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.160:1234
+#EXTINF:-1 group-title="📡 卫视频道",吉林卫视
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.180:1234
+#EXTINF:-1 group-title="📡 卫视频道",辽宁卫视
+http://119.114.57.68:4022/rtp/232.0.0.126:1234
+http://119.114.57.68:4022/rtp/232.0.0.126:1234
+#EXTINF:-1 group-title="📡 卫视频道",广东卫视
+http://119.114.57.68:4022/rtp/232.0.0.130:1234
+#EXTINF:-1 group-title="📡 卫视频道",新疆卫视
+http://119.114.57.68:4022/rtp/232.0.0.18:1234
+#EXTINF:-1 group-title="📡 卫视频道",西藏卫视
+http://119.114.57.68:4022/rtp/232.0.0.114:1234
+#EXTINF:-1 group-title="📡 卫视频道",兵团卫视
+http://119.114.57.68:4022/rtp/232.0.0.67:1234
+#EXTINF:-1 group-title="📡 卫视频道",金鹰卡通
+http://119.114.57.68:4022/rtp/232.0.0.90:1234
+#EXTINF:-1 group-title="📡 卫视频道",山东教育卫视
+http://119.114.57.68:4022/rtp/232.0.0.169:1234
+#EXTINF:-1 group-title="🎬 4K-节目",4K欢笑剧场
+http://119.114.57.68:4022/rtp/232.0.0.98:1234
+#EXTINF:-1 group-title="🎬 4K-节目",爱上4K
+http://119.114.57.68:4022/rtp/232.0.0.187:1234
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.187:1234
+#EXTINF:-1 group-title="💠 中数传媒",第一剧场
+http://119.114.57.68:4022/rtp/232.0.0.29:1234
+#EXTINF:-1 group-title="💠 中数传媒",风云足球
+http://119.114.57.68:4022/rtp/232.0.0.52:1234
+#EXTINF:-1 group-title="💠 中数传媒",怀旧剧场
+http://119.114.57.68:4022/rtp/232.0.0.38:1234
+#EXTINF:-1 group-title="💠 中数传媒",女性时尚
+http://119.114.57.68:4022/rtp/232.0.0.51:1234
+#EXTINF:-1 group-title="💠 中数传媒",央视台球
+http://119.114.57.68:4022/rtp/232.0.0.60:1234
+#EXTINF:-1 group-title="💠 中数传媒",央视文化精品
+http://119.114.57.68:4022/rtp/232.0.0.56:1234
+#EXTINF:-1 group-title="💠 中数传媒",法治天地
+http://119.114.57.68:4022/rtp/232.0.0.134:1234
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.134:1234
+#EXTINF:-1 group-title="💠 中数传媒",金鹰纪实
+http://119.114.57.68:4022/rtp/232.0.0.163:1234
+#EXTINF:-1 group-title="💠 中数传媒",生活时尚
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.107:1234
+#EXTINF:-1 group-title="💠 中数传媒",乐游
+http://119.114.57.68:4022/rtp/232.0.0.108:1234
+#EXTINF:-1 group-title="💠 中数传媒",动漫秀场
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.128:1234
+#EXTINF:-1 group-title="🌃 上海节目",上海纪实
+http://119.114.57.68:4022/rtp/232.0.0.132:1234
+#EXTINF:-1 group-title="🌊 辽宁节目",辽宁体育
+http://119.114.57.68:4022/rtp/232.0.0.164:1234
+#EXTINF:-1 group-title="🌊 辽宁节目",辽宁公共
+http://119.114.57.68:4022/rtp/232.0.0.168:1234
+#EXTINF:-1 group-title="🌊 辽宁节目",沈阳新闻综合
+http://119.114.57.68:4022/rtp/232.0.0.206:1234
+#EXTINF:-1 group-title="🏔 青海节目",安多藏语综合
+http://119.114.57.68:4022/rtp/232.0.0.105:1234
+#EXTINF:-1 group-title="🌍 IPTV频道",IPTV谍战剧场
+http://119.114.57.68:4022/rtp/232.0.0.203:1234
+#EXTINF:-1 group-title="🏙 地方频道",家庭理财
+http://119.114.57.68:4022/rtp/232.0.0.19:1234

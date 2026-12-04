@@ -1,0 +1,74 @@
+#EXTM3U x-tvg-url="https://39-108-79-79.sslip.io/epg/t.xml.gz"
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/3d8e093d50b1.png" group-title="📺 央视频道",CCTV1
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.27:1234
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/eef05976d14b.png" group-title="📺 央视频道",CCTV3
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.170:1234
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c05a594b6869.png" group-title="📺 央视频道",CCTV4
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.201:1234
+#EXTINF:-1 tvg-id="CCTV4美洲" tvg-name="CCTV4美洲" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/31c6f9e5d234.png" group-title="📺 央视频道",CCTV4美洲
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.59:1234
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/b642fd0c10e5.png" group-title="📺 央视频道",CCTV6
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.172:1234
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2f1e65b31fde.png" group-title="📺 央视频道",CCTV15
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.179:1234
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/7e30e8167039.png" group-title="📺 央视频道",CCTV17
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.230:1234
+#EXTINF:-1 tvg-id="CETV4" tvg-name="CETV4" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c280107756f5.png" group-title="📺 央视频道",CETV4
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.239:1234
+#EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/db4e500510b2.png" group-title="📺 央视频道",CGTN纪录
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.198:1234
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/091384ccabfd.png" group-title="📺 央视频道",CGTN-法语国际
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.8:1234
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/590e187a8799.png" group-title="📡 卫视频道",浙江卫视
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.123:1234
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/b0977d8b1d2a.png" group-title="📡 卫视频道",东方卫视
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.122:1234
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/db47125bc6c6.png" group-title="📡 卫视频道",北京卫视
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.117:1234
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5a7d01661b5d.png" group-title="📡 卫视频道",贵州卫视
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.181:1234
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5cbb108dbf59.png" group-title="📡 卫视频道",广西卫视
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.76:1234
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/eb7330e363ce.png" group-title="📡 卫视频道",陕西卫视
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.35:1234
+#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/6519e05b08f0.png" group-title="📡 卫视频道",厦门卫视
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.160:1234
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/45392a8be644.png" group-title="📡 卫视频道",吉林卫视
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.180:1234
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c39a7a374d88.png" group-title="📡 卫视频道",湖南卫视
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.115:1234
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2c8548685634.png" group-title="📡 卫视频道",河南卫视
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.80:1234
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/ef1fce69a9e1.png" group-title="📡 卫视频道",河北卫视
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.49:1234
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/a09ab19928a6.png" group-title="📡 卫视频道",宁夏卫视
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.34:1234
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5ace8ddc54a4.png" group-title="📡 卫视频道",甘肃卫视
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.50:1234
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/4ec095f1d256.png" group-title="📡 卫视频道",青海卫视
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.101:1234
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/ad291a233f1f.png" group-title="📡 卫视频道",新疆卫视
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.18:1234
+#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/dc5e57459f1c.png" group-title="📡 卫视频道",延边卫视
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.161:1234
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="爱上4K" tvg-logo="https://39-108-79-79.sslip.io/logos/d4a83f768cc1.png" group-title="🎬 4K-节目",爱上4K
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.187:1234
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/6f564b3d357a.png" group-title="💠 中数传媒",法治天地
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.134:1234
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2c50e8f83eab.png" group-title="💠 中数传媒",生活时尚
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.107:1234
+#EXTINF:-1 tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5c8dbe3714f3.png" group-title="💠 中数传媒",动漫秀场
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.128:1234
+#EXTINF:-1 group-title="🌊 辽宁节目",辽宁都市
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.154:1234
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.154:1234
+#EXTINF:-1 group-title="🌊 辽宁节目",辽宁生活
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.150:1234
+#EXTINF:-1 group-title="🌊 辽宁节目",辽宁公共
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.168:1234
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/f8b0f93cea22.png" group-title="🌊 辽宁节目",沈阳新闻综合
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.206:1234
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/b95472c753aa.png" group-title="🌍 IPTV频道",央广购物
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.240:1234
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/2d17cf301e61.png" group-title="🏙 地方频道",精选
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.102:1234

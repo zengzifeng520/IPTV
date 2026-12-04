@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 group-title="intl",AXN Movies
+http://50.7.120.34:8080/AXN_BLACK/index.m3u8
+#EXTINF:-1 group-title="intl",Al Masriyah
+http://185.9.2.18/chid_247/index.m3u8
+#EXTINF:-1 group-title="intl",FILMBOX+ Emotion
+http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8
+#EXTINF:-1 group-title="intl",Med Muzik
+http://54.36.110.140/live3/live3.m3u8
+#EXTINF:-1 group-title="intl",NHK World-Japan
+http://170.83.16.50/NHK_WORLD/index.m3u8
+#EXTINF:-1 group-title="intl",Nile Drama
+http://185.9.2.18/chid_352/index.m3u8
+#EXTINF:-1 group-title="intl",Radiocanal
+http://204.199.3.2/.m3u8

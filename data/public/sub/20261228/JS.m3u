@@ -1,0 +1,9 @@
+#EXTM3U x-tvg-url="https://39-108-79-79.sslip.io/epg/t.xml.gz"
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/304a8798d430.png" group-title="🌸 江苏节目",江苏新闻
+http://121.230.179.194:8802/rtp/239.49.8.120:8000
+#EXTINF:-1 tvg-id="江苏城市" tvg-name="江苏城市" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5388a477278a.png" group-title="🌸 江苏节目",江苏城市
+http://121.230.179.194:8802/rtp/239.49.8.107:8000
+#EXTINF:-1 tvg-id="江苏综艺" tvg-name="江苏综艺" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/51a8a5cc240b.png" group-title="🌸 江苏节目",江苏综艺
+http://121.230.179.194:8802/rtp/239.49.8.108:8000
+#EXTINF:-1 group-title="🌸 江苏节目",优漫卡通
+http://121.230.179.194:8802/rtp/239.49.8.119:8000

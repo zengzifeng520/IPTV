@@ -1,0 +1,37 @@
+#EXTM3U x-tvg-url="https://39-108-79-79.sslip.io/epg/t.xml.gz"
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2f1e65b31fde.png" group-title="📺 央视频道",CCTV15
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.179:1234
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/7e30e8167039.png" group-title="📺 央视频道",CCTV17
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.230:1234
+#EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/db4e500510b2.png" group-title="📺 央视频道",CGTN纪录
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.198:1234
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/db47125bc6c6.png" group-title="📡 卫视频道",北京卫视
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.117:1234
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5b0447ba48db.png" group-title="📡 卫视频道",安徽卫视
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.141:1234
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/0b54da973aaa.png" group-title="📡 卫视频道",东南卫视
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.74:1234
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c39a7a374d88.png" group-title="📡 卫视频道",湖南卫视
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.115:1234
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5ace8ddc54a4.png" group-title="📡 卫视频道",甘肃卫视
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.50:1234
+#EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2f3929c940d5.png" group-title="💠 中数传媒",风云足球
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.52:1234
+#EXTINF:-1 group-title="💠 中数传媒",金鹰纪实
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.163:1234
+#EXTINF:-1 group-title="🌊 辽宁节目",辽宁都市
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.154:1234
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.154:1234
+#EXTINF:-1 group-title="🌊 辽宁节目",辽宁北方
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.151:1234
+#EXTINF:-1 group-title="🌊 辽宁节目",辽宁公共
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.168:1234
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/d64e857ee6ff.png" group-title="🌊 辽宁节目",辽宁宜佳购物
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.30:1234
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/eadc12cacd9e.png" group-title="🌊 辽宁节目",辽河新闻综合
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.214:1234
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.214:1234
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视（藏语）" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/feccf21eb7e5.png" group-title="🏔 西藏节目",西藏卫视（藏语）
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.104:1234
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/9c03f18cc070.png" group-title="📌 其他频道",怀旧电影
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.48:1234

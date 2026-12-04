@@ -1,0 +1,67 @@
+#EXTM3U
+#EXTINF:-1 group-title="📺 央视频道",CCTV1
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.27:1234
+http://101.wifi98.com:9001/rtp/232.0.0.27:1234
+http://101.wifi98.com:9001/rtp/232.0.0.27:1234
+http://119.114.57.68:4022/rtp/232.0.0.27:1234
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.27:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV2
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.135:1234
+http://101.wifi98.com:9001/rtp/232.0.0.135:1234
+http://101.wifi98.com:9001/rtp/232.0.0.135:1234
+http://119.114.57.68:4022/rtp/232.0.0.135:1234
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.135:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV3
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.170:1234
+http://101.wifi98.com:9001/rtp/232.0.0.170:1234
+http://119.114.57.68:4022/rtp/232.0.0.170:1234
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.170:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV5
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.171:1234
+http://101.wifi98.com:9001/rtp/232.0.0.171:1234
+http://119.114.57.68:4022/rtp/232.0.0.171:1234
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.171:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV5+
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.93:1234
+http://119.114.57.68:4022/rtp/232.0.0.93:1234
+http://101.wifi98.com:9001/rtp/232.0.0.93:1234
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.93:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV6
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.172:1234
+http://101.wifi98.com:9001/rtp/232.0.0.172:1234
+http://119.114.57.68:4022/rtp/232.0.0.172:1234
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.172:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV7
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.136:1234
+http://101.wifi98.com:9001/rtp/232.0.0.136:1234
+http://119.114.57.68:4022/rtp/232.0.0.136:1234
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.136:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV8
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.173:1234
+http://101.wifi98.com:9001/rtp/232.0.0.173:1234
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.173:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV9
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.137:1234
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.137:1234
+http://101.wifi98.com:9001/rtp/232.0.0.137:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV10
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.138:1234
+http://101.wifi98.com:9001/rtp/232.0.0.138:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV11
+http://101.wifi98.com:9001/rtp/232.0.0.178:1234
+http://itv.ghwxhouse.com:8089/rtp/232.0.0.178:1234
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.178:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV12
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.139:1234
+http://101.wifi98.com:9001/rtp/232.0.0.139:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV13
+http://101.wifi98.com:9001/rtp/232.0.0.15:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV14
+http://101.wifi98.com:9001/rtp/232.0.0.140:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV15
+http://101.wifi98.com:9001/rtp/232.0.0.179:1234
+#EXTINF:-1 group-title="📺 央视频道",CCTV17
+http://101.wifi98.com:9001/rtp/232.0.0.230:1234
+http://101.wifi98.com:9001/rtp/232.0.0.230:1234
+#EXTINF:-1 group-title="📺 央视频道",CETV1
+http://101.wifi98.com:9001/rtp/232.0.0.212:1234

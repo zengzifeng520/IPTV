@@ -1,0 +1,41 @@
+#EXTM3U x-tvg-url="https://39-108-79-79.sslip.io/epg/t.xml.gz"
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/3d8e093d50b1.png" group-title="📺 央视频道",CCTV1
+http://tv.zhangzp.top:4022/udp/239.125.1.177:4130
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/52f0fc31a05c.png" group-title="📺 央视频道",CCTV5+
+http://tv.zhangzp.top:4022/udp/239.125.1.57:5000
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/9ff989f42195.png" group-title="📺 央视频道",CCTV8
+http://tv.zhangzp.top:4022/udp/239.125.2.58:4120
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/bf747874f5d0.png" group-title="📺 央视频道",CCTV9
+http://tv.zhangzp.top:4022/udp/239.125.2.62:4120
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5731a167d79c.png" group-title="📡 卫视频道",重庆卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.168:4130
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/322fa7b66243.png" group-title="📡 卫视频道",江苏卫视
+http://tv.zhangzp.top:4022/udp/239.125.2.69:4120
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/1ce026a774db.png" group-title="📡 卫视频道",黑龙江卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.171:4130
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5b0447ba48db.png" group-title="📡 卫视频道",安徽卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.173:4130
+#EXTINF:-1 tvg-id="旅游卫视" tvg-name="旅游卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/0d7b5dfe999f.png" group-title="📡 卫视频道",旅游卫视
+http://tv.zhangzp.top:4022/udp/239.125.2.189:4120
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/45392a8be644.png" group-title="📡 卫视频道",吉林卫视
+http://tv.zhangzp.top:4022/udp/239.125.2.191:4120
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/9291c40ec1ce.png" group-title="📡 卫视频道",辽宁卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.115:4130
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c8bf387b1824.png" group-title="📡 卫视频道",广东卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.154:4130
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/ef1fce69a9e1.png" group-title="📡 卫视频道",河北卫视
+http://tv.zhangzp.top:4022/udp/239.125.2.70:4120
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5ace8ddc54a4.png" group-title="📡 卫视频道",甘肃卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.151:4130
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/4ec095f1d256.png" group-title="📡 卫视频道",青海卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.150:4130
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视4K" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c8bf387b1824.png" group-title="🎬 4K-节目",广东卫视4K
+http://tv.zhangzp.top:4022/udp/239.125.1.224:4120
+#EXTINF:-1 group-title="🐎 内蒙古节目",内蒙古蒙古语文化
+http://tv.zhangzp.top:4022/udp/239.125.1.71:4120
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/2fa2bf945c6f.png" group-title="🐎 内蒙古节目",鄂尔多斯经济
+http://tv.zhangzp.top:4022/udp/239.125.2.164:4153
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/0ef86d2d991c.png" group-title="🏙 地方频道",聚鲨环球精选
+http://tv.zhangzp.top:4022/udp/239.125.1.136:4130
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/b1a0fff689db.png" group-title="📌 其他频道",CCTVNEWS
+http://tv.zhangzp.top:4022/udp/239.125.1.140:4130

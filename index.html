@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f2f3f5">
+<!-- _NOPAYFREE -->
+<title>IPTV直播源分发系统 · 全国直播源按地区取用</title>
+<meta name="description" content="IPTV 直播源分发系统：全国 20 个地区直播频道在线查看，M3U 订阅获取，适配 PotPlayer / VLC / TiviMate / APTV。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%236366f1'/><stop offset='1' stop-color='%23ec4899'/></linearGradient></defs><rect width='100' height='100' rx='24' fill='url(%23g)'/><rect x='25' y='29' width='50' height='42' rx='8' fill='%231e1b4b'/><path d='M41 40l22 10-22 10z' fill='white'/></svg>">
+<link rel="stylesheet" href="assets/css/app.css?v=20261124T4">
+<script src="assets/js/theme.js?v=20261123C"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none">
+          <rect x="3.4" y="5" width="17.2" height="14" rx="3.2" fill="rgba(17,24,39,0.88)"/>
+          <path d="M10.3 8.6l5.2 3.4-5.2 3.4z" fill="white"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">IPTV直播源分发系统</span>
+        <span class="brand-sub">Live Source Distribution</span>
+      </span>
+    </a>
+    <div class="top-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换主题"></button>
+      <a class="btn btn-primary" id="navAcct" href="region.html"><svg class="ico-thumb" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.4a4.4 4.4 0 1 1 0 8.8 4.4 4.4 0 0 1 0-8.8Z"/><path d="M12 13.6c-4.1 0-7.4 2.2-7.4 4.9v1.7h14.8v-1.7c0-2.7-3.3-4.9-7.4-4.9Z"/></svg><span>频道列表</span></a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero hero-center">
+    <h1>IPTV直播源<em>分发系统</em></h1>
+  </section>
+
+  <section class="about-panel" id="aboutPanel">
+    <div class="about-body">
+      <p class="about-desc">
+        程序自动采集全国各省市的<b>组播直播源</b>，
+        过滤低分辨率、保留 1920×1080 高清，筛选播放流畅的优质源，每小时自动巡检剔除失效源。
+        频道列表与 M3U 订阅在线查看，适配 PotPlayer、VLC、TiviMate、APTV 等主流播放器。
+      </p>
+</div>
+  </section>
+
+  <section class="cta-card acct-cta" id="acctCta">
+    <div class="acct-cta-inner" id="acctCtaInner">
+      <div class="acct-cta-loading">正在加载站点信息…</div>
+    </div>
+  </section>
+
+  <section class="preview">
+    <div class="section-head">
+      <h2>地区分类</h2>
+      <div class="head-stats" id="headStats">
+        <span class="hs"><b id="hsRegions">—</b>个地区</span>
+        <span class="hs-sep" aria-hidden="true"></span>
+        <span class="hs"><b id="hsGateways">—</b>台网关</span>
+        <span class="hs-sep" aria-hidden="true"></span>
+        <span class="hs"><b id="hsChannels">—</b>个频道</span>
+      </div>
+    </div>
+    <div class="region-grid" id="regionGrid"></div>
+
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="disclaimer-panel">
+      <div class="dp-left">
+        <div class="dp-title">免责声明</div>
+      <p>1、IPTV 频道动态源扫描处理程序，经过半年的迭代优化，Python 程序，项目开源，目前任务性能和频道质量已趋于稳定。</p>
+      <p>2、本站不存储、不制作、不转播任何视频内容。播放地址由第三方中转服务器提供，本站仅做地址汇聚与可用性检测，版权归权利人所有。</p>
+      <p>如权利人认为内容侵权，本站将在核实后移除相关索引。</p>
+      </div>
+      <div class="dp-update">
+        <span class="up-label">数据更新</span>
+        <span class="up-time" id="updAt">—</span>
+        <span class="up-clock" id="liveClock"></span>
+        <span class="up-run" id="runDays"></span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="assets/js/auth.js?v=20261123"></script>
+<script src="assets/js/app.js?v=20261124T8"></script>
+<script src="assets/js/hit.js?v=20261123" defer></script>
+</body>
+</html>

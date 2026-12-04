@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f2f3f5">
+<title>频道地址 · IPTV直播源分发系统</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%236366f1'/><stop offset='1' stop-color='%23ec4899'/></linearGradient></defs><rect width='100' height='100' rx='24' fill='url(%23g)'/><rect x='25' y='29' width='50' height='42' rx='8' fill='%231e1b4b'/><path d='M41 40l22 10-22 10z' fill='white'/></svg>">
+<link rel="stylesheet" href="assets/css/app.css?v=20261124T5">
+<script src="assets/js/theme.js?v=20261123C"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none">
+          <rect x="3.4" y="5" width="17.2" height="14" rx="3.2" fill="rgba(17,24,39,0.88)"/>
+          <path d="M10.3 8.6l5.2 3.4-5.2 3.4z" fill="white"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">IPTV直播源分发系统</span>
+        <span class="brand-sub">Live Source Distribution</span>
+      </span>
+    </a>
+    <div class="top-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换主题"></button>
+      <a class="btn" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:15px;height:15px">
+          <path d="m15 18-6-6 6-6"/>
+        </svg>
+        <span>地区首页</span>
+      </a>
+      <a class="btn btn-primary" id="acctLink" href="data/public/all.m3u">全量订阅</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" style="padding-top:26px">
+
+  <section class="page-summary">
+    <div class="ts-main">
+      <span class="ts-badge" id="tsBadge">—</span>
+      <h1 id="tsRegion">—</h1>
+      <div class="ts-meta" id="tsMeta"></div>
+    </div>
+    <div class="ts-side" id="tsSide"></div>
+  </section>
+
+  <section class="region-sec" style="display:none" aria-hidden="true">
+    <div class="section-head">
+      <h2>切换地区</h2>
+      <span class="sub" id="regionSub">每个地区一套中转服务器，选你宽带所在的省份</span>
+    </div>
+    <div class="chips region-chips" id="regionChips"></div>
+  </section>
+
+  <!-- 订阅交付（公开） -->
+  <section class="subscribe" id="subSec" hidden>
+    <div class="sub-intro">
+      <h2 id="subTitle">订阅地址</h2>
+      <p id="subDesc">粘贴到 PotPlayer、VLC、TiviMate、APTV 的「订阅 / 远程列表」，自动加载全部频道与线路。</p>
+    </div>
+    <div class="sub-grid">
+      <div class="sub-card">
+        <div class="sub-top"><span class="sub-type">M3U</span><span class="sub-tag" id="subTag">当前地区</span></div>
+        <code class="sub-url" id="subUrl">—</code>
+        <div class="sub-acts">
+          <button class="btn btn-primary" id="copySub">复制地址</button>
+          <a class="btn" id="dlSub" href="#" download>下载文件</a>
+        </div>
+      </div>
+      <div class="sub-card">
+        <div class="sub-top"><span class="sub-type">中转</span><span class="sub-tag">本地区服务器</span></div>
+        <div class="host-chips" id="hostChips"></div>
+        <div class="sub-note">所有地址都经这些中转服务器转发，服务器不可用时换其他线路即可。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 频道名列表（不显示播放地址） -->
+  <section class="addr-sec">
+    <div class="section-head">
+      <h2>频道列表</h2>
+      <span class="sub" id="addrSub"></span>
+    </div>
+    <div class="ch-list" id="list"></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="disclaimer-panel">
+      <div class="dp-left">
+        <div class="dp-title">免责声明</div>
+      <p>1、IPTV 频道动态源扫描处理程序，经过半年的迭代优化，Python 程序，项目开源，目前任务性能和频道质量已趋于稳定。</p>
+      <p>2、本站不存储、不制作、不转播任何视频内容。播放地址由第三方中转服务器提供，本站仅做地址汇聚与可用性检测，版权归权利人所有。</p>
+      <p>如权利人认为内容侵权，本站将在核实后移除相关索引。</p>
+      </div>
+      <div class="dp-update">
+        <span class="up-label">数据更新</span>
+        <span class="up-time" id="updAt">—</span>
+        <span class="up-clock" id="liveClock"></span>
+        <span class="up-run" id="runDays"></span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="assets/js/auth.js?v=20261123"></script>
+<script src="assets/js/clip.js?v=20261123"></script>
+<script src="assets/js/region.js?v=20261124T5"></script>
+<script src="assets/js/hit.js?v=20261123" defer></script>
+</body>
+</html>

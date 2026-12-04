@@ -1,0 +1,230 @@
+#EXTM3U
+#EXTINF:-1 group-title="📺 央视频道",CCTV1
+http://tv.zhangzp.top:4022/udp/239.125.2.66:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.177:4130
+#EXTINF:-1 group-title="📺 央视频道",CCTV2
+http://tv.zhangzp.top:4022/udp/239.125.2.65:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.118:4130
+#EXTINF:-1 group-title="📺 央视频道",CCTV3
+http://tv.zhangzp.top:4022/udp/239.125.2.52:4120
+#EXTINF:-1 group-title="📺 央视频道",CCTV4
+http://tv.zhangzp.top:4022/udp/239.125.1.141:4130
+http://tv.zhangzp.top:4022/udp/239.125.2.64:4120
+#EXTINF:-1 group-title="📺 央视频道",CCTV4欧洲
+http://tv.zhangzp.top:4022/udp/239.125.2.196:4120
+#EXTINF:-1 group-title="📺 央视频道",CCTV4美洲
+http://tv.zhangzp.top:4022/udp/239.125.2.197:4120
+#EXTINF:-1 group-title="📺 央视频道",CCTV5
+http://tv.zhangzp.top:4022/udp/239.125.2.54:4120
+#EXTINF:-1 group-title="📺 央视频道",CCTV5+
+http://tv.zhangzp.top:4022/udp/239.125.1.57:5000
+#EXTINF:-1 group-title="📺 央视频道",CCTV6
+http://tv.zhangzp.top:4022/udp/239.125.2.56:4120
+#EXTINF:-1 group-title="📺 央视频道",CCTV7
+http://tv.zhangzp.top:4022/udp/239.125.2.63:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.131:4130
+#EXTINF:-1 group-title="📺 央视频道",CCTV8
+http://tv.zhangzp.top:4022/udp/239.125.2.58:4120
+#EXTINF:-1 group-title="📺 央视频道",CCTV9
+http://tv.zhangzp.top:4022/udp/239.125.2.62:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.142:4130
+#EXTINF:-1 group-title="📺 央视频道",CCTV10
+http://tv.zhangzp.top:4022/udp/239.125.2.61:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.143:4130
+#EXTINF:-1 group-title="📺 央视频道",CCTV11
+http://tv.zhangzp.top:4022/udp/239.125.1.101:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.134:4130
+#EXTINF:-1 group-title="📺 央视频道",CCTV12
+http://tv.zhangzp.top:4022/udp/239.125.2.60:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.161:4130
+#EXTINF:-1 group-title="📺 央视频道",CCTV13
+http://tv.zhangzp.top:4022/udp/239.125.1.53:4120
+#EXTINF:-1 group-title="📺 央视频道",CCTV14
+http://tv.zhangzp.top:4022/udp/239.125.2.59:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.162:4130
+#EXTINF:-1 group-title="📺 央视频道",CCTV15
+http://tv.zhangzp.top:4022/udp/239.125.1.102:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.163:4130
+#EXTINF:-1 group-title="📺 央视频道",CCTV16
+http://tv.zhangzp.top:4022/udp/239.125.2.206:4120
+#EXTINF:-1 group-title="📺 央视频道",CCTV17
+http://tv.zhangzp.top:4022/udp/239.125.2.204:4120
+#EXTINF:-1 group-title="📺 央视频道",CETV1
+http://tv.zhangzp.top:4022/udp/239.125.1.139:4130
+#EXTINF:-1 group-title="📺 央视频道",CETV2
+http://tv.zhangzp.top:4022/udp/239.125.1.29:5000
+#EXTINF:-1 group-title="📺 央视频道",CETV4
+http://tv.zhangzp.top:4022/udp/239.125.1.110:4120
+#EXTINF:-1 group-title="📺 央视频道",CGTN
+http://tv.zhangzp.top:4022/udp/239.125.2.198:4120
+#EXTINF:-1 group-title="📺 央视频道",CGTN纪录
+http://tv.zhangzp.top:4022/udp/239.125.2.199:4120
+#EXTINF:-1 group-title="📺 央视频道",CGTN阿语
+http://tv.zhangzp.top:4022/udp/239.125.2.202:4120
+#EXTINF:-1 group-title="📺 央视频道",CGTN俄语
+http://tv.zhangzp.top:4022/udp/239.125.2.203:4120
+#EXTINF:-1 group-title="📺 央视频道",CGTN西语
+http://tv.zhangzp.top:4022/udp/239.125.2.200:4120
+#EXTINF:-1 group-title="📺 央视频道",CGTN法语
+http://tv.zhangzp.top:4022/udp/239.125.2.201:4120
+#EXTINF:-1 group-title="📡 卫视频道",重庆卫视
+http://tv.zhangzp.top:4022/udp/239.125.2.102:4130
+http://tv.zhangzp.top:4022/udp/239.125.1.168:4130
+#EXTINF:-1 group-title="📡 卫视频道",江苏卫视
+http://tv.zhangzp.top:4022/udp/239.125.2.69:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.172:4130
+#EXTINF:-1 group-title="📡 卫视频道",浙江卫视
+http://tv.zhangzp.top:4022/udp/239.125.2.68:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.159:4130
+#EXTINF:-1 group-title="📡 卫视频道",东方卫视
+http://tv.zhangzp.top:4022/udp/239.125.2.82:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.116:4130
+#EXTINF:-1 group-title="📡 卫视频道",深圳卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.166:4130
+http://tv.zhangzp.top:4022/udp/239.125.2.76:4120
+#EXTINF:-1 group-title="📡 卫视频道",北京卫视
+http://tv.zhangzp.top:4022/udp/239.125.2.73:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.176:4130
+#EXTINF:-1 group-title="📡 卫视频道",山东卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.149:4130
+http://tv.zhangzp.top:4022/udp/239.125.2.75:4120
+#EXTINF:-1 group-title="📡 卫视频道",天津卫视
+http://tv.zhangzp.top:4022/udp/239.125.2.81:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.153:4130
+#EXTINF:-1 group-title="📡 卫视频道",贵州卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.158:4130
+http://tv.zhangzp.top:4022/udp/239.125.2.80:4120
+#EXTINF:-1 group-title="📡 卫视频道",四川卫视
+http://tv.zhangzp.top:4022/udp/239.125.2.79:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.175:4130
+#EXTINF:-1 group-title="📡 卫视频道",云南卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.160:4130
+#EXTINF:-1 group-title="📡 卫视频道",广西卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.167:4130
+#EXTINF:-1 group-title="📡 卫视频道",黑龙江卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.171:4130
+http://tv.zhangzp.top:4022/udp/239.125.2.83:4120
+#EXTINF:-1 group-title="📡 卫视频道",安徽卫视
+http://tv.zhangzp.top:4022/udp/239.125.2.78:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.173:4130
+#EXTINF:-1 group-title="📡 卫视频道",山西卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.119:4130
+#EXTINF:-1 group-title="📡 卫视频道",江西卫视
+http://tv.zhangzp.top:4022/udp/239.125.2.101:4129
+http://tv.zhangzp.top:4022/udp/239.125.1.174:4130
+#EXTINF:-1 group-title="📡 卫视频道",湖北卫视
+http://tv.zhangzp.top:4022/udp/239.125.2.74:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.152:4130
+#EXTINF:-1 group-title="📡 卫视频道",旅游卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.165:4130
+http://tv.zhangzp.top:4022/udp/239.125.2.189:4120
+#EXTINF:-1 group-title="📡 卫视频道",陕西卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.155:4130
+#EXTINF:-1 group-title="📡 卫视频道",东南卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.164:4130
+http://tv.zhangzp.top:4022/udp/239.125.2.77:4120
+#EXTINF:-1 group-title="📡 卫视频道",吉林卫视
+http://tv.zhangzp.top:4022/udp/239.125.2.191:4120
+http://tv.zhangzp.top:4022/udp/239.125.2.205:4120
+#EXTINF:-1 group-title="📡 卫视频道",辽宁卫视
+http://tv.zhangzp.top:4022/udp/239.125.2.72:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.115:4130
+#EXTINF:-1 group-title="📡 卫视频道",内蒙古卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.66:5000
+http://tv.zhangzp.top:4022/udp/239.125.1.59:5000
+#EXTINF:-1 group-title="📡 卫视频道",湖南卫视
+http://tv.zhangzp.top:4022/udp/239.125.2.67:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.170:4130
+#EXTINF:-1 group-title="📡 卫视频道",广东卫视
+http://tv.zhangzp.top:4022/udp/239.125.2.71:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.154:4130
+#EXTINF:-1 group-title="📡 卫视频道",河南卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.156:4130
+#EXTINF:-1 group-title="📡 卫视频道",河北卫视
+http://tv.zhangzp.top:4022/udp/239.125.2.70:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.169:4130
+#EXTINF:-1 group-title="📡 卫视频道",宁夏卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.157:4130
+#EXTINF:-1 group-title="📡 卫视频道",甘肃卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.151:4130
+http://tv.zhangzp.top:4022/udp/239.125.2.190:4120
+#EXTINF:-1 group-title="📡 卫视频道",青海卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.150:4130
+#EXTINF:-1 group-title="📡 卫视频道",新疆卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.123:4130
+#EXTINF:-1 group-title="📡 卫视频道",西藏卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.117:4130
+#EXTINF:-1 group-title="📡 卫视频道",兵团卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.135:4130
+#EXTINF:-1 group-title="📡 卫视频道",三沙卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.180:4130
+#EXTINF:-1 group-title="📡 卫视频道",金鹰卡通
+http://tv.zhangzp.top:4022/udp/239.125.1.128:4130
+#EXTINF:-1 group-title="📡 卫视频道",嘉佳卡通
+http://tv.zhangzp.top:4022/udp/239.125.2.213:4120
+#EXTINF:-1 group-title="📡 卫视频道",卡酷少儿
+http://tv.zhangzp.top:4022/udp/239.125.1.127:4130
+#EXTINF:-1 group-title="📡 卫视频道",山东教育卫视
+http://tv.zhangzp.top:4022/udp/239.125.1.178:4130
+#EXTINF:-1 group-title="🎬 4K-节目",CCTV4K
+http://tv.zhangzp.top:4022/udp/239.125.1.214:4120
+#EXTINF:-1 group-title="🎬 4K-节目",CCTV16 4K
+http://tv.zhangzp.top:4022/udp/239.125.2.218:4120
+#EXTINF:-1 group-title="🎬 4K-节目",北京卫视4K
+http://tv.zhangzp.top:4022/udp/239.125.2.105:4120
+#EXTINF:-1 group-title="🎬 4K-节目",东方卫视4K
+http://tv.zhangzp.top:4022/udp/239.125.1.235:4120
+#EXTINF:-1 group-title="🎬 4K-节目",广东卫视4K
+http://tv.zhangzp.top:4022/udp/239.125.1.224:4120
+#EXTINF:-1 group-title="🎬 4K-节目",深圳卫视4K
+http://tv.zhangzp.top:4022/udp/239.125.1.223:4120
+#EXTINF:-1 group-title="🎬 4K-节目",湖南卫视4K
+http://tv.zhangzp.top:4022/udp/239.125.1.232:4120
+#EXTINF:-1 group-title="🎬 4K-节目",山东卫视4K
+http://tv.zhangzp.top:4022/udp/239.125.1.237:4120
+#EXTINF:-1 group-title="🎬 4K-节目",四川卫视4K
+http://tv.zhangzp.top:4022/udp/239.125.1.236:4120
+#EXTINF:-1 group-title="🎬 4K-节目",浙江卫视4K
+http://tv.zhangzp.top:4022/udp/239.125.1.234:4120
+#EXTINF:-1 group-title="🎬 4K-节目",江苏卫视4K
+http://tv.zhangzp.top:4022/udp/239.125.1.233:4120
+#EXTINF:-1 group-title="💠 中数传媒",金鹰纪实
+http://tv.zhangzp.top:4022/udp/239.125.2.106:4134
+#EXTINF:-1 group-title="🐎 内蒙古节目",内蒙古经济生活
+http://tv.zhangzp.top:4022/udp/239.125.1.74:4120
+#EXTINF:-1 group-title="🐎 内蒙古节目",内蒙古文体娱乐
+http://tv.zhangzp.top:4022/udp/239.125.1.72:4120
+#EXTINF:-1 group-title="🐎 内蒙古节目",内蒙古少儿
+http://tv.zhangzp.top:4022/udp/239.125.1.69:4120
+#EXTINF:-1 group-title="🐎 内蒙古节目",内蒙古蒙古语文化
+http://tv.zhangzp.top:4022/udp/239.125.1.71:4120
+#EXTINF:-1 group-title="🐎 内蒙古节目",内蒙古新闻综合
+http://tv.zhangzp.top:4022/udp/239.125.1.70:4120
+#EXTINF:-1 group-title="🐎 内蒙古节目",内蒙古农牧
+http://tv.zhangzp.top:4022/udp/239.125.1.73:4120
+#EXTINF:-1 group-title="🐎 内蒙古节目",鄂尔多斯新闻综合
+http://tv.zhangzp.top:4022/udp/239.125.2.165:4154
+#EXTINF:-1 group-title="🐎 内蒙古节目",鄂尔多斯经济
+http://tv.zhangzp.top:4022/udp/239.125.2.164:4153
+#EXTINF:-1 group-title="🐎 内蒙古节目",鄂尔多斯蒙古语综合
+http://tv.zhangzp.top:4022/udp/239.125.2.162:4151
+#EXTINF:-1 group-title="🌍 IPTV频道",央广购物
+http://tv.zhangzp.top:4022/udp/239.125.2.14:4120
+#EXTINF:-1 group-title="🌍 IPTV频道",优购物
+http://tv.zhangzp.top:4022/udp/239.125.1.138:4130
+#EXTINF:-1 group-title="🌍 IPTV频道",IPTV野外
+http://tv.zhangzp.top:4022/udp/234.1.3.126:5000
+#EXTINF:-1 group-title="🏙 地方频道",聚鲨环球精选
+http://tv.zhangzp.top:4022/udp/239.125.1.136:4130
+#EXTINF:-1 group-title="🏙 地方频道",家有购物
+http://tv.zhangzp.top:4022/udp/239.125.1.137:4130
+#EXTINF:-1 group-title="🏙 地方频道",时尚购物
+http://tv.zhangzp.top:4022/udp/234.1.3.187:5000
+#EXTINF:-1 group-title="🏙 地方频道",好享购物
+http://tv.zhangzp.top:4022/udp/239.125.44.2:5000
+#EXTINF:-1 group-title="📌 其他频道",CCTVNEWS
+http://tv.zhangzp.top:4022/udp/239.125.1.140:4130
+#EXTINF:-1 group-title="📌 其他频道",乌审旗
+http://tv.zhangzp.top:4022/udp/239.125.2.194:4120
+#EXTINF:-1 group-title="📌 其他频道",杭锦旗
+http://tv.zhangzp.top:4022/udp/239.125.2.212:4120

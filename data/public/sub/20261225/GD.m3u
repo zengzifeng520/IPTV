@@ -1,0 +1,1532 @@
+#EXTM3U
+#EXTINF:-1 group-title="📺 央视频道",CCTV1
+http://121.10.7.16:4000/udp/239.77.1.17:5146
+http://113.95.147.10:8880/udp/239.77.0.86:5146
+http://183.16.200.23:55555/rtp/239.77.0.86:5146
+http://14.127.213.91:4022/udp/239.77.1.144:5146
+http://183.31.11.44:8000/udp/239.77.0.86:5146
+http://119.136.112.53:8888/udp/239.77.1.144:5146
+http://120.196.235.42:9901/tsfile/live/1020_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1020_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1018_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://rfx2025.shunderen.top:2345/udp/239.77.0.129:5146
+#EXTINF:-1 group-title="📺 央视频道",CCTV2
+http://121.10.7.16:4000/rtp/239.77.0.137:5146
+http://113.95.147.10:8880/udp/239.77.1.158:5146
+http://183.16.200.23:55555/udp/239.77.0.137:5146
+http://183.31.11.44:8000/udp/239.77.1.158:5146
+http://120.198.86.186:9901/tsfile/live/1021_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1021_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1019_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://14.127.213.91:4022/udp/239.77.0.137:5146
+http://119.136.112.53:8888/udp/239.77.0.137:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.1.158:5146
+#EXTINF:-1 group-title="📺 央视频道",CCTV3
+http://121.10.7.16:4000/rtp/239.77.0.169:5146
+http://113.95.147.10:8880/udp/239.77.0.169:5146
+http://183.16.200.23:55555/rtp/239.77.0.32:5146
+http://119.136.112.53:8888/udp/239.77.0.169:5146
+http://120.198.86.186:9901/tsfile/live/1022_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1022_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.31.11.44:8000/udp/239.77.0.169:5146
+http://120.238.84.45:9901/tsfile/live/1020_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://home.szjim.top:4000/udp/239.77.0.175:5146
+http://14.127.213.91:4022/udp/239.77.0.169:5146
+#EXTINF:-1 group-title="📺 央视频道",CCTV4
+http://121.10.7.16:4000/rtp/239.77.0.78:5146
+http://183.16.200.23:55555/udp/239.77.0.78:5146
+http://113.95.147.10:8880/udp/239.77.1.163:5146
+http://183.31.11.44:8000/udp/239.77.0.78:5146
+http://120.198.86.186:9901/tsfile/live/1023_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1023_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://14.127.213.91:4022/udp/239.77.0.78:5146
+http://120.238.84.45:9901/tsfile/live/1021_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://rfx2025.shunderen.top:2345/udp/239.77.1.163:5146
+http://home.szjim.top:4000/udp/239.77.1.163:5146
+#EXTINF:-1 group-title="📺 央视频道",CCTV4欧洲
+http://121.10.7.16:4000/rtp/239.77.1.163:5146
+http://183.16.200.23:55555/rtp/239.77.1.163:5146
+http://183.16.200.23:55555/rtp/239.253.43.120:5146
+http://121.10.7.16:4000/rtp/239.253.43.120:5146
+#EXTINF:-1 group-title="📺 央视频道",CCTV4美洲
+http://183.16.200.23:55555/rtp/239.253.43.121:5146
+#EXTINF:-1 group-title="📺 央视频道",CCTV5
+http://183.16.200.23:55555/udp/239.77.0.170:5146
+http://113.95.147.10:8880/udp/239.77.0.177:5146
+http://14.157.24.38:2345/rtp/239.77.0.170:5146
+http://121.10.7.16:4000/udp/239.77.0.177:5146
+http://120.198.86.186:9901/tsfile/live/1024_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1024_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1022_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://home.szjim.top:4000/udp/239.77.0.177:5146
+http://14.127.213.91:4022/udp/239.77.0.170:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.0.177:5146
+#EXTINF:-1 group-title="📺 央视频道",CCTV5+
+http://113.95.147.10:8880/udp/239.77.1.31:5146
+http://183.16.200.23:55555/udp/239.77.0.87:5146
+http://183.31.11.44:8000/udp/239.77.0.87:5146
+http://119.136.112.53:8888/udp/239.77.1.31:5146
+http://120.198.86.186:9901/tsfile/live/1025_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1025_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1023_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://rfx2025.shunderen.top:2345/udp/239.77.0.87:5146
+http://121.10.7.16:4000/udp/239.77.1.31:5146
+http://vpn.jk960.cn:8686/rtp/239.77.0.87:5146
+#EXTINF:-1 group-title="📺 央视频道",CCTV6
+http://14.127.213.91:4022/udp/239.77.0.171:5146
+http://183.16.200.23:55555/rtp/239.77.0.35:5146
+http://113.95.147.10:8880/udp/239.77.0.178:5146
+http://121.10.7.16:4000/udp/239.77.0.178:5146
+http://119.136.112.53:8888/udp/239.77.0.171:5146
+http://120.196.235.42:9901/tsfile/live/1026_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1026_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.31.11.44:8000/udp/239.77.0.171:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.0.171:5146
+http://120.238.84.45:9901/tsfile/live/1024_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📺 央视频道",CCTV7
+http://14.127.213.91:4022/udp/239.77.0.138:5146
+http://113.95.147.10:8880/udp/239.77.1.159:5146
+http://121.10.7.16:4000/udp/239.77.0.138:5146
+http://183.31.11.44:8000/udp/239.77.0.138:5146
+http://home.szjim.top:4000/udp/239.77.1.159:5146
+http://183.16.200.23:55555/rtp/239.77.1.159:5146
+http://120.196.235.42:9901/tsfile/live/1027_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1027_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://119.136.112.53:8888/udp/239.77.1.159:5146
+http://120.238.84.45:9901/tsfile/live/1025_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📺 央视频道",CCTV8
+http://183.16.200.23:55555/udp/239.77.0.172:5146
+http://113.95.147.10:8880/udp/239.77.0.172:5146
+http://121.10.7.16:4000/udp/239.77.0.172:5146
+http://120.198.86.186:9901/tsfile/live/1028_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1028_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1026_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://14.127.213.91:4022/udp/239.77.0.172:5146
+http://183.31.11.44:8000/udp/239.77.0.172:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.0.172:5146
+http://home.szjim.top:4000/udp/239.77.0.172:5146
+#EXTINF:-1 group-title="📺 央视频道",CCTV9
+http://183.16.200.23:55555/udp/239.77.1.160:5146
+http://14.127.213.91:4022/udp/239.77.0.135:5146
+http://121.10.7.16:4000/udp/239.77.0.135:5146
+http://113.95.147.10:8880/udp/239.77.0.135:5146
+http://120.196.235.42:9901/tsfile/live/1029_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1029_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.31.11.44:8000/udp/239.77.0.135:5146
+http://120.238.84.45:9901/tsfile/live/1027_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://119.136.112.53:8888/udp/239.77.1.160:5146
+http://home.szjim.top:4000/udp/239.77.1.160:5146
+#EXTINF:-1 group-title="📺 央视频道",CCTV10
+http://183.16.200.23:55555/udp/239.77.0.134:5146
+http://121.10.7.16:4000/udp/239.77.0.134:5146
+http://113.95.147.10:8880/udp/239.77.0.134:5146
+http://120.198.86.186:9901/tsfile/live/1030_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://14.127.213.91:4022/udp/239.77.1.113:5146
+http://home.szjim.top:4000/udp/239.77.0.134:5146
+http://183.31.11.44:8000/udp/239.77.1.113:5146
+http://120.196.235.42:9901/tsfile/live/1030_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1028_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://rfx2025.shunderen.top:2345/udp/239.77.1.113:5146
+#EXTINF:-1 group-title="📺 央视频道",CCTV11
+http://113.95.147.10:8880/udp/239.77.1.238:5146
+http://183.16.200.23:55555/udp/239.77.1.238:5146
+http://120.196.235.42:9901/tsfile/live/1031_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1031_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://121.10.7.16:4000/udp/239.77.1.238:5146
+http://120.238.84.45:9901/tsfile/live/1029_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.31.11.44:8000/udp/239.77.1.238:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.1.238:5146
+http://14.127.213.91:4022/udp/239.77.1.238:5146
+http://home.szjim.top:4000/udp/239.77.1.238:5146
+#EXTINF:-1 group-title="📺 央视频道",CCTV12
+http://113.95.147.10:8880/udp/239.77.1.109:5146
+http://121.10.7.16:4000/udp/239.77.0.136:5146
+http://183.16.200.23:55555/rtp/239.77.0.41:5146
+http://183.31.11.44:8000/udp/239.77.1.109:5146
+http://120.198.86.186:9901/tsfile/live/1032_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1032_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1030_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://home.szjim.top:4000/udp/239.77.1.109:5146
+http://14.127.213.91:4022/udp/239.77.1.109:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.1.109:5146
+#EXTINF:-1 group-title="📺 央视频道",CCTV13
+http://121.10.7.16:4000/udp/239.77.0.188:5146
+http://113.95.147.10:8880/udp/239.77.0.188:5146
+http://183.16.200.23:55555/rtp/239.77.0.42:5146
+http://120.196.235.42:9901/tsfile/live/1033_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1033_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://14.127.213.91:4022/udp/239.77.0.188:5146
+http://119.136.112.53:8888/udp/239.77.0.188:5146
+http://120.238.84.45:9901/tsfile/live/1031_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://home.szjim.top:4000/udp/239.253.43.196:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.0.188:5146
+#EXTINF:-1 group-title="📺 央视频道",CCTV14
+http://121.10.7.16:4000/udp/239.77.1.161:5146
+http://183.16.200.23:55555/rtp/239.77.0.43:5146
+http://113.95.147.10:8880/udp/239.77.1.161:5146
+http://120.198.86.186:9901/tsfile/live/1034_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1034_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://home.szjim.top:4000/udp/239.77.1.161:5146
+http://120.238.84.45:9901/tsfile/live/1032_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://14.127.213.91:4022/udp/239.77.0.133:5146
+http://183.31.11.44:8000/rtp/239.77.0.133:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.1.161:5146
+#EXTINF:-1 group-title="📺 央视频道",CCTV15
+http://113.95.147.10:8880/udp/239.77.1.239:5146
+http://183.16.200.23:55555/udp/239.77.1.239:5146
+http://119.136.112.53:8888/udp/239.77.1.239:5146
+http://120.198.86.186:9901/tsfile/live/1035_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1033_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1035_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://121.10.7.16:4000/udp/239.77.1.239:5146
+http://183.31.11.44:8000/udp/239.77.1.239:5146
+http://14.127.213.91:4022/udp/239.77.1.239:5146
+http://home.szjim.top:4000/udp/239.77.1.239:5146
+#EXTINF:-1 group-title="📺 央视频道",CCTV16
+http://120.198.86.186:9901/tsfile/live/1094_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📺 央视频道",CCTV17
+http://183.16.200.23:55555/udp/239.77.1.121:5146
+http://113.95.147.10:8880/udp/239.77.1.121:5146
+http://120.198.86.186:9901/tsfile/live/1130_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1048_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://119.136.112.53:8888/udp/239.77.1.121:5146
+http://121.10.7.16:4000/rtp/239.77.0.115:5146
+http://183.31.11.44:8000/udp/239.77.1.121:5146
+http://14.127.213.91:4022/udp/239.77.1.121:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.1.121:5146
+http://home.szjim.top:4000/udp/239.77.1.121:5146
+#EXTINF:-1 group-title="📺 央视频道",CETV1
+http://120.198.86.186:9901/tsfile/live/1077_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1125_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1061_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.16.200.23:55555/rtp/239.77.0.200:5146
+http://183.16.200.23:55555/rtp/239.77.1.222:5146
+#EXTINF:-1 group-title="📺 央视频道",CETV2
+http://183.16.200.23:55555/rtp/239.77.0.28:5146
+http://183.16.200.23:55555/rtp/239.77.1.69:5146
+#EXTINF:-1 group-title="📺 央视频道",CETV4
+http://183.16.200.23:55555/rtp/239.253.43.114:5146
+http://183.16.200.23:55555/rtp/239.253.43.40:5146
+#EXTINF:-1 group-title="📺 央视频道",CETV早期教育
+http://183.16.200.23:55555/rtp/239.77.0.180:5146
+http://183.16.200.23:55555/rtp/239.77.1.114:5146
+http://183.16.200.23:55555/rtp/239.77.1.122:5146
+http://121.10.7.16:4000/rtp/239.77.0.180:5146
+#EXTINF:-1 group-title="📺 央视频道",CGTN
+http://183.16.200.23:55555/udp/239.77.0.199:5146
+http://113.95.147.10:8880/udp/239.77.0.199:5146
+http://183.16.200.23:55555/rtp/239.77.1.27:5146
+http://183.16.200.23:55555/rtp/239.77.0.45:5146
+http://183.31.11.44:8000/udp/239.77.0.45:5146
+http://119.136.112.53:8888/udp/239.77.1.27:5146
+http://121.10.7.16:4000/udp/239.77.0.199:5146
+http://home.szjim.top:4000/udp/239.77.1.27:5146
+http://14.127.213.91:4022/udp/239.77.1.27:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.1.27:5146
+#EXTINF:-1 group-title="📺 央视频道",CGTN纪录
+http://183.16.200.23:55555/rtp/239.253.43.122:5146
+#EXTINF:-1 group-title="📺 央视频道",CGTN阿语
+http://home.szjim.top:4000/udp/239.253.43.200:5146
+http://183.16.200.23:55555/udp/239.253.43.200:5146
+http://121.10.7.16:4000/udp/239.253.43.200:5146
+http://113.95.147.10:8880/udp/239.253.43.200:5146
+http://183.31.11.44:8000/udp/239.253.43.200:5146
+http://183.16.200.23:55555/rtp/239.253.43.200:5146
+http://rfx2025.shunderen.top:2345/udp/239.253.43.200:5146
+#EXTINF:-1 group-title="📺 央视频道",CGTN俄语
+http://14.127.213.91:4022/udp/239.253.43.201:5146
+http://183.16.200.23:55555/udp/239.253.43.201:5146
+http://121.10.7.16:4000/udp/239.253.43.201:5146
+http://113.95.147.10:8880/udp/239.253.43.201:5146
+http://183.16.200.23:55555/rtp/239.253.43.201:5146
+http://183.31.11.44:8000/udp/239.253.43.201:5146
+http://rfx2025.shunderen.top:2345/udp/239.253.43.201:5146
+http://home.szjim.top:4000/udp/239.253.43.201:5146
+#EXTINF:-1 group-title="📺 央视频道",CGTN西语
+http://113.95.147.10:8880/udp/239.77.0.221:5146
+http://183.16.200.23:55555/udp/239.77.0.221:5146
+http://121.10.7.16:4000/udp/239.77.0.221:5146
+http://home.szjim.top:4000/udp/239.77.0.221:5146
+http://183.31.11.44:8000/udp/239.77.0.221:5146
+http://183.16.200.23:55555/rtp/239.77.0.221:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.0.221:5146
+#EXTINF:-1 group-title="📺 央视频道",CGTN法语
+http://121.10.7.16:4000/udp/239.77.0.228:5146
+http://113.95.147.10:8880/udp/239.77.0.228:5146
+http://183.16.200.23:55555/udp/239.77.0.228:5146
+http://14.127.213.91:4022/udp/239.77.0.228:5146
+http://183.16.200.23:55555/rtp/239.77.0.228:5146
+http://183.31.11.44:8000/udp/239.77.0.228:5146
+http://119.136.112.53:8888/udp/239.77.0.228:5146
+http://home.szjim.top:4000/udp/239.77.0.228:5146
+#EXTINF:-1 group-title="📡 卫视频道",重庆卫视
+http://183.16.200.23:55555/rtp/239.77.0.182:5146
+http://120.198.86.186:9901/tsfile/live/1073_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1068_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1063_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.16.200.23:55555/rtp/239.77.1.162:5146
+#EXTINF:-1 group-title="📡 卫视频道",江苏卫视
+http://113.95.147.10:8880/udp/239.77.0.90:5146
+http://183.16.200.23:55555/udp/239.77.0.90:5146
+http://119.136.112.53:8888/udp/239.77.1.149:5146
+http://120.198.86.186:9901/tsfile/live/1060_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1050_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1045_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.31.11.44:8000/udp/239.77.0.48:5146
+http://121.10.7.16:4000/rtp/239.77.1.18:5146
+http://14.127.213.91:4022/udp/239.77.0.126:5146
+http://home.szjim.top:4000/udp/239.77.1.149:5146
+#EXTINF:-1 group-title="📡 卫视频道",浙江卫视
+http://183.16.200.23:55555/udp/239.77.0.89:5146
+http://121.10.7.16:4000/udp/239.77.0.89:5146
+http://183.31.11.44:8000/udp/239.77.1.32:5146
+http://120.196.235.42:9901/tsfile/live/1049_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1044_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://113.95.147.10:8880/udp/239.77.0.125:5146
+http://home.szjim.top:4000/udp/239.77.0.125:5146
+http://14.127.213.91:4022/udp/239.77.1.32:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.1.33:5146
+http://120.198.86.186:9901/tsfile/live/1059_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📡 卫视频道",东方卫视
+http://183.16.200.23:55555/rtp/239.77.0.98:5146
+http://120.196.235.42:9901/tsfile/live/1051_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1061_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1046_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://113.95.147.10:8880/udp/239.77.0.49:5146
+http://121.10.7.16:4000/udp/239.77.0.49:5146
+http://183.31.11.44:8000/udp/239.77.0.49:5146
+http://14.127.213.91:4022/udp/239.77.0.49:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.0.49:5146
+http://home.szjim.top:4000/udp/239.77.0.49:5146
+#EXTINF:-1 group-title="📡 卫视频道",深圳卫视
+http://183.16.200.23:55555/rtp/239.77.0.92:5146
+http://121.10.7.16:4000/udp/239.77.0.130:5146
+http://113.95.147.10:8880/udp/239.77.0.130:5146
+http://120.196.235.42:9901/tsfile/live/1059_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.31.11.44:8000/udp/239.77.0.130:5146
+http://120.198.86.186:9901/tsfile/live/1067_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://home.szjim.top:4000/udp/239.77.0.92:5146
+http://119.136.112.53:8888/udp/239.77.1.21:5146
+http://14.127.213.91:4022/udp/239.77.1.3:5146
+http://120.238.84.45:9901/tsfile/live/1054_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📡 卫视频道",北京卫视
+http://183.16.200.23:55555/rtp/239.77.0.91:5146
+http://113.95.147.10:8880/udp/239.77.0.91:5146
+http://120.196.235.42:9901/tsfile/live/1055_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1063_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1050_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://14.157.24.38:2345/rtp/239.77.0.232:5146
+http://119.136.112.53:8888/udp/239.77.1.151:5146
+http://121.10.7.16:4000/udp/239.77.1.4:5146
+http://183.31.11.44:8000/udp/239.77.1.4:5146
+http://home.szjim.top:4000/udp/239.77.1.4:5146
+#EXTINF:-1 group-title="📡 卫视频道",山东卫视
+http://113.95.147.10:8880/udp/239.77.0.94:5146
+http://183.16.200.23:55555/udp/239.77.0.94:5146
+http://120.196.235.42:9901/tsfile/live/1057_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1065_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://121.10.7.16:4000/udp/239.77.1.153:5146
+http://home.szjim.top:4000/udp/239.77.1.142:5146
+http://120.238.84.45:9901/tsfile/live/1052_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://119.136.112.53:8888/udp/239.77.0.132:5146
+http://183.31.11.44:8000/udp/239.77.0.94:5146
+http://14.127.213.91:4022/udp/239.77.0.94:5146
+#EXTINF:-1 group-title="📡 卫视频道",天津卫视
+http://183.16.200.23:55555/udp/239.77.1.141:5146
+http://121.10.7.16:4000/udp/239.77.0.97:5146
+http://120.238.84.45:9901/tsfile/live/1051_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://113.95.147.10:8880/udp/239.77.0.97:5146
+http://120.196.235.42:9901/tsfile/live/1056_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1064_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://119.136.112.53:8888/udp/239.77.1.37:5146
+http://home.szjim.top:4000/udp/239.77.1.141:5146
+http://14.127.213.91:4022/udp/239.77.0.131:5146
+http://183.31.11.44:8000/udp/239.77.1.37:5146
+#EXTINF:-1 group-title="📡 卫视频道",贵州卫视
+http://183.16.200.23:55555/udp/239.77.1.221:5146
+http://183.16.200.23:55555/rtp/239.77.0.230:5146
+http://121.10.7.16:4000/udp/239.77.1.221:5146
+http://home.szjim.top:4000/udp/239.77.0.230:5146
+http://183.16.200.23:55555/udp/239.77.0.230:5146
+http://120.198.86.186:9901/tsfile/live/1071_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1057_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1062_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://113.95.147.10:8880/udp/239.77.0.230:5146
+http://183.31.11.44:8000/udp/239.77.1.221:5146
+#EXTINF:-1 group-title="📡 卫视频道",四川卫视
+http://183.16.200.23:55555/rtp/239.77.0.159:5146
+http://home.szjim.top:4000/udp/239.77.1.215:5146
+http://121.10.7.16:4000/udp/239.77.1.215:5146
+http://121.10.7.16:4000/udp/239.77.1.30:5146
+http://120.198.86.186:9901/tsfile/live/1072_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1063_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1058_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://113.95.147.10:8880/udp/239.77.1.215:5146
+http://14.127.213.91:4022/udp/239.77.1.215:5146
+http://183.31.11.44:8000/udp/239.77.1.30:5146
+#EXTINF:-1 group-title="📡 卫视频道",云南卫视
+http://183.16.200.23:55555/rtp/239.253.43.100:5146
+http://183.16.200.23:55555/rtp/239.253.43.37:5146
+http://120.198.86.186:9901/tsfile/live/1081_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1069_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📡 卫视频道",广西卫视
+http://183.16.200.23:55555/rtp/239.77.0.139:5146
+http://120.198.86.186:9901/tsfile/live/1082_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://121.10.7.16:4000/rtp/239.77.0.139:5146
+http://183.16.200.23:55555/rtp/239.253.43.36:5146
+http://120.238.84.45:9901/tsfile/live/1067_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📡 卫视频道",黑龙江卫视
+http://121.10.7.16:4000/udp/239.77.0.124:5146
+http://113.95.147.10:8880/udp/239.77.0.124:5146
+http://183.16.200.23:55555/udp/239.77.0.93:5146
+http://113.95.147.10:8880/udp/239.77.0.93:5146
+http://home.szjim.top:4000/udp/239.77.1.179:5146
+http://119.136.112.53:8888/udp/239.77.1.179:5146
+http://120.196.235.42:9901/tsfile/live/1054_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1049_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.31.11.44:8000/udp/239.77.1.6:5146
+http://120.198.86.186:9901/tsfile/live/1070_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📡 卫视频道",安徽卫视
+http://121.10.7.16:4000/udp/239.77.0.183:5146
+http://183.16.200.23:55555/rtp/239.77.0.183:5146
+http://113.95.147.10:8880/udp/239.77.0.183:5146
+http://183.31.11.44:8000/udp/239.77.0.183:5146
+http://120.198.86.186:9901/tsfile/live/1062_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1060_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1065_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://home.szjim.top:4000/udp/239.77.1.92:5146
+http://14.127.213.91:4022/udp/239.77.1.92:5146
+http://119.136.112.53:8888/udp/239.77.1.157:5146
+#EXTINF:-1 group-title="📡 卫视频道",山西卫视
+http://183.16.200.23:55555/rtp/239.77.0.69:5146
+http://183.16.200.23:55555/rtp/239.77.1.74:5146
+http://120.198.86.186:9901/tsfile/live/1084_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1078_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1071_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📡 卫视频道",江西卫视
+http://183.16.200.23:55555/udp/239.77.0.149:5146
+http://113.95.147.10:8880/udp/239.77.0.149:5146
+http://121.10.7.16:4000/udp/239.77.1.219:5146
+http://119.136.112.53:8888/udp/239.77.0.149:5146
+http://120.196.235.42:9901/tsfile/live/1058_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1053_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.31.11.44:8000/udp/239.77.0.149:5146
+http://home.szjim.top:4000/udp/239.77.1.219:5146
+http://120.198.86.186:9901/tsfile/live/1066_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://14.127.213.91:4022/udp/239.77.1.219:5146
+#EXTINF:-1 group-title="📡 卫视频道",湖北卫视
+http://121.10.7.16:4000/udp/239.77.0.128:5146
+http://183.16.200.23:55555/udp/239.77.0.128:5146
+http://113.95.147.10:8880/udp/239.77.0.128:5146
+http://home.szjim.top:4000/udp/239.77.0.95:5146
+http://119.136.112.53:8888/udp/239.77.1.93:5146
+http://120.198.86.186:9901/tsfile/live/1068_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1060_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1055_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://14.127.213.91:4022/udp/239.77.1.174:5146
+http://183.31.11.44:8000/udp/239.77.0.128:5146
+#EXTINF:-1 group-title="📡 卫视频道",旅游卫视
+http://183.16.200.23:55555/rtp/239.253.43.35:5146
+http://183.16.200.23:55555/rtp/239.253.43.101:5146
+http://121.10.7.16:4000/rtp/239.253.43.35:5146
+http://120.198.86.186:9901/tsfile/live/1087_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1075_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📡 卫视频道",陕西卫视
+http://183.16.200.23:55555/rtp/239.77.0.68:5146
+http://120.196.235.42:9901/tsfile/live/1077_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1083_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.16.200.23:55555/rtp/239.77.1.54:5146
+http://120.238.84.45:9901/tsfile/live/1070_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📡 卫视频道",东南卫视
+http://183.16.200.23:55555/rtp/239.77.0.146:5146
+http://120.196.235.42:9901/tsfile/live/1070_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.16.200.23:55555/rtp/239.77.1.104:5146
+http://120.198.86.186:9901/tsfile/live/1075_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1065_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📡 卫视频道",厦门卫视
+http://183.16.200.23:55555/rtp/239.77.0.96:5146
+http://120.198.86.186:9901/tsfile/live/1093_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📡 卫视频道",吉林卫视
+http://183.16.200.23:55555/rtp/239.77.0.150:5146
+http://120.196.235.42:9901/tsfile/live/1071_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.16.200.23:55555/rtp/239.77.1.111:5146
+http://120.198.86.186:9901/tsfile/live/1076_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1066_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📡 卫视频道",辽宁卫视
+http://183.16.200.23:55555/udp/239.77.0.123:5146
+http://121.10.7.16:4000/udp/239.77.0.123:5146
+http://119.136.112.53:8888/udp/239.77.1.103:5146
+http://120.238.84.45:9901/tsfile/live/1056_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1069_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://14.127.213.91:4022/udp/239.77.0.123:5146
+http://113.95.147.10:8880/udp/239.77.1.103:5146
+http://home.szjim.top:4000/udp/239.77.1.103:5146
+http://120.196.235.42:9901/tsfile/live/1061_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.31.11.44:8000/udp/239.77.1.103:5146
+#EXTINF:-1 group-title="📡 卫视频道",内蒙古卫视
+http://183.16.200.23:55555/rtp/239.77.0.70:5146
+http://183.16.200.23:55555/rtp/239.77.1.55:5146
+http://121.10.7.16:4000/rtp/239.77.1.55:5146
+http://121.10.7.16:4000/rtp/239.77.0.70:5146
+http://120.198.86.186:9901/tsfile/live/1085_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📡 卫视频道",湖南卫视
+http://183.16.200.23:55555/udp/239.77.1.29:5146
+http://113.95.147.10:8880/udp/239.77.0.88:5146
+http://home.szjim.top:4000/udp/239.77.1.5:5146
+http://119.136.112.53:8888/udp/239.77.0.46:5146
+http://121.10.7.16:4000/udp/239.77.0.46:5146
+http://120.196.235.42:9901/tsfile/live/1048_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1043_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://14.127.213.91:4022/udp/239.77.1.29:5146
+http://120.198.86.186:9901/tsfile/live/1058_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.31.11.44:8000/udp/239.77.0.127:5146
+#EXTINF:-1 group-title="📡 卫视频道",广东卫视
+http://183.16.200.23:55555/rtp/239.77.1.152:5146
+http://121.10.7.16:4000/udp/239.77.0.166:5146
+http://113.95.147.10:8880/udp/239.77.0.166:5146
+http://14.157.24.38:2345/rtp/239.77.0.84:5146
+http://183.31.11.44:8000/udp/239.77.0.84:5146
+http://120.198.86.186:9901/tsfile/live/1010_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1010_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1008_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://rfx2025.shunderen.top:2345/udp/239.77.1.152:5146
+http://14.127.213.91:4022/udp/239.77.1.2:5146
+#EXTINF:-1 group-title="📡 卫视频道",大湾区卫视
+http://183.16.200.23:55555/rtp/239.77.0.215:5146
+http://113.95.147.10:8880/udp/239.77.1.12:5146
+http://183.16.200.23:55555/udp/239.77.1.12:5146
+http://183.16.200.23:55555/rtp/239.77.1.12:5146
+http://183.16.200.23:55555/udp/239.77.0.215:5146
+http://119.136.112.53:8888/udp/239.77.0.215:5146
+http://121.10.7.16:4000/udp/239.77.0.215:5146
+http://183.31.11.44:8000/udp/239.77.0.9:5146
+http://home.szjim.top:4000/udp/239.77.0.9:5146
+http://14.127.213.91:4022/udp/239.77.1.12:5146
+#EXTINF:-1 group-title="📡 卫视频道",河南卫视
+http://183.16.200.23:55555/rtp/239.77.0.17:5146
+http://183.16.200.23:55555/rtp/239.77.1.229:5146
+http://121.10.7.16:4000/rtp/239.77.0.17:5146
+http://120.238.84.45:9901/tsfile/live/1068_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📡 卫视频道",河北卫视
+http://183.16.200.23:55555/rtp/239.77.0.148:5146
+http://121.10.7.16:4000/rtp/239.77.0.148:5146
+http://183.16.200.23:55555/rtp/239.77.1.214:5146
+http://120.198.86.186:9901/tsfile/live/1074_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1064_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1069_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📡 卫视频道",宁夏卫视
+http://183.16.200.23:55555/rtp/239.77.1.28:5146
+http://183.16.200.23:55555/rtp/239.77.0.49:5146
+http://183.16.200.23:55555/rtp/239.77.0.73:5146
+http://183.16.200.23:55555/rtp/239.77.1.246:5146
+http://120.196.235.42:9901/tsfile/live/1083_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1088_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1076_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📡 卫视频道",甘肃卫视
+http://183.16.200.23:55555/rtp/239.77.0.189:5146
+http://183.16.200.23:55555/rtp/239.77.1.57:5146
+http://121.10.7.16:4000/rtp/239.77.0.189:5146
+http://120.198.86.186:9901/tsfile/live/1091_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1079_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📡 卫视频道",青海卫视
+http://183.16.200.23:55555/rtp/239.253.43.125:5146
+http://183.16.200.23:55555/rtp/239.77.1.70:5146
+http://121.10.7.16:4000/rtp/239.253.43.125:5146
+http://120.198.86.186:9901/tsfile/live/1086_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1073_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📡 卫视频道",新疆卫视
+http://183.16.200.23:55555/rtp/239.253.43.202:5146
+http://183.16.200.23:55555/rtp/239.77.0.47:5146
+http://183.16.200.23:55555/rtp/239.77.0.75:5146
+http://121.10.7.16:4000/rtp/239.253.43.202:5146
+http://121.10.7.16:4000/rtp/239.77.0.75:5146
+http://121.10.7.16:4000/rtp/239.77.0.47:5146
+http://121.10.7.16:4000/rtp/239.77.1.25:5146
+http://120.198.86.186:9901/tsfile/live/1090_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.16.200.23:55555/rtp/239.77.1.25:5146
+#EXTINF:-1 group-title="📡 卫视频道",西藏卫视
+http://183.16.200.23:55555/rtp/239.77.1.26:5146
+http://183.16.200.23:55555/rtp/239.77.0.74:5146
+http://121.10.7.16:4000/rtp/239.77.0.74:5146
+http://183.16.200.23:55555/rtp/239.77.0.46:5146
+http://120.198.86.186:9901/tsfile/live/1089_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1084_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1077_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📡 卫视频道",兵团卫视
+http://183.16.200.23:55555/rtp/239.77.1.29:5146
+http://183.16.200.23:55555/rtp/239.77.0.77:5146
+http://183.16.200.23:55555/rtp/239.77.0.48:5146
+http://120.238.84.45:9901/tsfile/live/1080_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1087_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1092_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📡 卫视频道",三沙卫视
+http://121.10.7.16:4000/rtp/239.253.43.113:5146
+http://183.16.200.23:55555/rtp/239.77.1.117:5146
+http://183.16.200.23:55555/rtp/239.253.43.113:5146
+#EXTINF:-1 group-title="📡 卫视频道",延边卫视
+http://183.16.200.23:55555/rtp/239.77.1.99:5146
+http://183.16.200.23:55555/rtp/239.77.0.10:5146
+#EXTINF:-1 group-title="📡 卫视频道",金鹰卡通
+http://183.16.200.23:55555/rtp/239.77.0.164:5146
+http://183.16.200.23:55555/rtp/239.77.1.52:5146
+http://120.196.235.42:9901/tsfile/live/1039_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1055_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1036_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📡 卫视频道",嘉佳卡通
+http://183.16.200.23:55555/udp/239.77.0.13:5146
+http://113.95.147.10:8880/udp/239.77.0.13:5146
+http://119.136.112.53:8888/udp/239.77.1.15:5146
+http://121.10.7.16:4000/udp/239.77.0.179:5146
+http://120.196.235.42:9901/tsfile/live/1041_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1038_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://14.127.213.91:4022/udp/239.77.1.15:5146
+http://183.31.11.44:8000/udp/239.77.1.15:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.0.13:5146
+http://home.szjim.top:4000/udp/239.77.0.179:5146
+#EXTINF:-1 group-title="📡 卫视频道",哈哈炫动
+http://120.196.235.42:9901/tsfile/live/1040_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1037_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📡 卫视频道",卡酷少儿
+http://183.16.200.23:55555/rtp/239.77.0.79:5146
+http://120.198.86.186:9901/tsfile/live/1054_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.16.200.23:55555/rtp/239.77.1.50:5146
+#EXTINF:-1 group-title="📡 卫视频道",山东教育卫视
+http://183.16.200.23:55555/rtp/239.77.0.83:5146
+http://121.10.7.16:4000/rtp/239.77.1.35:5146
+http://120.238.84.45:9901/tsfile/live/1062_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.16.200.23:55555/rtp/239.77.1.35:5146
+#EXTINF:-1 group-title="🌴 广东频道",广东珠江
+http://14.127.213.91:4022/udp/239.77.0.1:5146
+http://121.10.7.16:4000/udp/239.77.0.114:5146
+http://183.16.200.23:55555/udp/239.77.0.114:5146
+http://113.95.147.10:8880/udp/239.77.0.114:5146
+http://183.31.11.44:8000/udp/239.77.0.114:5146
+http://vpn.jk960.cn:8686/rtp/239.77.0.1:5146
+http://120.196.235.42:9901/tsfile/live/1011_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1009_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://home.szjim.top:4000/udp/239.77.0.1:5146
+http://14.157.24.38:2345/rtp/239.77.0.1:5146
+#EXTINF:-1 group-title="🌴 广东频道",广东新闻
+http://121.10.7.16:4000/udp/239.77.0.173:5146
+http://113.95.147.10:8880/udp/239.77.0.4:5146
+http://183.16.200.23:55555/udp/239.77.0.4:5146
+http://14.157.24.38:2345/rtp/239.77.0.173:5146
+http://119.136.112.53:8888/udp/239.77.0.173:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.0.173:5146
+http://120.198.86.186:9901/tsfile/live/1012_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1012_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1010_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://14.127.213.91:4022/udp/239.77.0.173:5146
+#EXTINF:-1 group-title="🌴 广东频道",广东影视
+http://14.127.213.91:4022/udp/239.77.0.217:5146
+http://183.16.200.23:55555/rtp/239.77.0.217:5146
+http://183.16.200.23:55555/udp/239.77.0.11:5146
+http://14.157.24.38:2345/rtp/239.77.0.217:5146
+http://113.95.147.10:8880/udp/239.77.0.217:5146
+http://121.10.7.16:4000/udp/239.77.0.11:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.0.217:5146
+http://120.198.86.186:9901/tsfile/live/1018_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.31.11.44:8000/udp/239.77.0.11:5146
+http://home.szjim.top:4000/udp/239.77.0.217:5146
+#EXTINF:-1 group-title="🌴 广东频道",广东民生
+http://121.10.7.16:4000/udp/239.77.0.225:5146
+http://183.16.200.23:55555/udp/239.77.0.5:5146
+http://113.95.147.10:8880/udp/239.77.0.225:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.0.225:5146
+http://120.198.86.186:9901/tsfile/live/1013_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1013_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1011_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://14.157.24.38:2345/rtp/239.77.0.225:5146
+http://home.szjim.top:4000/udp/239.77.0.225:5146
+http://119.136.112.53:8888/udp/239.77.0.5:5146
+#EXTINF:-1 group-title="🌴 广东频道",广东少儿
+http://183.16.200.23:55555/udp/239.77.0.12:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.0.250:5146
+http://113.95.147.10:8880/udp/239.77.0.250:5146
+http://183.16.200.23:55555/udp/239.77.0.250:5146
+http://home.szjim.top:4000/udp/239.77.0.250:5146
+http://121.10.7.16:4000/rtp/239.77.0.250:5146
+http://14.157.24.38:2345/rtp/239.77.0.250:5146
+http://120.198.86.186:9901/tsfile/live/1019_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.31.11.44:8000/udp/239.77.0.12:5146
+http://119.136.112.53:8888/udp/239.77.0.12:5146
+#EXTINF:-1 group-title="🌴 广东频道",广东经济科教
+http://home.szjim.top:4000/udp/239.77.0.85:5146
+http://121.10.7.16:4000/udp/239.77.0.8:5146
+http://113.95.147.10:8880/udp/239.77.0.85:5146
+http://183.16.200.23:55555/udp/239.77.0.8:5146
+http://113.95.147.10:8880/udp/239.77.0.8:5146
+http://183.16.200.23:55555/udp/239.77.0.85:5146
+http://183.16.200.23:55555/rtp/239.77.0.85:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.0.8:5146
+http://120.198.86.186:9901/tsfile/live/1016_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.31.11.44:8000/udp/239.77.0.167:5146
+#EXTINF:-1 group-title="🌴 广东频道",岭南戏曲
+http://113.95.147.10:8880/udp/239.77.0.16:5146
+http://183.16.200.23:55555/rtp/239.77.0.122:5146
+http://183.16.200.23:55555/udp/239.77.0.16:5146
+http://121.10.7.16:4000/rtp/239.77.0.122:5146
+http://120.238.84.45:9901/tsfile/live/1095_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://121.10.7.16:4000/udp/239.77.0.16:5146
+http://183.31.11.44:8000/udp/239.77.0.16:5146
+http://home.szjim.top:4000/udp/239.77.0.16:5146
+http://119.136.112.53:8888/udp/239.77.0.16:5146
+#EXTINF:-1 group-title="🌴 广东频道",广东体育
+http://183.16.200.23:55555/rtp/239.77.0.112:5146
+http://121.10.7.16:4000/udp/239.77.0.112:5146
+http://home.szjim.top:4000/udp/239.77.1.97:5146
+http://183.31.11.44:8000/udp/239.77.1.97:5146
+http://113.95.147.10:8880/udp/239.77.0.6:5146
+http://120.196.235.42:9901/tsfile/live/1014_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1012_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://14.127.213.91:4022/udp/239.77.1.97:5146
+http://120.198.86.186:9901/tsfile/live/1014_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://119.136.112.53:8888/udp/239.77.0.168:5146
+#EXTINF:-1 group-title="🌴 广东频道",广州综合
+http://183.16.200.23:55555/udp/239.253.43.71:5146
+http://121.10.7.16:4000/udp/239.253.43.71:5146
+http://183.16.200.23:55555/rtp/239.253.43.71:5146
+http://121.10.7.16:4000/rtp/239.253.43.71:5146
+http://home.szjim.top:4000/udp/239.253.43.71:5146
+http://113.95.147.10:8880/udp/239.253.43.71:5146
+http://14.127.213.91:4022/udp/239.253.43.71:5146
+http://120.196.235.42:9901/tsfile/live/1043_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://rfx2025.shunderen.top:2345/udp/239.253.43.71:5146
+#EXTINF:-1 group-title="🌴 广东频道",广州新闻
+http://183.16.200.23:55555/udp/239.253.43.72:5146
+http://121.10.7.16:4000/udp/239.253.43.72:5146
+http://121.10.7.16:4000/rtp/239.253.43.72:5146
+http://113.95.147.10:8880/udp/239.253.43.72:5146
+http://183.16.200.23:55555/rtp/239.253.43.72:5146
+http://home.szjim.top:4000/udp/239.253.43.72:5146
+#EXTINF:-1 group-title="🌴 广东频道",深圳少儿
+http://113.95.147.10:8880/udp/239.77.1.244:5146
+http://121.10.7.16:4000/rtp/239.77.1.244:5146
+http://home.szjim.top:4000/udp/239.77.1.38:5146
+http://183.16.200.23:55555/udp/239.77.1.244:5146
+http://121.10.7.16:4000/udp/239.77.1.38:5146
+http://113.95.147.10:8880/udp/239.77.1.38:5146
+http://183.16.200.23:55555/rtp/239.77.1.244:5146
+http://183.16.200.23:55555/udp/239.77.1.38:5146
+http://home.szjim.top:4000/udp/239.77.1.244:5146
+http://121.10.7.16:4000/udp/239.77.1.244:5146
+#EXTINF:-1 group-title="🌴 广东频道",深圳电视剧
+http://121.10.7.16:4000/udp/239.77.1.125:5146
+http://121.10.7.16:4000/udp/239.77.1.7:5146
+http://183.16.200.23:55555/udp/239.77.1.125:5146
+http://113.95.147.10:8880/udp/239.77.1.7:5146
+http://183.16.200.23:55555/rtp/239.77.1.125:5146
+http://183.16.200.23:55555/rtp/239.77.1.177:5146
+http://183.16.200.23:55555/udp/239.77.1.7:5146
+http://home.szjim.top:4000/udp/239.77.1.7:5146
+http://183.31.11.44:8000/udp/239.77.1.7:5146
+http://119.136.112.53:8888/udp/239.77.1.7:5146
+#EXTINF:-1 group-title="🌴 广东频道",深圳财经
+http://183.16.200.23:55555/udp/239.77.1.22:5146
+http://121.10.7.16:4000/udp/239.77.1.22:5146
+http://home.szjim.top:4000/udp/239.77.1.22:5146
+http://113.95.147.10:8880/udp/239.77.1.22:5146
+#EXTINF:-1 group-title="🌴 广东频道",深圳都市
+http://113.95.147.10:8880/udp/239.77.1.124:5146
+http://121.10.7.16:4000/udp/239.77.1.124:5146
+http://183.16.200.23:55555/rtp/239.77.1.124:5146
+http://home.szjim.top:4000/udp/239.77.1.176:5146
+http://113.95.147.10:8880/udp/239.77.1.34:5146
+http://120.196.235.42:9901/tsfile/live/1001_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://113.95.147.10:8880/udp/239.77.1.176:5146
+http://183.16.200.23:55555/rtp/239.77.1.176:5146
+http://183.31.11.44:8000/udp/239.77.1.176:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.1.176:5146
+#EXTINF:-1 group-title="🌴 广东频道",深圳龙岗
+http://113.95.147.10:8880/udp/239.77.1.223:5146
+http://121.10.7.16:4000/udp/239.77.1.223:5146
+http://121.10.7.16:4000/rtp/239.77.1.223:5146
+http://120.196.235.42:9901/tsfile/live/1008_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://home.szjim.top:4000/udp/239.77.1.223:5146
+http://183.16.200.23:55555/rtp/239.77.1.223:5146
+http://183.16.200.23:55555/udp/239.77.1.223:5146
+#EXTINF:-1 group-title="🌴 广东频道",深圳体育健康
+http://121.10.7.16:4000/udp/239.77.1.8:5146
+http://183.16.200.23:55555/udp/239.77.1.8:5146
+http://113.95.147.10:8880/udp/239.77.1.8:5146
+http://home.szjim.top:4000/udp/239.77.1.8:5146
+#EXTINF:-1 group-title="🌴 广东频道",深圳宜和购物
+http://183.16.200.23:55555/udp/239.77.1.87:5146
+http://121.10.7.16:4000/rtp/239.77.1.87:5146
+http://113.95.147.10:8880/udp/239.77.1.87:5146
+http://183.16.200.23:55555/rtp/239.77.1.87:5146
+http://121.10.7.16:4000/udp/239.77.1.87:5146
+http://14.127.213.91:4022/udp/239.77.1.87:5146
+http://home.szjim.top:4000/udp/239.77.1.87:5146
+#EXTINF:-1 group-title="🌴 广东频道",东莞综合
+http://183.16.200.23:55555/rtp/239.253.43.104:5146
+http://183.16.200.23:55555/udp/239.253.43.104:5146
+http://113.95.147.10:8880/udp/239.253.43.104:5146
+http://14.127.213.91:4022/udp/239.253.43.104:5146
+http://121.10.7.16:4000/udp/239.253.43.104:5146
+http://121.10.7.16:4000/rtp/239.253.43.104:5146
+http://183.31.11.44:8000/udp/239.253.43.104:5146
+http://home.szjim.top:4000/udp/239.253.43.104:5146
+#EXTINF:-1 group-title="🌴 广东频道",佛山综合
+http://home.szjim.top:4000/udp/239.253.43.57:5146
+http://121.10.7.16:4000/udp/239.253.43.57:5146
+http://113.95.147.10:8880/udp/239.253.43.57:5146
+http://183.16.200.23:55555/rtp/239.253.43.57:5146
+http://121.10.7.16:4000/rtp/239.253.43.57:5146
+http://183.16.200.23:55555/udp/239.253.43.57:5146
+http://183.31.11.44:8000/udp/239.253.43.57:5146
+#EXTINF:-1 group-title="🌴 广东频道",佛山南海
+http://183.16.200.23:55555/udp/239.253.43.54:5146
+http://183.16.200.23:55555/rtp/239.253.43.54:5146
+http://113.95.147.10:8880/udp/239.253.43.54:5146
+http://113.95.147.10:8880/udp/239.77.0.236:5146
+http://183.16.200.23:55555/udp/239.77.0.236:5146
+http://121.10.7.16:4000/udp/239.77.0.236:5146
+http://121.10.7.16:4000/rtp/239.253.43.54:5146
+http://121.10.7.16:4000/udp/239.253.43.54:5146
+http://183.31.11.44:8000/udp/239.253.43.54:5146
+http://home.szjim.top:4000/udp/239.77.0.236:5146
+#EXTINF:-1 group-title="🌴 广东频道",佛山城市生活
+http://121.10.7.16:4000/rtp/239.253.43.53:5146
+http://183.16.200.23:55555/rtp/239.253.43.53:5146
+#EXTINF:-1 group-title="🌴 广东频道",佛山顺德
+http://183.16.200.23:55555/udp/239.253.43.55:5146
+http://113.95.147.10:8880/udp/239.253.43.55:5146
+http://183.16.200.23:55555/rtp/239.253.43.55:5146
+http://121.10.7.16:4000/rtp/239.253.43.55:5146
+http://121.10.7.16:4000/udp/239.253.43.55:5146
+http://home.szjim.top:4000/udp/239.253.43.55:5146
+#EXTINF:-1 group-title="🌴 广东频道",江门综合
+http://113.95.147.10:8880/udp/239.77.0.201:5146
+http://183.16.200.23:55555/rtp/239.77.0.201:5146
+http://183.16.200.23:55555/udp/239.77.0.201:5146
+http://120.196.235.42:9901/tsfile/live/1037_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://121.10.7.16:4000/rtp/239.77.0.201:5146
+http://121.10.7.16:4000/udp/239.77.0.201:5146
+http://home.szjim.top:4000/udp/239.77.0.201:5146
+#EXTINF:-1 group-title="🌴 广东频道",南方购物
+http://183.16.200.23:55555/rtp/239.77.0.19:5146
+http://183.16.200.23:55555/rtp/239.77.0.22:5146
+http://183.16.200.23:55555/udp/239.77.0.22:5146
+http://121.10.7.16:4000/udp/239.77.0.22:5146
+http://120.196.235.42:9901/tsfile/live/1106_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://121.10.7.16:4000/rtp/239.77.0.22:5146
+http://121.10.7.16:4000/udp/239.77.0.19:5146
+http://home.szjim.top:4000/udp/239.77.0.19:5146
+http://113.95.147.10:8880/udp/239.77.0.19:5146
+http://183.31.11.44:8000/udp/239.77.0.19:5146
+#EXTINF:-1 group-title="🌴 广东频道",汕头综合
+http://home.szjim.top:4000/udp/239.253.43.45:5146
+http://121.10.7.16:4000/rtp/239.253.43.45:5146
+http://183.16.200.23:55555/rtp/239.253.43.45:5146
+http://113.95.147.10:8880/udp/239.253.43.45:5146
+http://121.10.7.16:4000/udp/239.253.43.45:5146
+http://121.10.7.16:4000/udp/239.77.1.130:5146
+http://113.95.147.10:8880/udp/239.77.1.130:5146
+http://183.31.11.44:8000/udp/239.77.1.130:5146
+http://183.16.200.23:55555/udp/239.77.1.130:5146
+http://183.16.200.23:55555/udp/239.253.43.45:5146
+#EXTINF:-1 group-title="🌴 广东频道",汕头经济生活
+http://113.95.147.10:8880/udp/239.253.43.46:5146
+http://183.16.200.23:55555/udp/239.253.43.46:5146
+http://home.szjim.top:4000/udp/239.77.1.131:5146
+http://183.16.200.23:55555/udp/239.77.1.131:5146
+http://113.95.147.10:8880/udp/239.77.1.131:5146
+http://121.10.7.16:4000/rtp/239.253.43.46:5146
+http://14.157.24.38:2345/rtp/239.253.43.46:5146
+http://14.127.213.91:4022/udp/239.253.43.46:5146
+http://183.31.11.44:8000/udp/239.77.1.131:5146
+http://rfx2025.shunderen.top:2345/udp/239.253.43.46:5146
+#EXTINF:-1 group-title="🌴 广东频道",汕尾新闻综合
+http://home.szjim.top:4000/udp/239.77.1.189:5146
+http://183.16.200.23:55555/udp/239.77.1.189:5146
+http://113.95.147.10:8880/udp/239.77.0.25:5146
+http://121.10.7.16:4000/rtp/239.77.0.25:5146
+http://121.10.7.16:4000/udp/239.77.1.189:5146
+http://121.10.7.16:4000/udp/239.77.0.25:5146
+http://113.95.147.10:8880/udp/239.77.1.189:5146
+http://183.16.200.23:55555/rtp/239.77.0.25:5146
+http://183.16.200.23:55555/udp/239.77.0.25:5146
+http://14.127.213.91:4022/udp/239.77.1.189:5146
+#EXTINF:-1 group-title="🌴 广东频道",汕尾文化生活
+http://121.10.7.16:4000/udp/239.77.1.190:5146
+http://113.95.147.10:8880/udp/239.77.1.190:5146
+http://183.16.200.23:55555/udp/239.77.1.190:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.1.190:5146
+http://home.szjim.top:4000/udp/239.77.1.190:5146
+#EXTINF:-1 group-title="🌴 广东频道",揭阳综合
+http://113.95.147.10:8880/udp/239.77.0.229:5146
+http://14.157.24.38:2345/rtp/239.77.0.229:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.0.229:5146
+http://121.10.7.16:4000/rtp/239.77.0.229:5146
+http://121.10.7.16:4000/udp/239.77.0.229:5146
+http://120.196.235.42:9901/tsfile/live/1044_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.16.200.23:55555/rtp/239.77.0.229:5146
+http://183.16.200.23:55555/udp/239.77.0.229:5146
+http://home.szjim.top:4000/udp/239.77.0.229:5146
+#EXTINF:-1 group-title="🌴 广东频道",潮州综合
+http://183.16.200.23:55555/rtp/239.253.43.70:5146
+http://121.10.7.16:4000/rtp/239.253.43.70:5146
+http://14.157.24.38:2345/rtp/239.253.43.70:5146
+#EXTINF:-1 group-title="🌴 广东频道",潮州民生
+http://183.16.200.23:55555/rtp/239.253.43.75:5146
+http://121.10.7.16:4000/rtp/239.253.43.75:5146
+http://14.157.24.38:2345/rtp/239.253.43.75:5146
+#EXTINF:-1 group-title="🌴 广东频道",河源综合
+http://121.10.7.16:4000/rtp/239.253.43.213:5146
+http://121.10.7.16:4000/udp/239.253.43.213:5146
+http://183.16.200.23:55555/udp/239.253.43.213:5146
+http://183.16.200.23:55555/rtp/239.253.43.213:5146
+http://120.198.86.186:9901/tsfile/live/1121_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1100_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://113.95.147.10:8880/udp/239.253.43.213:5146
+http://183.31.11.44:8000/udp/239.253.43.213:5146
+http://home.szjim.top:4000/udp/239.253.43.213:5146
+#EXTINF:-1 group-title="🌴 广东频道",惠州1
+http://121.10.7.16:4000/rtp/239.77.1.232:5146
+http://120.196.235.42:9901/tsfile/live/1103_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.16.200.23:55555/rtp/239.77.1.232:5146
+http://120.198.86.186:9901/tsfile/live/1110_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🌴 广东频道",惠州2
+http://121.10.7.16:4000/rtp/239.77.1.233:5146
+http://120.198.86.186:9901/tsfile/live/1114_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.16.200.23:55555/rtp/239.77.1.233:5146
+#EXTINF:-1 group-title="🌴 广东频道",梅州综合
+http://183.16.200.23:55555/rtp/239.253.43.123:5146
+http://120.198.86.186:9901/tsfile/live/1000_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1002_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://121.10.7.16:4000/rtp/239.253.43.123:5146
+#EXTINF:-1 group-title="🌴 广东频道",梅州客家生活
+http://121.10.7.16:4000/rtp/239.253.43.124:5146
+http://183.16.200.23:55555/rtp/239.253.43.124:5146
+#EXTINF:-1 group-title="🌴 广东频道",中山综合
+http://183.16.200.23:55555/udp/239.253.43.62:5146
+http://183.16.200.23:55555/rtp/239.77.0.185:5146
+http://121.10.7.16:4000/rtp/239.77.0.185:5146
+http://121.10.7.16:4000/udp/239.253.43.62:5146
+http://183.31.11.44:8000/udp/239.253.43.62:5146
+http://113.95.147.10:8880/udp/239.253.43.62:5146
+http://183.16.200.23:55555/rtp/239.253.43.62:5146
+http://121.10.7.16:4000/rtp/239.253.43.62:5146
+http://home.szjim.top:4000/udp/239.253.43.62:5146
+#EXTINF:-1 group-title="🌴 广东频道",云浮综合
+http://183.16.200.23:55555/rtp/239.77.0.253:5146
+http://121.10.7.16:4000/udp/239.77.0.253:5146
+http://120.196.235.42:9901/tsfile/live/1015_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://113.95.147.10:8880/udp/239.77.0.253:5146
+http://121.10.7.16:4000/rtp/239.77.0.253:5146
+http://183.16.200.23:55555/udp/239.77.0.253:5146
+http://183.31.11.44:8000/udp/239.77.0.253:5146
+http://14.127.213.91:4022/udp/239.77.0.253:5146
+http://home.szjim.top:4000/udp/239.77.0.253:5146
+#EXTINF:-1 group-title="🌴 广东频道",清远综合
+http://113.95.147.10:8880/udp/239.253.43.33:5146
+http://183.16.200.23:55555/rtp/239.253.43.33:5146
+http://183.16.200.23:55555/udp/239.253.43.33:5146
+http://121.10.7.16:4000/rtp/239.253.43.33:5146
+http://121.10.7.16:4000/udp/239.253.43.33:5146
+http://home.szjim.top:4000/udp/239.253.43.33:5146
+#EXTINF:-1 group-title="🌴 广东频道",湛江综合
+http://113.95.147.10:8880/udp/239.77.0.141:5146
+http://183.16.200.23:55555/rtp/239.77.0.141:5146
+http://183.16.200.23:55555/udp/239.77.0.141:5146
+http://121.10.7.16:4000/rtp/239.77.0.141:5146
+http://121.10.7.16:4000/udp/239.77.0.141:5146
+http://home.szjim.top:4000/udp/239.77.0.141:5146
+#EXTINF:-1 group-title="🌴 广东频道",肇庆综合
+http://113.95.147.10:8880/udp/239.253.43.1:5146
+http://183.16.200.23:55555/rtp/239.253.43.1:5146
+http://home.szjim.top:4000/udp/239.253.43.1:5146
+http://183.16.200.23:55555/udp/239.253.43.1:5146
+http://121.10.7.16:4000/rtp/239.253.43.1:5146
+http://121.10.7.16:4000/udp/239.253.43.1:5146
+#EXTINF:-1 group-title="🌴 广东频道",珠海1
+http://113.95.147.10:8880/udp/239.77.0.155:5146
+http://home.szjim.top:4000/udp/239.77.0.155:5146
+http://120.196.235.42:9901/tsfile/live/1009_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://121.10.7.16:4000/rtp/239.77.0.155:5146
+http://183.16.200.23:55555/udp/239.77.0.155:5146
+http://121.10.7.16:4000/udp/239.77.0.155:5146
+http://183.16.200.23:55555/rtp/239.77.0.155:5146
+http://14.127.213.91:4022/udp/239.77.0.155:5146
+#EXTINF:-1 group-title="🌴 广东频道",茂名综合
+http://home.szjim.top:4000/udp/239.77.0.206:5146
+http://183.16.200.23:55555/udp/239.77.0.206:5146
+http://113.95.147.10:8880/udp/239.77.0.206:5146
+http://121.10.7.16:4000/rtp/239.77.0.206:5146
+http://183.16.200.23:55555/rtp/239.77.0.206:5146
+http://121.10.7.16:4000/udp/239.77.0.206:5146
+#EXTINF:-1 group-title="🌴 广东频道",阳江1
+http://183.16.200.23:55555/rtp/239.253.43.82:5146
+http://121.10.7.16:4000/rtp/239.253.43.82:5146
+#EXTINF:-1 group-title="🌴 广东频道",韶关综合
+http://121.10.7.16:4000/udp/239.77.0.117:5146
+http://113.95.147.10:8880/udp/239.77.0.117:5146
+http://183.16.200.23:55555/udp/239.77.0.117:5146
+http://183.16.200.23:55555/rtp/239.77.0.117:5146
+http://121.10.7.16:4000/rtp/239.77.0.117:5146
+http://home.szjim.top:4000/udp/239.77.0.117:5146
+#EXTINF:-1 group-title="🌴 广东频道",南方1台
+http://120.196.235.42:9901/tsfile/live/1016_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1014_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🌴 广东频道",南方2台
+http://120.238.84.45:9901/tsfile/live/1015_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🌴 广东频道",南方4台
+http://120.238.84.45:9901/tsfile/live/1016_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🌴 广东频道",南方5台
+http://120.238.84.45:9901/tsfile/live/1017_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🌴 广东频道",广东九画面
+http://121.10.7.16:4000/rtp/239.77.1.234:5146
+http://183.16.200.23:55555/rtp/239.77.1.234:5146
+#EXTINF:-1 group-title="🌴 广东频道",广东国际
+http://home.szjim.top:4000/udp/239.77.0.7:5146
+http://113.95.147.10:8880/udp/239.77.0.7:5146
+http://183.31.11.44:8000/udp/239.77.0.7:5146
+http://183.16.200.23:55555/udp/239.77.0.7:5146
+http://121.10.7.16:4000/udp/239.77.0.7:5146
+#EXTINF:-1 group-title="🌴 广东频道",佛山公共
+http://113.95.147.10:8880/udp/239.253.43.53:5146
+http://183.16.200.23:55555/udp/239.253.43.53:5146
+http://121.10.7.16:4000/udp/239.253.43.53:5146
+http://home.szjim.top:4000/udp/239.253.43.53:5146
+#EXTINF:-1 group-title="🌴 广东频道",韶关绿色生活
+http://183.16.200.23:55555/udp/239.77.0.119:5146
+http://home.szjim.top:4000/udp/239.77.0.119:5146
+http://121.10.7.16:4000/udp/239.77.0.119:5146
+http://113.95.147.10:8880/udp/239.77.0.119:5146
+#EXTINF:-1 group-title="🌴 广东频道",梅州1
+http://120.196.235.42:9901/tsfile/live/1002_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1003_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1003_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🌴 广东频道",梅州2
+http://120.196.235.42:9901/tsfile/live/1003_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1004_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1004_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🌴 广东频道",梅州导视
+http://120.198.86.186:9901/tsfile/live/1102_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1006_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🌴 广东频道",梅州山歌文艺
+http://120.238.84.45:9901/tsfile/live/1005_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🌴 广东频道",汕头文旅体育
+http://113.95.147.10:8880/udp/239.77.1.132:5146
+http://121.10.7.16:4000/udp/239.77.1.132:5146
+http://183.16.200.23:55555/udp/239.77.1.132:5146
+http://183.31.11.44:8000/udp/239.77.1.132:5146
+http://home.szjim.top:4000/udp/239.77.1.132:5146
+#EXTINF:-1 group-title="🌴 广东频道",广州竞赛
+http://home.szjim.top:4000/udp/239.253.43.75:5146
+http://113.95.147.10:8880/udp/239.253.43.75:5146
+http://119.136.112.53:8888/udp/239.253.43.75:5146
+http://vpn.jk960.cn:8686/udp/239.253.43.75:5146
+http://183.16.200.23:55555/udp/239.253.43.75:5146
+http://113.95.147.10:8880/udp/239.253.43.70:5146
+http://183.16.200.23:55555/udp/239.253.43.70:5146
+http://121.10.7.16:4000/udp/239.253.43.70:5146
+http://183.31.11.44:8000/udp/239.253.43.75:5146
+http://rfx2025.shunderen.top:2345/udp/239.253.43.70:5146
+#EXTINF:-1 group-title="🌴 广东频道",广东房产
+http://14.127.213.91:4022/udp/239.77.0.14:5146
+http://113.95.147.10:8880/udp/239.77.0.14:5146
+http://119.136.112.53:8888/udp/239.77.0.14:5146
+http://183.16.200.23:55555/udp/239.77.0.14:5146
+http://121.10.7.16:4000/udp/239.77.0.14:5146
+http://home.szjim.top:4000/udp/239.77.0.14:5146
+#EXTINF:-1 group-title="🌴 广东频道",深圳公共
+http://113.95.147.10:8880/udp/239.77.1.9:5146
+http://121.10.7.16:4000/udp/239.77.1.9:5146
+http://183.16.200.23:55555/udp/239.77.1.9:5146
+#EXTINF:-1 group-title="🌴 广东频道",深圳娱乐
+http://183.16.200.23:55555/udp/239.77.1.36:5146
+http://121.10.7.16:4000/udp/239.77.1.36:5146
+http://home.szjim.top:4000/udp/239.77.1.36:5146
+http://113.95.147.10:8880/udp/239.77.1.36:5146
+#EXTINF:-1 group-title="🌴 广东频道",深圳移动电视
+http://113.95.147.10:8880/udp/239.77.1.175:5146
+http://121.10.7.16:4000/udp/239.77.1.175:5146
+http://183.16.200.23:55555/rtp/239.77.1.175:5146
+http://183.16.200.23:55555/udp/239.77.1.175:5146
+http://183.31.11.44:8000/udp/239.77.1.175:5146
+http://home.szjim.top:4000/udp/239.77.1.175:5146
+#EXTINF:-1 group-title="🌴 广东频道",现代教育
+http://home.szjim.top:4000/udp/239.77.0.18:5146
+http://113.95.147.10:8880/udp/239.77.0.18:5146
+http://121.10.7.16:4000/udp/239.77.0.18:5146
+http://120.198.86.186:9901/tsfile/live/1112_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.16.200.23:55555/udp/239.77.0.18:5146
+#EXTINF:-1 group-title="🌴 广东频道",HZTV-1
+http://113.95.147.10:8880/udp/239.77.1.232:5146
+http://183.16.200.23:55555/udp/239.77.1.232:5146
+http://121.10.7.16:4000/udp/239.77.1.232:5146
+http://home.szjim.top:4000/udp/239.77.1.232:5146
+#EXTINF:-1 group-title="🌴 广东频道",HZTV-2
+http://home.szjim.top:4000/udp/239.77.1.233:5146
+http://183.16.200.23:55555/udp/239.77.1.233:5146
+http://113.95.147.10:8880/udp/239.77.1.233:5146
+http://14.127.213.91:4022/udp/239.77.1.233:5146
+http://121.10.7.16:4000/udp/239.77.1.233:5146
+#EXTINF:-1 group-title="🌴 广东频道",兴宁台
+http://120.238.84.45:9901/tsfile/live/1013_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🌴 广东频道",梅县台
+http://120.238.84.45:9901/tsfile/live/1034_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🌴 广东频道",广东南方卫视高清
+http://120.198.86.186:9901/tsfile/live/1017_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🌴 广东频道",广东南方购物
+http://120.198.86.186:9901/tsfile/live/1127_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🌴 广东频道",广东嘉佳卡通高清
+http://120.198.86.186:9901/tsfile/live/1053_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🌴 广东频道",潮州公共
+http://120.198.86.186:9901/tsfile/live/1136_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🎬 4K-节目",CCTV4K
+http://14.19.159.83:8100/rtp/239.77.1.180:5146
+http://113.95.147.10:8880/udp/239.77.0.194:5146
+http://121.10.7.16:4000/udp/239.77.1.180:5146
+http://121.10.7.16:4000/rtp/239.77.1.180:5146
+http://14.127.213.91:4022/udp/239.77.0.194:5146
+http://home.szjim.top:4000/udp/239.77.1.180:5146
+http://183.16.200.23:55555/udp/239.77.0.194:5146
+http://183.31.11.44:8000/rtp/239.77.0.194:5146
+http://14.157.24.38:2345/rtp/239.77.0.194:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.0.194:5146
+#EXTINF:-1 group-title="🎬 4K-节目",CCTV16 4K
+http://183.16.200.23:55555/rtp/239.77.0.165:5146
+http://113.95.147.10:8880/udp/239.77.0.165:5146
+http://183.16.200.23:55555/udp/239.77.0.165:5146
+http://121.10.7.16:4000/udp/239.77.0.165:5146
+http://14.127.213.91:4022/udp/239.77.0.165:5146
+http://home.szjim.top:4000/udp/239.77.0.165:5146
+#EXTINF:-1 group-title="🎬 4K-节目",北京卫视4K
+http://183.16.200.23:55555/rtp/239.77.0.2:5146
+http://14.157.24.38:2345/rtp/239.77.1.13:5146
+http://113.95.147.10:8880/udp/239.77.0.153:5146
+http://113.95.147.10:8880/udp/239.77.0.233:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.1.13:5146
+http://121.10.7.16:4000/rtp/239.77.0.3:5146
+http://14.127.213.91:4022/rtp/239.77.0.2:5146
+http://14.19.159.83:8100/rtp/239.77.0.2:5146
+http://183.31.11.44:8000/udp/239.77.0.3:5146
+http://home.szjim.top:4000/udp/239.77.0.2:5146
+#EXTINF:-1 group-title="🎬 4K-节目",东方卫视4K
+http://113.95.147.10:8880/udp/239.77.0.59:5146
+http://121.10.7.16:4000/rtp/239.77.0.59:5146
+http://183.16.200.23:55555/udp/239.77.0.59:5146
+http://183.16.200.23:55555/rtp/239.77.0.59:5146
+http://14.157.24.38:2345/rtp/239.77.0.59:5146
+http://14.19.159.83:8100/rtp/239.77.0.59:5146
+http://121.10.7.16:4000/udp/239.77.0.59:5146
+http://14.127.213.91:4022/udp/239.77.0.59:5146
+http://183.31.11.44:8000/udp/239.77.0.59:5146
+#EXTINF:-1 group-title="🎬 4K-节目",广东卫视4K
+http://183.16.200.23:55555/udp/239.77.0.65:5146
+http://121.10.7.16:4000/udp/239.77.0.65:5146
+http://113.95.147.10:8880/udp/239.77.0.66:5146
+http://113.95.147.10:8880/udp/239.77.0.65:5146
+http://121.10.7.16:4000/rtp/239.77.0.65:5146
+http://183.16.200.23:55555/rtp/239.77.0.66:5146
+http://183.16.200.23:55555/udp/239.77.0.66:5146
+http://14.19.159.83:8100/rtp/239.77.0.66:5146
+http://14.127.213.91:4022/udp/239.77.0.65:5146
+http://home.szjim.top:4000/udp/239.77.0.65:5146
+#EXTINF:-1 group-title="🎬 4K-节目",深圳卫视4K
+http://183.16.200.23:55555/rtp/239.77.1.14:5146
+http://183.16.200.23:55555/udp/239.77.0.67:5146
+http://home.szjim.top:4000/udp/239.77.1.14:5146
+http://113.95.147.10:8880/udp/239.77.0.67:5146
+http://121.10.7.16:4000/udp/239.77.0.67:5146
+http://121.10.7.16:4000/rtp/239.77.1.14:5146
+http://113.95.147.10:8880/udp/239.77.1.14:5146
+http://14.127.213.91:4022/rtp/239.77.0.67:5146
+http://183.16.200.23:55555/rtp/239.77.0.67:5146
+http://183.31.11.44:8000/udp/239.77.1.14:5146
+#EXTINF:-1 group-title="🎬 4K-节目",湖南卫视4K
+http://119.136.112.53:8888/udp/239.77.0.56:5146
+http://113.95.147.10:8880/udp/239.77.0.56:5146
+http://home.szjim.top:4000/udp/239.77.0.56:5146
+http://vpn.jk960.cn:8686/udp/239.77.0.56:5146
+http://vpn.jk960.cn:8686/rtp/239.77.0.56:5146
+http://121.10.7.16:4000/rtp/239.77.0.56:5146
+http://183.16.200.23:55555/udp/239.77.0.56:5146
+http://14.19.159.83:8100/rtp/239.77.0.56:5146
+http://14.127.213.91:4022/udp/239.77.0.56:5146
+http://183.31.11.44:8000/udp/239.77.0.56:5146
+#EXTINF:-1 group-title="🎬 4K-节目",山东卫视4K
+http://183.16.200.23:55555/rtp/239.77.0.61:5146
+http://113.95.147.10:8880/udp/239.77.0.61:5146
+http://183.16.200.23:55555/udp/239.77.0.61:5146
+http://14.19.159.83:8100/rtp/239.77.0.61:5146
+http://121.10.7.16:4000/rtp/239.77.0.61:5146
+http://121.10.7.16:4000/udp/239.77.0.61:5146
+http://14.127.213.91:4022/udp/239.77.0.61:5146
+http://home.szjim.top:4000/udp/239.77.0.61:5146
+#EXTINF:-1 group-title="🎬 4K-节目",四川卫视4K
+http://113.95.147.10:8880/udp/239.77.0.60:5146
+http://121.10.7.16:4000/udp/239.77.0.60:5146
+http://121.10.7.16:4000/rtp/239.77.0.60:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.0.60:5146
+http://183.16.200.23:55555/rtp/239.77.0.60:5146
+http://183.16.200.23:55555/udp/239.77.0.60:5146
+http://14.127.213.91:4022/udp/239.77.0.60:5146
+http://home.szjim.top:4000/udp/239.77.0.60:5146
+#EXTINF:-1 group-title="🎬 4K-节目",浙江卫视4K
+http://121.10.7.16:4000/udp/239.77.0.58:5146
+http://113.95.147.10:8880/udp/239.77.0.58:5146
+http://home.szjim.top:4000/udp/239.77.0.58:5146
+http://183.16.200.23:55555/udp/239.77.0.58:5146
+http://183.16.200.23:55555/rtp/239.77.0.58:5146
+http://121.10.7.16:4000/rtp/239.77.0.58:5146
+http://14.127.213.91:4022/udp/239.77.0.58:5146
+#EXTINF:-1 group-title="🎬 4K-节目",江苏卫视4K
+http://14.127.213.91:4022/udp/239.77.0.57:5146
+http://113.95.147.10:8880/udp/239.77.0.57:5146
+http://183.16.200.23:55555/udp/239.77.0.57:5146
+http://121.10.7.16:4000/udp/239.77.0.57:5146
+http://121.10.7.16:4000/rtp/239.77.0.57:5146
+http://183.16.200.23:55555/rtp/239.77.0.57:5146
+http://rfx2025.shunderen.top:2345/udp/239.77.0.57:5146
+http://home.szjim.top:4000/udp/239.77.0.57:5146
+#EXTINF:-1 group-title="🎬 4K-节目",广东综艺4K
+http://183.16.200.23:55555/udp/239.77.0.245:5146
+http://183.16.200.23:55555/rtp/239.77.0.245:5146
+http://183.16.200.23:55555/rtp/239.77.0.244:5146
+http://183.31.11.44:8000/udp/239.77.0.244:5146
+http://119.136.112.53:8888/udp/239.77.0.244:5146
+http://113.95.147.10:8880/udp/239.77.0.244:5146
+http://home.szjim.top:4000/udp/239.77.1.237:5146
+http://121.10.7.16:4000/udp/239.77.0.244:5146
+http://14.127.213.91:4022/udp/239.77.0.245:5146
+http://14.19.159.83:8100/rtp/239.77.1.237:5146
+#EXTINF:-1 group-title="🎬 4K-节目",南国都市4K
+http://14.157.24.38:2345/rtp/239.253.43.99:5146
+http://14.127.213.91:4022/udp/239.253.43.99:5146
+http://113.95.147.10:8880/udp/239.253.43.99:5146
+http://rfx2025.shunderen.top:2345/udp/239.253.43.99:5146
+http://121.10.7.16:4000/rtp/239.253.43.99:5146
+http://121.10.7.16:4000/udp/239.253.43.99:5146
+http://183.16.200.23:55555/rtp/239.253.43.99:5146
+http://183.16.200.23:55555/udp/239.253.43.99:5146
+http://183.31.11.44:8000/udp/239.253.43.99:5146
+http://home.szjim.top:4000/udp/239.253.43.99:5146
+#EXTINF:-1 group-title="🎬 4K-节目",CCTV-4K 4K50p
+http://183.31.11.44:8000/udp/239.77.0.174:5146
+http://113.95.147.10:8880/udp/239.77.0.174:5146
+http://183.16.200.23:55555/udp/239.77.0.174:5146
+http://121.10.7.16:4000/udp/239.77.0.174:5146
+http://14.127.213.91:4022/udp/239.77.0.174:5146
+http://home.szjim.top:4000/udp/239.77.0.174:5146
+#EXTINF:-1 group-title="💠 中数传媒",CHC家庭影院
+http://120.238.84.45:9901/tsfile/live/1093_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1046_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="💠 中数传媒",CHC动作电影
+http://120.198.86.186:9901/tsfile/live/1047_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1094_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="💠 中数传媒",第一剧场
+http://183.16.200.23:55555/rtp/239.253.43.15:5146
+http://120.196.235.42:9901/tsfile/live/1093_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1086_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.16.200.23:55555/rtp/239.253.43.28:5146
+#EXTINF:-1 group-title="💠 中数传媒",风云剧场
+http://183.16.200.23:55555/rtp/239.253.43.16:5146
+http://121.10.7.16:4000/rtp/239.253.43.26:5146
+http://183.16.200.23:55555/rtp/239.253.43.26:5146
+http://120.196.235.42:9901/tsfile/live/1097_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1090_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="💠 中数传媒",风云足球
+http://121.10.7.16:4000/rtp/239.253.43.20:5146
+http://183.16.200.23:55555/rtp/239.253.43.14:5146
+http://183.16.200.23:55555/rtp/239.253.43.20:5146
+http://120.196.235.42:9901/tsfile/live/1094_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1087_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="💠 中数传媒",风云音乐
+http://183.16.200.23:55555/rtp/239.253.43.6:5146
+http://183.16.200.23:55555/rtp/239.253.43.29:5146
+http://120.238.84.45:9901/tsfile/live/1089_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1096_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="💠 中数传媒",世界地理
+http://183.16.200.23:55555/rtp/239.253.43.7:5146
+http://120.196.235.42:9901/tsfile/live/1095_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.16.200.23:55555/rtp/239.253.43.24:5146
+http://120.238.84.45:9901/tsfile/live/1088_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="💠 中数传媒",电视指南
+http://183.16.200.23:55555/rtp/239.253.43.19:5146
+http://183.16.200.23:55555/rtp/239.253.43.10:5146
+#EXTINF:-1 group-title="💠 中数传媒",怀旧剧场
+http://121.10.7.16:4000/rtp/239.253.43.5:5146
+http://183.16.200.23:55555/rtp/239.253.43.5:5146
+http://183.16.200.23:55555/rtp/239.253.43.25:5146
+http://120.196.235.42:9901/tsfile/live/1098_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1091_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="💠 中数传媒",兵器科技
+http://120.238.84.45:9901/tsfile/live/1096_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.16.200.23:55555/rtp/239.253.43.9:5146
+http://183.16.200.23:55555/rtp/239.253.43.18:5146
+#EXTINF:-1 group-title="💠 中数传媒",女性时尚
+http://183.16.200.23:55555/rtp/239.253.43.23:5146
+http://183.16.200.23:55555/rtp/239.253.43.8:5146
+#EXTINF:-1 group-title="💠 中数传媒",高尔夫网球
+http://183.16.200.23:55555/rtp/239.253.43.22:5146
+http://183.16.200.23:55555/rtp/239.253.43.12:5146
+#EXTINF:-1 group-title="💠 中数传媒",央视台球
+http://183.16.200.23:55555/rtp/239.253.43.21:5146
+http://183.16.200.23:55555/rtp/239.253.43.11:5146
+#EXTINF:-1 group-title="💠 中数传媒",央视文化精品
+http://183.16.200.23:55555/rtp/239.253.43.13:5146
+http://183.16.200.23:55555/rtp/239.253.43.27:5146
+http://120.238.84.45:9901/tsfile/live/1092_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="💠 中数传媒",天元围棋
+http://183.16.200.23:55555/rtp/239.253.43.98:5146
+#EXTINF:-1 group-title="💠 中数传媒",中学生
+http://183.16.200.23:55555/rtp/239.77.1.195:5146
+#EXTINF:-1 group-title="💠 中数传媒",卫生健康
+http://183.16.200.23:55555/rtp/239.77.0.212:5146
+#EXTINF:-1 group-title="💠 中数传媒",书法频道
+http://183.16.200.23:55555/rtp/239.77.1.115:5146
+#EXTINF:-1 group-title="💠 中数传媒",金鹰纪实
+http://121.10.7.16:4000/rtp/239.77.0.160:5146
+http://120.196.235.42:9901/tsfile/live/1064_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1078_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1059_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.16.200.23:55555/rtp/239.77.0.160:5146
+http://183.16.200.23:55555/rtp/239.77.1.217:5146
+#EXTINF:-1 group-title="💠 中数传媒",发现之旅
+http://183.16.200.23:55555/rtp/239.253.43.127:5146
+http://183.16.200.23:55555/rtp/239.77.1.112:5146
+#EXTINF:-1 group-title="💠 中数传媒",环球奇观
+http://183.16.200.23:55555/rtp/239.253.43.126:5146
+http://121.10.7.16:4000/rtp/239.253.43.126:5146
+http://183.16.200.23:55555/rtp/239.77.1.198:5146
+#EXTINF:-1 group-title="💠 中数传媒",国学频道
+http://183.16.200.23:55555/rtp/239.77.1.105:5146
+http://183.16.200.23:55555/rtp/239.77.0.226:5146
+http://121.10.7.16:4000/rtp/239.77.1.105:5146
+#EXTINF:-1 group-title="💠 中数传媒",无信号
+http://183.16.200.23:55555/rtp/239.253.43.165:5146
+http://121.10.7.16:4000/rtp/239.253.43.165:5146
+http://183.16.200.23:55555/rtp/239.77.0.236:5146
+#EXTINF:-1 group-title="💠 中数传媒",老故事
+http://183.16.200.23:55555/rtp/239.77.1.197:5146
+http://183.16.200.23:55555/rtp/239.77.0.220:5146
+#EXTINF:-1 group-title="💠 中数传媒",快乐垂钓
+http://183.16.200.23:55555/rtp/239.77.0.145:5146
+#EXTINF:-1 group-title="💠 中数传媒",中国交通
+http://120.198.86.186:9901/tsfile/live/1104_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="💠 中数传媒",中国天气
+http://183.16.200.23:55555/rtp/239.77.1.2:5146
+#EXTINF:-1 group-title="💠 中数传媒",CHC高清电影
+http://120.198.86.186:9901/tsfile/live/1126_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🌃 上海节目",都市剧场
+http://120.198.86.186:9901/tsfile/live/1107_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🌃 上海节目",欢笑剧场
+http://120.198.86.186:9901/tsfile/live/1106_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🌃 上海节目",上海纪实
+http://120.198.86.186:9901/tsfile/live/1080_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1067_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🌊 辽宁节目",辽宁卫视超清 )
+http://home.szjim.top:4000/udp/239.77.0.161:5146
+http://119.136.112.53:8888/udp/239.77.0.161:5146
+http://113.95.147.10:8880/udp/239.77.0.161:5146
+http://183.16.200.23:55555/udp/239.77.0.161:5146
+http://121.10.7.16:4000/udp/239.77.0.161:5146
+http://14.127.213.91:4022/udp/239.77.0.161:5146
+#EXTINF:-1 group-title="🎌 港台节目",翡翠台
+http://120.198.86.186:9901/tsfile/live/1007_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.196.235.42:9901/tsfile/live/1006_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1103_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🎌 港台节目",明珠台
+http://120.198.86.186:9901/tsfile/live/1009_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1000_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🎌 港台节目",天映频道
+http://120.198.86.186:9901/tsfile/live/1043_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🎌 港台节目",凤凰中文
+http://120.196.235.42:9901/tsfile/live/1036_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1037_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🎌 港台节目",星空卫视
+http://120.198.86.186:9901/tsfile/live/1039_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🏔 重庆节目",重庆汽摩
+http://121.10.7.16:4000/rtp/239.77.0.209:5146
+http://183.16.200.23:55555/rtp/239.77.1.205:5146
+http://183.16.200.23:55555/rtp/239.77.0.209:5146
+#EXTINF:-1 group-title="🌸 江苏节目",优漫卡通
+http://183.16.200.23:55555/rtp/239.77.0.222:5146
+http://183.16.200.23:55555/rtp/239.77.1.79:5146
+#EXTINF:-1 group-title="🐎 内蒙古节目",内蒙古
+http://120.196.235.42:9901/tsfile/live/1079_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1072_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🌍 IPTV频道",睛彩竞技
+http://183.16.200.23:55555/rtp/239.77.1.20:5146
+#EXTINF:-1 group-title="🌍 IPTV频道",睛彩广场舞
+http://183.16.200.23:55555/rtp/239.77.1.23:5146
+#EXTINF:-1 group-title="🌍 IPTV频道",睛彩篮球
+http://121.10.7.16:4000/rtp/239.77.1.21:5146
+http://183.16.200.23:55555/rtp/239.77.1.21:5146
+#EXTINF:-1 group-title="🌍 IPTV频道",睛彩青少
+http://121.10.7.16:4000/rtp/239.77.1.22:5146
+http://183.16.200.23:55555/rtp/239.77.1.22:5146
+#EXTINF:-1 group-title="🌍 IPTV频道",IPTV少儿动画
+http://183.16.200.23:55555/rtp/239.77.1.91:5146
+http://121.10.7.16:4000/rtp/239.77.1.91:5146
+#EXTINF:-1 group-title="🌍 IPTV频道",IPTV热播剧场
+http://121.10.7.16:4000/rtp/239.77.1.90:5146
+http://183.16.200.23:55555/rtp/239.77.1.90:5146
+#EXTINF:-1 group-title="🌍 IPTV频道",IPTV经典电影
+http://121.10.7.16:4000/rtp/239.77.1.89:5146
+http://183.16.200.23:55555/rtp/239.77.1.89:5146
+#EXTINF:-1 group-title="🌍 IPTV频道",IPTV魅力时尚
+http://183.16.200.23:55555/rtp/239.77.1.88:5146
+#EXTINF:-1 group-title="🌍 IPTV频道",IPTV谍战剧场
+http://121.10.7.16:4000/rtp/239.77.0.99:5146
+http://183.16.200.23:55555/rtp/239.77.0.99:5146
+http://120.196.235.42:9901/tsfile/live/1047_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1042_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🌍 IPTV频道",IPTV相声小品
+http://183.16.200.23:55555/rtp/239.77.1.84:5146
+#EXTINF:-1 group-title="🌍 IPTV频道",IPTV野外
+http://183.16.200.23:55555/rtp/239.77.0.101:5146
+http://183.16.200.23:55555/rtp/239.77.1.85:5146
+#EXTINF:-1 group-title="🌍 IPTV频道",IPTV法治
+http://183.16.200.23:55555/rtp/239.77.1.86:5146
+http://121.10.7.16:4000/rtp/239.77.1.86:5146
+#EXTINF:-1 group-title="🌍 IPTV频道",IPTV推荐3
+http://183.16.200.23:55555/rtp/239.77.0.186:5146
+#EXTINF:-1 group-title="🌍 IPTV频道",IPTV推荐4
+http://183.16.200.23:55555/rtp/239.77.0.190:5146
+#EXTINF:-1 group-title="🌍 IPTV频道",IPTV推荐5
+http://183.16.200.23:55555/rtp/239.77.0.191:5146
+#EXTINF:-1 group-title="🌍 IPTV频道",IPTV推荐6
+http://183.16.200.23:55555/rtp/239.77.0.193:5146
+#EXTINF:-1 group-title="🏙 地方频道",少儿动画
+http://120.196.235.42:9901/tsfile/live/1042_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.198.86.186:9901/tsfile/live/1057_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🏙 地方频道",魅力时尚
+http://120.196.235.42:9901/tsfile/live/1090_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🏙 地方频道",华数少儿动画
+http://121.10.7.16:4000/rtp/239.77.0.109:5146
+http://183.16.200.23:55555/rtp/239.77.0.109:5146
+#EXTINF:-1 group-title="🏙 地方频道",华数热播剧场
+http://121.10.7.16:4000/rtp/239.77.0.106:5146
+http://183.16.200.23:55555/rtp/239.77.0.106:5146
+#EXTINF:-1 group-title="🏙 地方频道",华数爱大剧1
+http://121.10.7.16:4000/rtp/239.77.0.105:5146
+http://183.16.200.23:55555/rtp/239.77.0.105:5146
+#EXTINF:-1 group-title="🏙 地方频道",华数爱大剧2
+http://121.10.7.16:4000/rtp/239.77.0.110:5146
+http://183.16.200.23:55555/rtp/239.77.0.110:5146
+#EXTINF:-1 group-title="🏙 地方频道",华数爱电影
+http://183.16.200.23:55555/rtp/239.77.1.138:5146
+http://183.16.200.23:55555/rtp/239.77.0.103:5146
+#EXTINF:-1 group-title="🏙 地方频道",华数电视剧
+http://183.16.200.23:55555/rtp/239.77.1.82:5146
+#EXTINF:-1 group-title="🏙 地方频道",华数谍战剧场
+http://183.16.200.23:55555/rtp/239.77.1.83:5146
+#EXTINF:-1 group-title="🏙 地方频道",爱体育
+http://183.16.200.23:55555/rtp/239.77.0.108:5146
+http://121.10.7.16:4000/rtp/239.77.1.116:5146
+http://183.16.200.23:55555/rtp/239.77.1.116:5146
+#EXTINF:-1 group-title="🏙 地方频道",求索纪录
+http://183.16.200.23:55555/rtp/239.77.0.21:5146
+#EXTINF:-1 group-title="🏙 地方频道",收视指南
+http://120.196.235.42:9901/tsfile/live/1091_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🏙 地方频道",热播剧场
+http://120.196.235.42:9901/tsfile/live/1089_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🏙 地方频道",经典电影
+http://120.196.235.42:9901/tsfile/live/1045_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1040_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://183.16.200.23:55555/rtp/239.77.0.104:5146
+#EXTINF:-1 group-title="🏙 地方频道",足球
+http://120.196.235.42:9901/tsfile/live/1109_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="🏙 地方频道",新视觉
+http://120.198.86.186:9901/tsfile/live/1105_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1097_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",广东移动
+http://121.10.7.16:4000/udp/239.77.0.20:5146
+http://113.95.147.10:8880/udp/239.77.0.20:5146
+http://183.16.200.23:55555/rtp/239.77.0.20:5146
+http://119.136.112.53:8888/udp/239.77.0.20:5146
+http://183.31.11.44:8000/udp/239.77.0.20:5146
+http://120.196.235.42:9901/tsfile/live/1105_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://14.127.213.91:4022/udp/239.77.0.20:5146
+http://183.16.200.23:55555/udp/239.77.0.20:5146
+http://home.szjim.top:4000/udp/239.77.0.20:5146
+#EXTINF:-1 group-title="📌 其他频道",汽摩
+http://120.198.86.186:9901/tsfile/live/1119_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",劲爆体育
+http://120.238.84.45:9901/tsfile/live/1105_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",少儿卫视
+http://120.196.235.42:9901/tsfile/live/1038_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1035_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",相声小品
+http://120.196.235.42:9901/tsfile/live/1088_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+http://120.238.84.45:9901/tsfile/live/1081_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",IPTV宣传
+http://183.16.200.23:55555/rtp/239.77.1.184:5146
+http://183.16.200.23:55555/rtp/239.77.1.183:5146
+#EXTINF:-1 group-title="📌 其他频道",广东IPTV广告
+http://121.10.7.16:4000/rtp/239.253.43.118:5146
+http://121.10.7.16:4000/rtp/239.253.43.116:5146
+http://183.16.200.23:55555/rtp/239.253.43.115:5146
+http://183.16.200.23:55555/rtp/239.253.43.117:5146
+http://183.16.200.23:55555/rtp/239.253.43.118:5146
+http://183.16.200.23:55555/rtp/239.253.43.119:5146
+http://183.16.200.23:55555/rtp/239.253.43.116:5146
+#EXTINF:-1 group-title="📌 其他频道",GGTV-3
+http://183.16.200.23:55555/rtp/239.77.1.78:5146
+#EXTINF:-1 group-title="📌 其他频道",彩条
+http://183.16.200.23:55555/rtp/239.77.1.144:5146
+#EXTINF:-1 group-title="📌 其他频道",四画面
+http://183.16.200.23:55555/rtp/239.77.1.107:5146
+#EXTINF:-1 group-title="📌 其他频道",&lt;img style=&amp;quot;cursor:pointer;&amp;quot; onclick=copyto(&#39;
+http://home.szjim.top:4000/udp/239.77.1.215:5146
+http://121.10.7.16:4000/udp/239.77.1.215:5146
+http://183.16.200.23:55555/udp/239.77.1.215:5146
+http://113.95.147.10:8880/udp/239.77.1.215:5146
+http://14.127.213.91:4022/udp/239.77.1.215:5146
+#EXTINF:-1 group-title="📌 其他频道",DBTV-1
+http://120.198.86.186:9901/tsfile/live/1101_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",G 导视HD
+http://120.198.86.186:9901/tsfile/live/1048_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",cctvnews
+http://120.198.86.186:9901/tsfile/live/1036_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",三少卫视
+http://120.198.86.186:9901/tsfile/live/1038_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",丰顺综合
+http://120.198.86.186:9901/tsfile/live/1100_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",五华
+http://120.196.235.42:9901/tsfile/live/1000_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",冬奧纪实高清
+http://120.198.86.186:9901/tsfile/live/1103_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",南方二
+http://120.196.235.42:9901/tsfile/live/1017_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",南方五
+http://120.196.235.42:9901/tsfile/live/1019_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",南方四
+http://120.196.235.42:9901/tsfile/live/1018_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",央视文化高清
+http://120.196.235.42:9901/tsfile/live/1099_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",山歌台
+http://120.196.235.42:9901/tsfile/live/1004_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",山歌台高清
+http://120.198.86.186:9901/tsfile/live/1005_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",平远综合
+http://120.198.86.186:9901/tsfile/live/1097_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",广场舞
+http://120.198.86.186:9901/tsfile/live/1006_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",房产
+http://120.196.235.42:9901/tsfile/live/1107_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",梅县1
+http://120.196.235.42:9901/tsfile/live/1007_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",梅县综合
+http://120.198.86.186:9901/tsfile/live/1002_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",求索高清
+http://120.198.86.186:9901/tsfile/live/1115_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",法治
+http://120.196.235.42:9901/tsfile/live/1111_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",测试
+http://120.196.235.42:9901/tsfile/live/1005_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",珠江高清
+http://120.198.86.186:9901/tsfile/live/1011_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",粤荟萃
+http://120.196.235.42:9901/tsfile/live/1108_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",综合卫视
+http://120.196.235.42:9901/tsfile/live/1085_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",野外
+http://120.196.235.42:9901/tsfile/live/1110_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 group-title="📌 其他频道",频道
+http://120.198.86.186:9901/tsfile/live/1008_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0

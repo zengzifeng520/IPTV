@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 group-title="🏛 陕西节目",渭南富平
+http://tiger81.i234.me:8888/rtp/239.109.205.71:8504
+#EXTINF:-1 group-title="🏛 陕西节目",渭南韩城
+http://tiger81.i234.me:8888/rtp/239.109.205.72:8512

@@ -1,0 +1,130 @@
+#EXTM3U x-tvg-url="https://39-108-79-79.sslip.io/epg/t.xml.gz"
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/3d8e093d50b1.png" group-title="📺 央视频道",CCTV1
+http://113.77.24.141:8188/rtp/239.77.0.14:5146
+http://113.77.24.141:8188/rtp/239.77.1.17:5146
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/eef05976d14b.png" group-title="📺 央视频道",CCTV3
+http://183.36.240.113:9901/rtp/239.77.0.111:5146
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/dcef7eaddaa9.png" group-title="📺 央视频道",CCTV5
+http://183.36.240.113:9901/rtp/239.77.1.77:5146
+http://113.77.24.141:8188/rtp/239.77.0.34:5146
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/bf747874f5d0.png" group-title="📺 央视频道",CCTV9
+http://113.77.24.141:8188/rtp/239.77.1.160:5146
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2538c1b412bd.png" group-title="📺 央视频道",CCTV10
+http://113.77.24.141:8188/rtp/239.77.0.134:5146
+http://113.77.24.141:8188/rtp/239.77.1.113:5146
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/19133fadde9b.png" group-title="📺 央视频道",CCTV11
+http://113.77.24.141:8188/rtp/239.77.1.238:5146
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/859d4106cefb.png" group-title="📺 央视频道",CCTV12
+http://113.77.24.141:8188/rtp/239.77.1.109:5146
+http://113.77.24.141:8188/rtp/239.77.0.136:5146
+http://183.36.240.113:9901/rtp/239.77.0.102:5146
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2f1e65b31fde.png" group-title="📺 央视频道",CCTV15
+http://113.77.24.141:8188/rtp/239.77.1.239:5146
+http://183.36.240.113:9901/rtp/239.77.1.239:5146
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/7e30e8167039.png" group-title="📺 央视频道",CCTV17
+http://113.77.24.141:8188/rtp/239.77.0.198:5146
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5dac0041b94f.png" group-title="📺 央视频道",CETV1
+http://113.77.24.141:8188/rtp/239.77.0.200:5146
+#EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/59775e060bb6.png" group-title="📺 央视频道",CETV2
+http://113.77.24.141:8188/rtp/239.77.0.28:5146
+http://113.77.24.141:8188/rtp/239.77.1.69:5146
+#EXTINF:-1 group-title="📺 央视频道",CETV早期教育
+http://113.77.24.141:8188/rtp/239.77.0.180:5146
+http://113.77.24.141:8188/rtp/239.77.1.114:5146
+http://183.36.240.113:9901/rtp/239.77.0.180:5146
+#EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN法语" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/357adaf3dc0f.png" group-title="📺 央视频道",CGTN法语
+http://113.77.24.141:8188/rtp/239.77.0.228:5146
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/b0977d8b1d2a.png" group-title="📡 卫视频道",东方卫视
+http://183.36.240.113:9901/rtp/239.77.0.98:5146
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/55fc65ef82e9.png" group-title="📡 卫视频道",湖北卫视
+http://183.36.240.113:9901/rtp/239.77.1.174:5146
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/0b54da973aaa.png" group-title="📡 卫视频道",东南卫视
+http://183.36.240.113:9901/rtp/239.77.0.146:5146
+http://183.36.240.113:9901/rtp/239.77.1.104:5146
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/a09ab19928a6.png" group-title="📡 卫视频道",宁夏卫视
+http://183.36.240.113:9901/rtp/239.77.1.246:5146
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5ec2992011cb.png" group-title="📡 卫视频道",兵团卫视
+http://183.36.240.113:9901/rtp/239.77.0.48:5146
+#EXTINF:-1 tvg-id="山东教育卫视" tvg-name="山东教育卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/fe4c58c8b01c.png" group-title="📡 卫视频道",山东教育卫视
+http://113.77.24.141:8188/rtp/239.77.0.83:5146
+#EXTINF:-1 group-title="🌴 广东频道",广东珠江
+http://183.36.240.113:9901/rtp/239.77.0.114:5146
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/2fc5ad17aede.png" group-title="🌴 广东频道",深圳宜和购物
+http://183.36.240.113:9901/rtp/239.77.1.87:5146
+#EXTINF:-1 tvg-id="佛山南海" tvg-name="佛山南海" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/6987faa5c548.png" group-title="🌴 广东频道",佛山南海
+http://183.36.240.113:9901/rtp/239.253.43.54:5146
+#EXTINF:-1 tvg-id="潮州综合" tvg-name="潮州综合" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/942d9df7b224.png" group-title="🌴 广东频道",潮州综合
+http://113.77.24.141:8188/rtp/239.253.43.70:5146
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/8f2da419d3a9.png" group-title="🎬 4K-节目",CCTV4K
+http://113.77.24.141:8188/rtp/239.77.1.180:5146
+http://113.77.24.141:8188/rtp/239.77.0.194:5146
+http://183.36.240.113:9901/rtp/239.77.1.180:5146
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视4K" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/db47125bc6c6.png" group-title="🎬 4K-节目",北京卫视4K
+http://113.77.24.141:8188/rtp/239.77.0.3:5146
+http://113.77.24.141:8188/rtp/239.77.0.2:5146
+http://113.77.24.141:8188/rtp/239.77.1.13:5146
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视4K" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/b0977d8b1d2a.png" group-title="🎬 4K-节目",东方卫视4K
+http://113.77.24.141:8188/rtp/239.77.0.59:5146
+http://183.36.240.113:9901/rtp/239.77.0.59:5146
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视4K" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c8bf387b1824.png" group-title="🎬 4K-节目",广东卫视4K
+http://113.77.24.141:8188/rtp/239.77.0.66:5146
+http://183.36.240.113:9901/rtp/239.77.0.65:5146
+http://113.77.24.141:8188/rtp/239.77.0.65:5146
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视4K" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/28502a1b6bf5.png" group-title="🎬 4K-节目",山东卫视4K
+http://113.77.24.141:8188/rtp/239.77.0.61:5146
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视4K" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/b82fa4086c9a.png" group-title="🎬 4K-节目",四川卫视4K
+http://113.77.24.141:8188/rtp/239.77.0.60:5146
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视4K" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/322fa7b66243.png" group-title="🎬 4K-节目",江苏卫视4K
+http://113.77.24.141:8188/rtp/239.77.0.57:5146
+#EXTINF:-1 tvg-id="第一剧场" tvg-name="第一剧场" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/69c83b04227b.png" group-title="💠 中数传媒",第一剧场
+http://113.77.24.141:8188/rtp/239.253.43.28:5146
+#EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2f3929c940d5.png" group-title="💠 中数传媒",风云足球
+http://113.77.24.141:8188/rtp/239.253.43.14:5146
+http://183.36.240.113:9901/rtp/239.253.43.20:5146
+#EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2fbd1adcf565.png" group-title="💠 中数传媒",风云音乐
+http://183.36.240.113:9901/rtp/239.253.43.29:5146
+http://113.77.24.141:8188/rtp/239.253.43.6:5146
+#EXTINF:-1 tvg-id="世界地理" tvg-name="世界地理" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/a102191684a3.png" group-title="💠 中数传媒",世界地理
+http://113.77.24.141:8188/rtp/239.253.43.7:5146
+http://113.77.24.141:8188/rtp/239.253.43.24:5146
+#EXTINF:-1 tvg-id="怀旧剧场" tvg-name="怀旧剧场" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/a923989847e1.png" group-title="💠 中数传媒",怀旧剧场
+http://113.77.24.141:8188/rtp/239.253.43.25:5146
+#EXTINF:-1 tvg-id="兵器科技" tvg-name="兵器科技" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/9bde934e2f1e.png" group-title="💠 中数传媒",兵器科技
+http://113.77.24.141:8188/rtp/239.253.43.9:5146
+http://113.77.24.141:8188/rtp/239.253.43.18:5146
+#EXTINF:-1 tvg-id="女性时尚" tvg-name="女性时尚" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/d2c9405951d4.png" group-title="💠 中数传媒",女性时尚
+http://113.77.24.141:8188/rtp/239.253.43.23:5146
+#EXTINF:-1 tvg-id="高尔夫网球" tvg-name="高尔夫网球" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2572808cbc37.png" group-title="💠 中数传媒",高尔夫网球
+http://113.77.24.141:8188/rtp/239.253.43.22:5146
+http://113.77.24.141:8188/rtp/239.253.43.12:5146
+#EXTINF:-1 tvg-id="央视台球" tvg-name="央视台球" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/fa6aba694dcf.png" group-title="💠 中数传媒",央视台球
+http://113.77.24.141:8188/rtp/239.253.43.11:5146
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/992b25b86f6c.png" group-title="💠 中数传媒",书法频道
+http://183.36.240.113:9901/rtp/239.77.1.115:5146
+#EXTINF:-1 group-title="💠 中数传媒",金鹰纪实
+http://183.36.240.113:9901/rtp/239.77.1.217:5146
+#EXTINF:-1 group-title="🌍 IPTV频道",IPTV热播剧场
+http://183.36.240.113:9901/rtp/239.77.1.90:5146
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/798d84b42f03.png" group-title="🌍 IPTV频道",IPTV相声小品
+http://183.36.240.113:9901/rtp/239.77.1.84:5146
+#EXTINF:-1 group-title="🌍 IPTV频道",IPTV推荐3
+http://113.77.24.141:8188/rtp/239.77.0.186:5146
+#EXTINF:-1 group-title="🌍 IPTV频道",IPTV推荐4
+http://113.77.24.141:8188/rtp/239.77.0.190:5146
+#EXTINF:-1 group-title="🌍 IPTV频道",IPTV推荐5
+http://113.77.24.141:8188/rtp/239.77.0.191:5146
+#EXTINF:-1 group-title="🌍 IPTV频道",IPTV推荐6
+http://113.77.24.141:8188/rtp/239.77.0.193:5146
+#EXTINF:-1 group-title="🌍 IPTV频道",IPTV推荐7
+http://113.77.24.141:8188/rtp/239.77.0.240:5146
+#EXTINF:-1 group-title="🌍 IPTV频道",IPTV推荐8
+http://113.77.24.141:8188/rtp/239.77.0.241:5146
+#EXTINF:-1 group-title="🏙 地方频道",华数爱电影
+http://183.36.240.113:9901/rtp/239.77.1.138:5146
+#EXTINF:-1 group-title="📌 其他频道",IPTV宣传
+http://183.36.240.113:9901/rtp/239.77.1.183:5146
+http://113.77.24.141:8188/rtp/239.77.1.184:5146
+#EXTINF:-1 group-title="📌 其他频道",广东IPTV广告
+http://113.77.24.141:8188/rtp/239.253.43.116:5146
+http://113.77.24.141:8188/rtp/239.253.43.115:5146
+http://113.77.24.141:8188/rtp/239.253.43.118:5146

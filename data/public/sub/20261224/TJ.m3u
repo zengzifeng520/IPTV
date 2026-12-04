@@ -1,0 +1,86 @@
+#EXTM3U
+#EXTINF:-1 group-title="📺 央视频道",CCTV1
+http://home.techua.net:8000/udp/225.1.1.120:5002
+#EXTINF:-1 group-title="📺 央视频道",CCTV2
+http://home.techua.net:8000/udp/225.1.1.133:5002
+#EXTINF:-1 group-title="📺 央视频道",CCTV3
+http://home.techua.net:8000/udp/225.1.1.158:5002
+#EXTINF:-1 group-title="📺 央视频道",CCTV4
+http://home.techua.net:8000/udp/225.1.1.150:5002
+#EXTINF:-1 group-title="📺 央视频道",CCTV5
+http://home.techua.net:8000/udp/225.1.1.160:5002
+#EXTINF:-1 group-title="📺 央视频道",CCTV5+
+http://home.techua.net:8000/udp/225.1.1.121:5002
+#EXTINF:-1 group-title="📺 央视频道",CCTV6
+http://home.techua.net:8000/udp/225.1.1.195:5002
+#EXTINF:-1 group-title="📺 央视频道",CCTV7
+http://home.techua.net:8000/udp/225.1.1.138:5002
+#EXTINF:-1 group-title="📺 央视频道",CCTV8
+http://home.techua.net:8000/udp/225.1.1.196:5002
+#EXTINF:-1 group-title="📺 央视频道",CCTV9
+http://home.techua.net:8000/udp/225.1.1.119:5002
+#EXTINF:-1 group-title="📺 央视频道",CCTV10
+http://home.techua.net:8000/udp/225.1.1.140:5002
+#EXTINF:-1 group-title="📺 央视频道",CCTV11
+http://home.techua.net:8000/udp/225.1.2.192:5002
+#EXTINF:-1 group-title="📺 央视频道",CCTV12
+http://home.techua.net:8000/udp/225.1.1.142:5002
+#EXTINF:-1 group-title="📺 央视频道",CCTV13
+http://home.techua.net:8000/udp/225.1.2.193:5002
+#EXTINF:-1 group-title="📺 央视频道",CCTV14
+http://home.techua.net:8000/udp/225.1.1.144:5002
+#EXTINF:-1 group-title="📺 央视频道",CCTV15
+http://home.techua.net:8000/udp/225.1.2.194:5002
+#EXTINF:-1 group-title="📺 央视频道",CCTV17
+http://home.techua.net:8000/udp/225.1.2.52:5002
+#EXTINF:-1 group-title="📺 央视频道",CGTN纪录
+http://60.30.67.44:8834/udp/225.1.1.55:5002
+http://60.30.67.45:8834/udp/225.1.1.55:5002
+#EXTINF:-1 group-title="📡 卫视频道",三沙卫视
+http://60.30.67.44:8834/udp/225.1.2.181:5002
+http://60.30.67.45:8834/udp/225.1.2.181:5002
+#EXTINF:-1 group-title="💠 中数传媒",CHC家庭影院
+http://60.30.67.44:8834/udp/225.1.1.213:5002
+http://60.30.67.45:8834/udp/225.1.1.213:5002
+#EXTINF:-1 group-title="💠 中数传媒",CHC动作电影
+http://60.30.67.44:8834/udp/225.1.1.215:5002
+http://60.30.67.45:8834/udp/225.1.1.215:5002
+#EXTINF:-1 group-title="💠 中数传媒",第一剧场
+http://60.30.67.44:8834/udp/225.1.2.175:5002
+http://60.30.67.45:8834/udp/225.1.2.175:5002
+#EXTINF:-1 group-title="💠 中数传媒",风云剧场
+http://60.30.67.44:8834/udp/225.1.2.174:5002
+http://60.30.67.45:8834/udp/225.1.2.174:5002
+#EXTINF:-1 group-title="💠 中数传媒",风云足球
+http://60.30.67.44:8834/udp/225.1.2.168:5002
+http://60.30.67.45:8834/udp/225.1.2.168:5002
+#EXTINF:-1 group-title="💠 中数传媒",风云音乐
+http://60.30.67.44:8834/udp/225.1.2.176:5002
+http://60.30.67.45:8834/udp/225.1.2.176:5002
+#EXTINF:-1 group-title="💠 中数传媒",世界地理
+http://60.30.67.44:8834/udp/225.1.2.171:5002
+http://60.30.67.45:8834/udp/225.1.2.171:5002
+#EXTINF:-1 group-title="💠 中数传媒",电视指南
+http://60.30.67.44:8834/udp/225.1.2.167:5002
+http://60.30.67.45:8834/udp/225.1.2.167:5002
+#EXTINF:-1 group-title="💠 中数传媒",怀旧剧场
+http://60.30.67.44:8834/udp/225.1.2.173:5002
+http://60.30.67.45:8834/udp/225.1.2.173:5002
+#EXTINF:-1 group-title="💠 中数传媒",兵器科技
+http://60.30.67.44:8834/udp/225.1.2.166:5002
+http://60.30.67.45:8834/udp/225.1.2.166:5002
+#EXTINF:-1 group-title="💠 中数传媒",女性时尚
+http://60.30.67.44:8834/udp/225.1.2.172:5002
+http://60.30.67.45:8834/udp/225.1.2.172:5002
+#EXTINF:-1 group-title="💠 中数传媒",央视台球
+http://60.30.67.44:8834/udp/225.1.2.170:5002
+http://60.30.67.45:8834/udp/225.1.2.170:5002
+#EXTINF:-1 group-title="💠 中数传媒",CHC高清电影
+http://60.30.67.44:8834/udp/225.1.1.214:5002
+http://60.30.67.45:8834/udp/225.1.1.214:5002
+#EXTINF:-1 group-title="🎡 天津节目",天津影视
+http://60.30.67.44:8834/udp/225.1.1.149:5002
+http://60.30.67.45:8834/udp/225.1.1.149:5002
+#EXTINF:-1 group-title="🎡 天津节目",天津体育
+http://60.30.67.44:8834/udp/225.1.1.122:5002
+http://60.30.67.45:8834/udp/225.1.1.122:5002

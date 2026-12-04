@@ -1,0 +1,143 @@
+#EXTM3U x-tvg-url="https://39-108-79-79.sslip.io/epg/t.xml.gz"
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/3d8e093d50b1.png" group-title="📺 央视频道",CCTV1
+http://111.59.33.69:9080/rtp/239.81.1.2:4056
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/7f0f7630ebd9.png" group-title="📺 央视频道",CCTV2
+http://111.59.33.69:9080/rtp/239.81.1.3:4056
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/eef05976d14b.png" group-title="📺 央视频道",CCTV3
+http://111.59.33.69:9080/rtp/239.81.1.4:4056
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c05a594b6869.png" group-title="📺 央视频道",CCTV4
+http://111.59.33.69:9080/rtp/239.81.1.5:4056
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/dcef7eaddaa9.png" group-title="📺 央视频道",CCTV5
+http://111.59.33.69:9080/rtp/239.81.1.6:4056
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/52f0fc31a05c.png" group-title="📺 央视频道",CCTV5+
+http://111.59.33.69:9080/rtp/239.81.1.18:4056
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/b642fd0c10e5.png" group-title="📺 央视频道",CCTV6
+http://111.59.33.69:9080/rtp/239.81.1.7:4056
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/42206af12ae3.png" group-title="📺 央视频道",CCTV7
+http://111.59.33.69:9080/rtp/239.81.1.8:4056
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/9ff989f42195.png" group-title="📺 央视频道",CCTV8
+http://111.59.33.69:9080/rtp/239.81.1.9:4056
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/bf747874f5d0.png" group-title="📺 央视频道",CCTV9
+http://111.59.33.69:9080/rtp/239.81.1.10:4056
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2538c1b412bd.png" group-title="📺 央视频道",CCTV10
+http://111.59.33.69:9080/rtp/239.81.1.11:4056
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/19133fadde9b.png" group-title="📺 央视频道",CCTV11
+http://111.59.33.69:9080/rtp/239.81.1.12:4056
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/859d4106cefb.png" group-title="📺 央视频道",CCTV12
+http://111.59.33.69:9080/rtp/239.81.1.13:4056
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/0846adebefbf.png" group-title="📺 央视频道",CCTV13
+http://111.59.33.69:9080/rtp/239.81.1.14:4056
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/afd5aeeff096.png" group-title="📺 央视频道",CCTV14
+http://111.59.33.69:9080/rtp/239.81.1.15:4056
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2f1e65b31fde.png" group-title="📺 央视频道",CCTV15
+http://111.59.33.69:9080/rtp/239.81.1.16:4056
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/15807c8fa931.png" group-title="📺 央视频道",CCTV16
+http://111.59.33.69:9080/rtp/239.81.1.17:4056
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/7e30e8167039.png" group-title="📺 央视频道",CCTV17
+http://111.59.33.69:9080/rtp/239.81.1.19:4056
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/0f309f23d0eb.png" group-title="📺 央视频道",CGTN
+http://111.59.33.69:9080/rtp/239.81.1.20:4056
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5731a167d79c.png" group-title="📡 卫视频道",重庆卫视
+http://111.59.33.69:9080/rtp/239.81.1.44:4056
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/322fa7b66243.png" group-title="📡 卫视频道",江苏卫视
+http://111.59.33.69:9080/rtp/239.81.1.26:4056
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/590e187a8799.png" group-title="📡 卫视频道",浙江卫视
+http://111.59.33.69:9080/rtp/239.81.1.25:4056
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/b0977d8b1d2a.png" group-title="📡 卫视频道",东方卫视
+http://111.59.33.69:9080/rtp/239.81.1.23:4056
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/20831bb807a4.png" group-title="📡 卫视频道",深圳卫视
+http://111.59.33.69:9080/rtp/239.81.1.27:4056
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/db47125bc6c6.png" group-title="📡 卫视频道",北京卫视
+http://111.59.33.69:9080/rtp/239.81.1.24:4056
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/28502a1b6bf5.png" group-title="📡 卫视频道",山东卫视
+http://111.59.33.69:9080/rtp/239.81.1.30:4056
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5927c7a6dd31.png" group-title="📡 卫视频道",天津卫视
+http://111.59.33.69:9080/rtp/239.81.1.28:4056
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5a7d01661b5d.png" group-title="📡 卫视频道",贵州卫视
+http://111.59.33.69:9080/rtp/239.81.1.33:4056
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/b82fa4086c9a.png" group-title="📡 卫视频道",四川卫视
+http://111.59.33.69:9080/rtp/239.81.1.39:4056
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c786da29f0f5.png" group-title="📡 卫视频道",云南卫视
+http://111.59.33.69:9080/rtp/239.81.1.42:4056
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5cbb108dbf59.png" group-title="📡 卫视频道",广西卫视
+http://111.59.33.69:9080/rtp/239.81.1.1:4056
+http://124.227.196.214:58896/rtp/239.81.0.2:4056
+http://111.59.33.69:9080/rtp/239.81.0.2:4056
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/1ce026a774db.png" group-title="📡 卫视频道",黑龙江卫视
+http://111.59.33.69:9080/rtp/239.81.1.31:4056
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5b0447ba48db.png" group-title="📡 卫视频道",安徽卫视
+http://111.59.33.69:9080/rtp/239.81.1.36:4056
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2aeb585ccaca.png" group-title="📡 卫视频道",山西卫视
+http://111.59.33.69:9080/rtp/239.81.1.46:4056
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/535765a19ab5.png" group-title="📡 卫视频道",江西卫视
+http://111.59.33.69:9080/rtp/239.81.1.38:4056
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/55fc65ef82e9.png" group-title="📡 卫视频道",湖北卫视
+http://111.59.33.69:9080/rtp/239.81.1.29:4056
+#EXTINF:-1 tvg-id="旅游卫视" tvg-name="旅游卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/0d7b5dfe999f.png" group-title="📡 卫视频道",旅游卫视
+http://111.59.33.69:9080/rtp/239.81.1.45:4056
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/eb7330e363ce.png" group-title="📡 卫视频道",陕西卫视
+http://111.59.33.69:9080/rtp/239.81.1.40:4056
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/0b54da973aaa.png" group-title="📡 卫视频道",东南卫视
+http://111.59.33.69:9080/rtp/239.81.1.34:4056
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/45392a8be644.png" group-title="📡 卫视频道",吉林卫视
+http://111.59.33.69:9080/rtp/239.81.1.50:4056
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/9291c40ec1ce.png" group-title="📡 卫视频道",辽宁卫视
+http://111.59.33.69:9080/rtp/239.81.1.35:4056
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/03295de40425.png" group-title="📡 卫视频道",内蒙古卫视
+http://111.59.33.69:9080/rtp/239.81.1.48:4056
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c39a7a374d88.png" group-title="📡 卫视频道",湖南卫视
+http://111.59.33.69:9080/rtp/239.81.1.22:4056
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c8bf387b1824.png" group-title="📡 卫视频道",广东卫视
+http://111.59.33.69:9080/rtp/239.81.1.21:4056
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2c8548685634.png" group-title="📡 卫视频道",河南卫视
+http://111.59.33.69:9080/rtp/239.81.1.41:4056
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/ef1fce69a9e1.png" group-title="📡 卫视频道",河北卫视
+http://111.59.33.69:9080/rtp/239.81.1.32:4056
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5ace8ddc54a4.png" group-title="📡 卫视频道",甘肃卫视
+http://111.59.33.69:9080/rtp/239.81.1.37:4056
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/4ec095f1d256.png" group-title="📡 卫视频道",青海卫视
+http://111.59.33.69:9080/rtp/239.81.1.47:4056
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/ad291a233f1f.png" group-title="📡 卫视频道",新疆卫视
+http://111.59.33.69:9080/rtp/239.81.1.43:4056
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/feccf21eb7e5.png" group-title="📡 卫视频道",西藏卫视
+http://111.59.33.69:9080/rtp/239.81.1.49:4056
+#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/54277bf9006d.png" group-title="🌺 广西节目",广西影视
+http://111.59.33.69:9080/rtp/239.81.0.7:4056
+#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/234aee934829.png" group-title="🌺 广西节目",广西新闻
+http://111.59.33.69:9080/rtp/239.81.0.5:4056
+#EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/6d888b5c1726.png" group-title="🌺 广西节目",广西综艺旅游
+http://111.59.33.69:9080/rtp/239.81.0.3:4056
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/a1aecddb2e7e.png" group-title="🌺 广西节目",广西都市
+http://111.59.33.69:9080/rtp/239.81.0.4:4056
+#EXTINF:-1 group-title="🌺 广西节目",南宁影视娱乐
+http://111.59.33.69:9080/rtp/239.81.0.128:4056
+#EXTINF:-1 group-title="🌺 广西节目",南宁文旅生活
+http://111.59.33.69:9080/rtp/239.81.0.127:4056
+#EXTINF:-1 group-title="🌺 广西节目",南宁新闻综合
+http://111.59.33.69:9080/rtp/239.81.0.126:4056
+#EXTINF:-1 group-title="🌺 广西节目",北海综合
+http://111.59.33.69:9080/rtp/239.81.0.136:4056
+#EXTINF:-1 group-title="🌺 广西节目",防城港综合
+http://111.59.33.69:9080/rtp/239.81.0.151:4056
+#EXTINF:-1 tvg-id="崇左综合" tvg-name="崇左综合" group-title="🌺 广西节目",崇左综合
+http://111.59.33.69:9080/rtp/239.81.0.170:4056
+#EXTINF:-1 tvg-id="来宾综合" tvg-name="来宾综合" group-title="🌺 广西节目",来宾综合
+http://111.59.33.69:9080/rtp/239.81.0.169:4056
+#EXTINF:-1 group-title="🌺 广西节目",梧州综合
+http://111.59.33.69:9080/rtp/239.81.0.175:4056
+#EXTINF:-1 group-title="🌺 广西节目",河池综合
+http://111.59.33.69:9080/rtp/239.81.0.166:4056
+#EXTINF:-1 group-title="🌺 广西节目",玉林综合
+http://111.59.33.69:9080/rtp/239.81.0.138:4056
+#EXTINF:-1 tvg-id="百色综合" tvg-name="百色综合" group-title="🌺 广西节目",百色综合
+http://111.59.33.69:9080/rtp/239.81.0.149:4056
+#EXTINF:-1 tvg-id="钦州综合" tvg-name="钦州综合" group-title="🌺 广西节目",钦州综合
+http://111.59.33.69:9080/rtp/239.81.0.163:4056
+#EXTINF:-1 group-title="🌺 广西节目",贵港综合
+http://111.59.33.69:9080/rtp/239.81.0.168:4056
+#EXTINF:-1 group-title="🌺 广西节目",贺州综合
+http://111.59.33.69:9080/rtp/239.81.0.137:4056
+#EXTINF:-1 group-title="🌺 广西节目",桂林新闻综合
+http://111.59.33.69:9080/rtp/239.81.0.135:4056
+#EXTINF:-1 tvg-id="柳州新闻综合" tvg-name="柳州新闻综合" group-title="🌺 广西节目",柳州新闻综合
+http://111.59.33.69:9080/rtp/239.81.0.134:4056

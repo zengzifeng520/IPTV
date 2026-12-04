@@ -1,0 +1,752 @@
+#EXTM3U x-tvg-url="https://39-108-79-79.sslip.io/epg/t.xml.gz"
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/3d8e093d50b1.png" group-title="📺 央视频道",CCTV1
+http://slq888.cn:9999/udp/233.50.201.118:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.222:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.99:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.143:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.130:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.1:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.247:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.130:5140
+http://slq888.cn:9999/udp/233.50.200.247:5140
+http://zjhuct.icu:8889/udp/233.50.200.143:5140
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/7f0f7630ebd9.png" group-title="📺 央视频道",CCTV2
+http://family-ph.vividnian.com:8188/udp/233.50.201.119:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.201.119:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.25:5140
+http://slq888.cn:9999/udp/233.50.201.2:5140
+http://slq888.cn:9999/udp/233.50.200.25:5140
+http://slq888.cn:9999/udp/233.50.200.100:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.100:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.2:5140
+http://zjhuct.icu:8889/udp/233.50.201.119:5140
+http://slq888.cn:9999/udp/233.50.201.119:5140
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/eef05976d14b.png" group-title="📺 央视频道",CCTV3
+http://family-ph.vividnian.com:8188/udp/233.50.201.196:5140
+http://zjhuct.icu:8889/udp/233.50.201.196:5140
+http://slq888.cn:9999/udp/233.50.200.107:5140
+http://slq888.cn:9999/udp/233.50.201.196:5140
+http://zjhuct.icu:8889/udp/233.50.200.107:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.107:5140
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c05a594b6869.png" group-title="📺 央视频道",CCTV4
+http://family-ph.vividnian.com:8188/rtp/233.50.200.101:5140
+http://slq888.cn:9999/udp/233.50.200.101:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.4:5140
+http://zjhuct.icu:8889/udp/233.50.200.101:5140
+http://slq888.cn:9999/udp/233.50.201.4:5140
+http://zjhuct.icu:8889/udp/233.50.201.4:5140
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/dcef7eaddaa9.png" group-title="📺 央视频道",CCTV5
+http://family-ph.vividnian.com:8188/udp/233.50.201.197:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.201.197:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.17:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.201.108:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.108:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.108:5140
+http://zjhuct.icu:8889/udp/233.50.201.197:5140
+http://slq888.cn:9999/udp/233.50.201.197:5140
+http://slq888.cn:9999/udp/233.50.201.17:5140
+http://slq888.cn:9999/udp/233.50.200.108:5140
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/52f0fc31a05c.png" group-title="📺 央视频道",CCTV5+
+http://family-ph.vividnian.com:8188/rtp/233.50.201.220:5140
+http://slq888.cn:9999/udp/233.50.201.220:5140
+http://zjhuct.icu:8889/udp/233.50.201.220:5140
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/b642fd0c10e5.png" group-title="📺 央视频道",CCTV6
+http://family-ph.vividnian.com:8188/udp/233.50.201.198:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.201.198:5140
+http://slq888.cn:9999/udp/233.50.201.198:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.109:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.109:5140
+http://zjhuct.icu:8889/udp/233.50.201.198:5140
+http://slq888.cn:9999/udp/233.50.201.18:5140
+http://zjhuct.icu:8889/udp/233.50.201.18:5140
+http://zjhuct.icu:8889/udp/233.50.200.109:5140
+http://slq888.cn:9999/udp/233.50.200.109:5140
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/42206af12ae3.png" group-title="📺 央视频道",CCTV7
+http://family-ph.vividnian.com:8188/udp/233.50.201.120:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.201.120:5140
+http://slq888.cn:9999/udp/233.50.201.7:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.7:5140
+http://slq888.cn:9999/udp/233.50.200.24:5140
+http://zjhuct.icu:8889/udp/233.50.200.24:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.102:5140
+http://slq888.cn:9999/udp/233.50.201.120:5140
+http://slq888.cn:9999/udp/233.50.200.102:5140
+http://zjhuct.icu:8889/udp/233.50.201.120:5140
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/9ff989f42195.png" group-title="📺 央视频道",CCTV8
+http://family-ph.vividnian.com:8188/udp/233.50.200.110:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.19:5140
+http://slq888.cn:9999/udp/233.50.201.199:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.199:5140
+http://slq888.cn:9999/udp/233.50.201.19:5140
+http://slq888.cn:9999/udp/233.50.200.110:5140
+http://zjhuct.icu:8889/udp/233.50.201.19:5140
+http://zjhuct.icu:8889/udp/233.50.201.199:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.110:5140
+http://zjhuct.icu:8889/udp/233.50.200.110:5140
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/bf747874f5d0.png" group-title="📺 央视频道",CCTV9
+http://family-ph.vividnian.com:8188/udp/233.50.201.121:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.201.121:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.23:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.23:5140
+http://slq888.cn:9999/udp/233.50.201.121:5140
+http://zjhuct.icu:8889/udp/233.50.200.23:5140
+http://zjhuct.icu:8889/udp/233.50.201.121:5140
+http://slq888.cn:9999/udp/233.50.200.23:5140
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2538c1b412bd.png" group-title="📺 央视频道",CCTV10
+http://family-ph.vividnian.com:8188/udp/233.50.200.22:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.122:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.201.122:5140
+http://slq888.cn:9999/udp/233.50.201.122:5140
+http://slq888.cn:9999/udp/233.50.201.10:5140
+http://slq888.cn:9999/udp/233.50.200.22:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.22:5140
+http://zjhuct.icu:8889/udp/233.50.201.122:5140
+http://zjhuct.icu:8889/udp/233.50.201.10:5140
+http://zjhuct.icu:8889/udp/233.50.200.22:5140
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/19133fadde9b.png" group-title="📺 央视频道",CCTV11
+http://family-ph.vividnian.com:8188/udp/233.50.201.11:5140
+http://zjhuct.icu:8889/udp/233.50.201.11:5140
+http://slq888.cn:9999/udp/233.50.201.11:5140
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/859d4106cefb.png" group-title="📺 央视频道",CCTV12
+http://family-ph.vividnian.com:8188/rtp/233.50.201.123:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.123:5140
+http://slq888.cn:9999/udp/233.50.201.12:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.12:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.21:5140
+http://zjhuct.icu:8889/udp/233.50.200.21:5140
+http://slq888.cn:9999/udp/233.50.200.21:5140
+http://slq888.cn:9999/udp/233.50.201.123:5140
+http://zjhuct.icu:8889/udp/233.50.201.12:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.21:5140
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/0846adebefbf.png" group-title="📺 央视频道",CCTV13
+http://family-ph.vividnian.com:8188/rtp/233.50.201.246:5140
+http://zjhuct.icu:8889/udp/233.50.201.246:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.111:5140
+http://zjhuct.icu:8889/udp/233.50.200.111:5140
+http://slq888.cn:9999/udp/233.50.201.246:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.97:5140
+http://slq888.cn:9999/udp/233.50.200.111:5140
+http://slq888.cn:9999/udp/233.50.200.97:5140
+http://zjhuct.icu:8889/udp/233.50.201.13:5140
+http://slq888.cn:9999/udp/233.50.201.13:5140
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/afd5aeeff096.png" group-title="📺 央视频道",CCTV14
+http://slq888.cn:9999/udp/233.50.201.124:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.14:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.124:5140
+http://zjhuct.icu:8889/udp/233.50.200.20:5140
+http://slq888.cn:9999/udp/233.50.200.103:5140
+http://slq888.cn:9999/udp/233.50.200.20:5140
+http://slq888.cn:9999/udp/233.50.201.14:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.103:5140
+http://zjhuct.icu:8889/udp/233.50.200.103:5140
+http://zjhuct.icu:8889/udp/233.50.201.124:5140
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2f1e65b31fde.png" group-title="📺 央视频道",CCTV15
+http://family-ph.vividnian.com:8188/udp/233.50.201.15:5140
+http://slq888.cn:9999/udp/233.50.201.15:5140
+http://zjhuct.icu:8889/udp/233.50.201.15:5140
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/15807c8fa931.png" group-title="📺 央视频道",CCTV16
+http://slq888.cn:9999/udp/233.50.200.112:5140
+http://zjhuct.icu:8889/udp/233.50.201.192:5140
+http://zjhuct.icu:8889/udp/233.50.200.112:5140
+http://slq888.cn:9999/udp/233.50.201.192:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.192:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.112:5140
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/7e30e8167039.png" group-title="📺 央视频道",CCTV17
+http://slq888.cn:9999/udp/233.50.200.113:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.35:5140
+http://slq888.cn:9999/udp/233.50.201.35:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.113:5140
+http://zjhuct.icu:8889/udp/233.50.200.113:5140
+http://zjhuct.icu:8889/udp/233.50.201.35:5140
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5dac0041b94f.png" group-title="📺 央视频道",CETV1
+http://family-ph.vividnian.com:8188/udp/233.50.201.75:5140
+http://slq888.cn:9999/udp/233.50.201.75:5140
+http://zjhuct.icu:8889/udp/233.50.201.75:5140
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/0f309f23d0eb.png" group-title="📺 央视频道",CGTN
+http://family-ph.vividnian.com:8188/udp/233.50.201.126:5140
+http://slq888.cn:9999/udp/233.50.201.126:5140
+http://zjhuct.icu:8889/udp/233.50.201.126:5140
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN阿语" group-title="📺 央视频道",CGTN阿语
+http://family-ph.vividnian.com:8188/udp/233.50.201.38:5140
+http://zjhuct.icu:8889/udp/233.50.201.38:5140
+http://slq888.cn:9999/udp/233.50.201.38:5140
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN俄语" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/95471a96da7d.png" group-title="📺 央视频道",CGTN俄语
+http://family-ph.vividnian.com:8188/udp/233.50.201.39:5140
+http://zjhuct.icu:8889/udp/233.50.201.39:5140
+http://slq888.cn:9999/udp/233.50.201.39:5140
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN西语" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/dcaa8b8b9208.png" group-title="📺 央视频道",CGTN西语
+http://slq888.cn:9999/udp/233.50.201.36:5140
+http://zjhuct.icu:8889/udp/233.50.201.36:5140
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN法语" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/357adaf3dc0f.png" group-title="📺 央视频道",CGTN法语
+http://slq888.cn:9999/udp/233.50.201.37:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.37:5140
+http://zjhuct.icu:8889/udp/233.50.201.37:5140
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5731a167d79c.png" group-title="📡 卫视频道",重庆卫视
+http://family-ph.vividnian.com:8188/udp/233.50.200.114:5140
+http://slq888.cn:9999/udp/233.50.200.114:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.143:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.201.143:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.114:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.66:5140
+http://slq888.cn:9999/udp/233.50.201.66:5140
+http://zjhuct.icu:8889/udp/233.50.200.114:5140
+http://slq888.cn:9999/udp/233.50.201.143:5140
+http://zjhuct.icu:8889/udp/233.50.201.143:5140
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/322fa7b66243.png" group-title="📡 卫视频道",江苏卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.106:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.201.106:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.41:5140
+http://slq888.cn:9999/udp/233.50.201.41:5140
+http://slq888.cn:9999/udp/233.50.201.106:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.144:5140
+http://slq888.cn:9999/udp/233.50.200.144:5140
+http://zjhuct.icu:8889/udp/233.50.201.106:5140
+http://zjhuct.icu:8889/udp/233.50.200.144:5140
+http://zjhuct.icu:8889/udp/233.50.201.41:5140
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/590e187a8799.png" group-title="📡 卫视频道",浙江卫视
+http://slq888.cn:9999/udp/233.50.201.100:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.100:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.145:5140
+http://zjhuct.icu:8889/udp/233.50.201.100:5140
+http://zjhuct.icu:8889/udp/233.50.200.145:5140
+http://slq888.cn:9999/udp/233.50.200.145:5140
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/b0977d8b1d2a.png" group-title="📡 卫视频道",东方卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.125:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.68:5140
+http://slq888.cn:9999/udp/233.50.201.125:5140
+http://slq888.cn:9999/udp/233.50.201.68:5140
+http://slq888.cn:9999/udp/233.50.200.248:5140
+http://zjhuct.icu:8889/udp/233.50.201.125:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.146:5140
+http://slq888.cn:9999/udp/233.50.200.146:5140
+http://zjhuct.icu:8889/udp/233.50.200.248:5140
+http://zjhuct.icu:8889/udp/233.50.200.146:5140
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/20831bb807a4.png" group-title="📡 卫视频道",深圳卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.101:5140
+http://slq888.cn:9999/udp/233.50.201.101:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.45:5140
+http://slq888.cn:9999/udp/233.50.201.45:5140
+http://slq888.cn:9999/udp/233.50.200.188:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.188:5140
+http://zjhuct.icu:8889/udp/233.50.201.101:5140
+http://zjhuct.icu:8889/udp/233.50.200.188:5140
+http://zjhuct.icu:8889/udp/233.50.201.45:5140
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/db47125bc6c6.png" group-title="📡 卫视频道",北京卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.107:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.40:5140
+http://slq888.cn:9999/udp/233.50.201.40:5140
+http://slq888.cn:9999/udp/233.50.200.179:5140
+http://zjhuct.icu:8889/udp/233.50.201.107:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.179:5140
+http://slq888.cn:9999/udp/233.50.201.107:5140
+http://zjhuct.icu:8889/udp/233.50.200.179:5140
+http://zjhuct.icu:8889/udp/233.50.201.40:5140
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/28502a1b6bf5.png" group-title="📡 卫视频道",山东卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.105:5140
+http://slq888.cn:9999/udp/233.50.201.105:5140
+http://slq888.cn:9999/udp/233.50.201.64:5140
+http://zjhuct.icu:8889/udp/233.50.201.105:5140
+http://zjhuct.icu:8889/udp/233.50.201.64:5140
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5927c7a6dd31.png" group-title="📡 卫视频道",天津卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.104:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.201.104:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.47:5140
+http://slq888.cn:9999/udp/233.50.201.104:5140
+http://slq888.cn:9999/udp/233.50.201.47:5140
+http://zjhuct.icu:8889/udp/233.50.201.104:5140
+http://slq888.cn:9999/udp/233.50.200.104:5140
+http://zjhuct.icu:8889/udp/233.50.200.104:5140
+http://zjhuct.icu:8889/udp/233.50.201.47:5140
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5a7d01661b5d.png" group-title="📡 卫视频道",贵州卫视
+http://slq888.cn:9999/udp/233.50.201.142:5140
+http://slq888.cn:9999/udp/233.50.201.69:5140
+http://zjhuct.icu:8889/udp/233.50.201.142:5140
+http://zjhuct.icu:8889/udp/233.50.201.69:5140
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/b82fa4086c9a.png" group-title="📡 卫视频道",四川卫视
+http://slq888.cn:9999/udp/233.50.200.118:5140
+http://slq888.cn:9999/udp/233.50.201.139:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.139:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.61:5140
+http://slq888.cn:9999/udp/233.50.201.61:5140
+http://zjhuct.icu:8889/udp/233.50.200.118:5140
+http://zjhuct.icu:8889/udp/233.50.201.139:5140
+http://zjhuct.icu:8889/udp/233.50.201.61:5140
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c786da29f0f5.png" group-title="📡 卫视频道",云南卫视
+http://slq888.cn:9999/udp/233.50.200.115:5140
+http://zjhuct.icu:8889/udp/233.50.200.115:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.115:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.46:5140
+http://slq888.cn:9999/udp/233.50.201.46:5140
+http://zjhuct.icu:8889/udp/233.50.201.46:5140
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5cbb108dbf59.png" group-title="📡 卫视频道",广西卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.49:5140
+http://slq888.cn:9999/udp/233.50.201.49:5140
+http://zjhuct.icu:8889/udp/233.50.201.49:5140
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/1ce026a774db.png" group-title="📡 卫视频道",黑龙江卫视
+http://slq888.cn:9999/udp/233.50.201.115:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.42:5140
+http://slq888.cn:9999/udp/233.50.201.42:5140
+http://zjhuct.icu:8889/udp/233.50.201.115:5140
+http://slq888.cn:9999/udp/233.50.200.189:5140
+http://zjhuct.icu:8889/udp/233.50.200.189:5140
+http://zjhuct.icu:8889/udp/233.50.201.42:5140
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5b0447ba48db.png" group-title="📡 卫视频道",安徽卫视
+http://slq888.cn:9999/udp/233.50.201.113:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.113:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.62:5140
+http://slq888.cn:9999/udp/233.50.201.62:5140
+http://zjhuct.icu:8889/udp/233.50.201.113:5140
+http://slq888.cn:9999/udp/233.50.200.106:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.106:5140
+http://zjhuct.icu:8889/udp/233.50.201.62:5140
+http://zjhuct.icu:8889/udp/233.50.200.106:5140
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2aeb585ccaca.png" group-title="📡 卫视频道",山西卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.51:5140
+http://slq888.cn:9999/udp/233.50.201.51:5140
+http://zjhuct.icu:8889/udp/233.50.201.51:5140
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/535765a19ab5.png" group-title="📡 卫视频道",江西卫视
+http://family-ph.vividnian.com:8188/udp/233.50.200.119:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.145:5140
+http://slq888.cn:9999/udp/233.50.201.53:5140
+http://slq888.cn:9999/udp/233.50.200.119:5140
+http://slq888.cn:9999/udp/233.50.201.145:5140
+http://zjhuct.icu:8889/udp/233.50.201.145:5140
+http://zjhuct.icu:8889/udp/233.50.201.53:5140
+http://zjhuct.icu:8889/udp/233.50.200.119:5140
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/55fc65ef82e9.png" group-title="📡 卫视频道",湖北卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.114:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.43:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.147:5140
+http://slq888.cn:9999/udp/233.50.201.43:5140
+http://slq888.cn:9999/udp/233.50.200.147:5140
+http://slq888.cn:9999/udp/233.50.201.114:5140
+http://zjhuct.icu:8889/udp/233.50.200.147:5140
+http://zjhuct.icu:8889/udp/233.50.201.43:5140
+http://zjhuct.icu:8889/udp/233.50.201.114:5140
+#EXTINF:-1 tvg-id="旅游卫视" tvg-name="旅游卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/0d7b5dfe999f.png" group-title="📡 卫视频道",旅游卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.55:5140
+http://slq888.cn:9999/udp/233.50.201.55:5140
+http://zjhuct.icu:8889/udp/233.50.201.55:5140
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/eb7330e363ce.png" group-title="📡 卫视频道",陕西卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.59:5140
+http://slq888.cn:9999/udp/233.50.201.59:5140
+http://zjhuct.icu:8889/udp/233.50.201.59:5140
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/0b54da973aaa.png" group-title="📡 卫视频道",东南卫视
+http://zjhuct.icu:8889/udp/233.50.201.146:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.146:5140
+http://slq888.cn:9999/udp/233.50.201.146:5140
+http://slq888.cn:9999/udp/233.50.201.58:5140
+http://zjhuct.icu:8889/udp/233.50.201.58:5140
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/45392a8be644.png" group-title="📡 卫视频道",吉林卫视
+http://slq888.cn:9999/udp/233.50.201.48:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.48:5140
+http://zjhuct.icu:8889/udp/233.50.201.48:5140
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/9291c40ec1ce.png" group-title="📡 卫视频道",辽宁卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.141:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.60:5140
+http://slq888.cn:9999/udp/233.50.201.60:5140
+http://slq888.cn:9999/udp/233.50.201.141:5140
+http://zjhuct.icu:8889/udp/233.50.201.141:5140
+http://zjhuct.icu:8889/udp/233.50.201.60:5140
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c39a7a374d88.png" group-title="📡 卫视频道",湖南卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.103:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.52:5140
+http://slq888.cn:9999/udp/233.50.201.103:5140
+http://slq888.cn:9999/udp/233.50.201.52:5140
+http://slq888.cn:9999/udp/233.50.200.190:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.190:5140
+http://zjhuct.icu:8889/udp/233.50.201.103:5140
+http://zjhuct.icu:8889/udp/233.50.201.52:5140
+http://zjhuct.icu:8889/udp/233.50.200.190:5140
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c8bf387b1824.png" group-title="📡 卫视频道",广东卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.102:5140
+http://slq888.cn:9999/udp/233.50.201.102:5140
+http://slq888.cn:9999/udp/233.50.201.56:5140
+http://zjhuct.icu:8889/udp/233.50.201.102:5140
+http://zjhuct.icu:8889/udp/233.50.201.56:5140
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2c8548685634.png" group-title="📡 卫视频道",河南卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.144:5140
+http://zjhuct.icu:8889/udp/233.50.201.144:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.201.144:5140
+http://slq888.cn:9999/udp/233.50.201.144:5140
+http://slq888.cn:9999/udp/233.50.201.44:5140
+http://zjhuct.icu:8889/udp/233.50.201.44:5140
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/ef1fce69a9e1.png" group-title="📡 卫视频道",河北卫视
+http://slq888.cn:9999/udp/233.50.200.105:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.140:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.201.140:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.50:5140
+http://slq888.cn:9999/udp/233.50.201.140:5140
+http://slq888.cn:9999/udp/233.50.201.50:5140
+http://zjhuct.icu:8889/udp/233.50.201.50:5140
+http://zjhuct.icu:8889/udp/233.50.200.105:5140
+http://zjhuct.icu:8889/udp/233.50.201.140:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.105:5140
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/a09ab19928a6.png" group-title="📡 卫视频道",宁夏卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.57:5140
+http://slq888.cn:9999/udp/233.50.201.57:5140
+http://zjhuct.icu:8889/udp/233.50.201.57:5140
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5ace8ddc54a4.png" group-title="📡 卫视频道",甘肃卫视
+http://family-ph.vividnian.com:8188/rtp/233.50.200.163:5140
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/4ec095f1d256.png" group-title="📡 卫视频道",青海卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.65:5140
+http://slq888.cn:9999/udp/233.50.201.65:5140
+http://zjhuct.icu:8889/udp/233.50.201.65:5140
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/feccf21eb7e5.png" group-title="📡 卫视频道",西藏卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.70:5140
+http://slq888.cn:9999/udp/233.50.201.70:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.202.43:5140
+http://zjhuct.icu:8889/udp/233.50.201.70:5140
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5ec2992011cb.png" group-title="📡 卫视频道",兵团卫视
+http://family-ph.vividnian.com:8188/rtp/233.50.202.44:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.72:5140
+http://slq888.cn:9999/udp/233.50.201.72:5140
+http://zjhuct.icu:8889/udp/233.50.201.72:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/764e359087f0.png" group-title="📡 卫视频道",三沙卫视
+http://family-ph.vividnian.com:8188/rtp/233.50.200.175:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5833ab691e9d.png" group-title="📡 卫视频道",金鹰卡通
+http://slq888.cn:9999/udp/233.50.201.73:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.73:5140
+http://zjhuct.icu:8889/udp/233.50.201.73:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/6c1a0d489a58.png" group-title="📡 卫视频道",卡酷少儿
+http://family-ph.vividnian.com:8188/rtp/233.50.202.33:5140
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16 4K" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/15807c8fa931.png" group-title="🎬 4K-节目",CCTV16 4K
+http://family-ph.vividnian.com:8188/rtp/233.50.201.192:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.201.63:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.112:5140
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视4K" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c8bf387b1824.png" group-title="🎬 4K-节目",广东卫视4K
+http://family-ph.vividnian.com:8188/rtp/233.50.202.101:5140
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视4K" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/20831bb807a4.png" group-title="🎬 4K-节目",深圳卫视4K
+http://family-ph.vividnian.com:8188/rtp/233.50.202.102:5140
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视4K" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c39a7a374d88.png" group-title="🎬 4K-节目",湖南卫视4K
+http://family-ph.vividnian.com:8188/rtp/233.50.202.106:5140
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视4K" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/28502a1b6bf5.png" group-title="🎬 4K-节目",山东卫视4K
+http://family-ph.vividnian.com:8188/rtp/233.50.202.108:5140
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视4K" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/590e187a8799.png" group-title="🎬 4K-节目",浙江卫视4K
+http://family-ph.vividnian.com:8188/rtp/233.50.202.104:5140
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视4K" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/322fa7b66243.png" group-title="🎬 4K-节目",江苏卫视4K
+http://family-ph.vividnian.com:8188/rtp/233.50.202.107:5140
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="欢笑剧场4K" group-title="🎬 4K-节目",欢笑剧场4K
+http://family-ph.vividnian.com:8188/rtp/233.50.200.52:5140
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="百视通4K" tvg-logo="https://39-108-79-79.sslip.io/logos/de5f6133caa0.png" group-title="🎬 4K-节目",百视通4K
+http://family-ph.vividnian.com:8188/rtp/233.50.200.183:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.185:5140
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV-16 4K" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/15807c8fa931.png" group-title="🎬 4K-节目",CCTV-16 4K
+http://slq888.cn:9999/udp/233.50.201.63:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.63:5140
+http://zjhuct.icu:8889/udp/233.50.201.63:5140
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="百事通4K-1" group-title="🎬 4K-节目",百事通4K-1
+http://family-ph.vividnian.com:8188/rtp/233.50.200.182:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/6f564b3d357a.png" group-title="💠 中数传媒",法治天地
+http://family-ph.vividnian.com:8188/udp/233.50.200.120:5140
+http://slq888.cn:9999/udp/233.50.200.120:5140
+http://slq888.cn:9999/udp/233.50.201.191:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.191:5140
+http://zjhuct.icu:8889/udp/233.50.201.191:5140
+http://zjhuct.icu:8889/udp/233.50.200.120:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/a57bb8596188.png" group-title="💠 中数传媒",游戏风云
+http://slq888.cn:9999/udp/233.50.201.183:5140
+http://slq888.cn:9999/udp/233.50.200.14:5140
+http://zjhuct.icu:8889/udp/233.50.200.14:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.14:5140
+http://zjhuct.icu:8889/udp/233.50.201.183:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.183:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c48ccba1d797.png" group-title="💠 中数传媒",金色学堂
+http://slq888.cn:9999/udp/233.50.201.186:5140
+http://slq888.cn:9999/udp/233.50.200.122:5140
+http://zjhuct.icu:8889/udp/233.50.200.122:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.186:5140
+http://zjhuct.icu:8889/udp/233.50.201.186:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.122:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/db0c55e68fcb.png" group-title="💠 中数传媒",环球旅游
+http://family-ph.vividnian.com:8188/rtp/233.50.202.31:5140
+#EXTINF:-1 group-title="💠 中数传媒",生态环境
+http://family-ph.vividnian.com:8188/rtp/233.50.202.103:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2f688ca7d31f.png" group-title="💠 中数传媒",快乐垂钓
+http://family-ph.vividnian.com:8188/udp/233.50.200.123:5140
+http://slq888.cn:9999/udp/233.50.200.123:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.109:5140
+http://slq888.cn:9999/udp/233.50.201.109:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.123:5140
+http://zjhuct.icu:8889/udp/233.50.200.123:5140
+http://zjhuct.icu:8889/udp/233.50.201.109:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2c50e8f83eab.png" group-title="💠 中数传媒",生活时尚
+http://family-ph.vividnian.com:8188/udp/233.50.200.15:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.15:5140
+http://zjhuct.icu:8889/udp/233.50.201.187:5140
+http://zjhuct.icu:8889/udp/233.50.200.15:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.201.187:5140
+http://slq888.cn:9999/udp/233.50.201.187:5140
+http://slq888.cn:9999/udp/233.50.200.15:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/d2808ac68f2f.png" group-title="💠 中数传媒",优优宝贝
+http://slq888.cn:9999/udp/233.50.202.24:5140
+http://family-ph.vividnian.com:8188/udp/233.50.202.24:5140
+http://dous.cc:4023/udp/233.50.202.24:5140
+http://zjhuct.icu:8889/udp/233.50.202.24:5140
+http://zjhuct.icu:8889/udp/233.50.202.24:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/a8c5d4f1a143.png" group-title="💠 中数传媒",乐游
+http://family-ph.vividnian.com:8188/udp/233.50.201.185:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.148:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.148:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.248:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.201.185:5140
+http://zjhuct.icu:8889/udp/233.50.201.185:5140
+http://slq888.cn:9999/udp/233.50.201.185:5140
+http://slq888.cn:9999/udp/233.50.200.148:5140
+http://zjhuct.icu:8889/udp/233.50.200.148:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5c8dbe3714f3.png" group-title="💠 中数传媒",动漫秀场
+http://family-ph.vividnian.com:8188/udp/233.50.200.12:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.184:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.12:5140
+http://slq888.cn:9999/udp/233.50.201.184:5140
+http://slq888.cn:9999/udp/233.50.200.12:5140
+http://zjhuct.icu:8889/udp/233.50.200.12:5140
+http://zjhuct.icu:8889/udp/233.50.201.184:5140
+#EXTINF:-1 group-title="🏯 北京节目",北京纪实科教
+http://family-ph.vividnian.com:8188/rtp/233.50.202.34:5140
+#EXTINF:-1 group-title="🌃 上海节目",东方财经
+http://family-ph.vividnian.com:8188/rtp/233.50.200.177:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/882c305e3b52.png" group-title="🌃 上海节目",第一财经
+http://family-ph.vividnian.com:8188/rtp/233.50.200.125:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.125:5140
+http://dous.cc:4023/udp/233.50.200.125:5140
+http://slq888.cn:9999/udp/233.50.200.125:5140
+http://zjhuct.icu:8889/udp/233.50.200.125:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/fcab5f591bd1.png" group-title="🌃 上海节目",都市剧场
+http://slq888.cn:9999/udp/233.50.201.190:5140
+http://slq888.cn:9999/udp/233.50.200.11:5140
+http://zjhuct.icu:8889/udp/233.50.200.11:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.190:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.11:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.11:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.201.190:5140
+http://zjhuct.icu:8889/udp/233.50.201.190:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/d08cdd64c42f.png" group-title="🌃 上海节目",欢笑剧场
+http://family-ph.vividnian.com:8188/rtp/233.50.201.189:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.200.229:5140
+http://zjhuct.icu:8889/udp/233.50.201.189:5140
+http://zjhuct.icu:8889/udp/233.50.200.229:5140
+http://slq888.cn:9999/udp/233.50.200.229:5140
+http://slq888.cn:9999/udp/233.50.201.189:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/20d2d96308e5.png" group-title="🎌 港台节目",凤凰中文
+http://family-ph.vividnian.com:8188/rtp/233.50.202.35:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c23cb91e2854.png" group-title="🎌 港台节目",凤凰资讯
+http://family-ph.vividnian.com:8188/rtp/233.50.202.36:5140
+#EXTINF:-1 group-title="🌉 浙江节目",浙江新闻
+http://family-ph.vividnian.com:8188/rtp/233.50.201.137:5140
+http://slq888.cn:9999/udp/233.50.201.137:5140
+http://dous.cc:4023/udp/233.50.201.137:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.137:5140
+http://zjhuct.icu:8889/udp/233.50.201.137:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/aebaca78848c.png" group-title="🌉 浙江节目",浙江民生
+http://family-ph.vividnian.com:8188/rtp/233.50.201.136:5140
+http://dous.cc:4023/udp/233.50.201.136:5140
+http://zjhuct.icu:8889/udp/233.50.201.136:5140
+http://slq888.cn:9999/udp/233.50.201.136:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/43cb4cdbc646.png" group-title="🌉 浙江节目",浙江经济生活
+http://family-ph.vividnian.com:8188/rtp/233.50.201.133:5140
+#EXTINF:-1 group-title="🌉 浙江节目",浙江钱江
+http://dous.cc:4023/udp/233.50.201.132:5140
+http://slq888.cn:9999/udp/233.50.201.132:5140
+http://zjhuct.icu:8889/udp/233.50.201.132:5140
+#EXTINF:-1 group-title="🌉 浙江节目",浙江少儿
+http://family-ph.vividnian.com:8188/udp/233.50.201.138:5140
+http://dous.cc:4023/udp/233.50.201.138:5140
+http://zjhuct.icu:8889/udp/233.50.201.138:5140
+http://slq888.cn:9999/udp/233.50.201.138:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/7046a4ccf923.png" group-title="🌉 浙江节目",之江纪录
+http://family-ph.vividnian.com:8188/rtp/233.50.202.25:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/5d77a89fbd87.png" group-title="🌉 浙江节目",浙江好易购
+http://family-ph.vividnian.com:8188/rtp/233.50.201.248:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/834405f095ec.png" group-title="🌉 浙江节目",杭州综合
+http://slq888.cn:9999/udp/233.50.201.173:5140
+http://zjhuct.icu:8889/udp/233.50.201.173:5140
+http://dous.cc:4023/udp/233.50.201.173:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/7a7d8a6c44de.png" group-title="🌉 浙江节目",杭州明珠
+http://dous.cc:4023/udp/233.50.201.174:5140
+http://slq888.cn:9999/udp/233.50.201.174:5140
+http://zjhuct.icu:8889/udp/233.50.201.174:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/a638d0f48f6a.png" group-title="🌉 浙江节目",杭州生活
+http://family-ph.vividnian.com:8188/rtp/233.50.201.175:5140
+http://slq888.cn:9999/udp/233.50.201.175:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.175:5140
+http://dous.cc:4023/udp/233.50.201.175:5140
+http://zjhuct.icu:8889/udp/233.50.201.175:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/fff00f929ea1.png" group-title="🌉 浙江节目",杭州影视
+http://family-ph.vividnian.com:8188/rtp/233.50.201.176:5140
+http://dous.cc:4023/udp/233.50.201.176:5140
+http://slq888.cn:9999/udp/233.50.201.176:5140
+http://zjhuct.icu:8889/udp/233.50.201.176:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/37981e54fabe.png" group-title="🌉 浙江节目",杭州青少体育
+http://dous.cc:4023/udp/233.50.201.177:5140
+http://zjhuct.icu:8889/udp/233.50.201.177:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.201.177:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.177:5140
+http://slq888.cn:9999/udp/233.50.201.177:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/3214ae63a9e4.png" group-title="🌉 浙江节目",宁波1
+http://family-ph.vividnian.com:8188/udp/233.50.201.168:5140
+http://family-ph.vividnian.com:8188/rtp/233.50.201.168:5140
+http://dous.cc:4023/udp/233.50.201.168:5140
+http://slq888.cn:9999/udp/233.50.201.168:5140
+http://zjhuct.icu:8889/udp/233.50.201.168:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/9672ee8554aa.png" group-title="🌉 浙江节目",宁波2
+http://family-ph.vividnian.com:8188/rtp/233.50.201.178:5140
+http://dous.cc:4023/udp/233.50.201.180:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.180:5140
+http://slq888.cn:9999/udp/233.50.201.180:5140
+http://zjhuct.icu:8889/udp/233.50.201.180:5140
+http://zjhuct.icu:8889/udp/233.50.201.180:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/903b8e528545.png" group-title="🌉 浙江节目",宁波4
+http://slq888.cn:9999/udp/233.50.201.179:5140
+http://zjhuct.icu:8889/udp/233.50.201.179:5140
+http://dous.cc:4023/udp/233.50.201.179:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/16ee3bc0d4ce.png" group-title="🌉 浙江节目",温州新闻
+http://family-ph.vividnian.com:8188/udp/233.50.201.87:5140
+http://dous.cc:4023/udp/233.50.201.87:5140
+http://slq888.cn:9999/udp/233.50.201.87:5140
+http://zjhuct.icu:8889/udp/233.50.201.87:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/b6abe62f47ee.png" group-title="🌉 浙江节目",湖州新闻
+http://family-ph.vividnian.com:8188/udp/233.50.201.158:5140
+http://zjhuct.icu:8889/udp/233.50.201.158:5140
+http://dous.cc:4023/udp/233.50.201.158:5140
+http://slq888.cn:9999/udp/233.50.201.158:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/98e98444ce09.png" group-title="🌉 浙江节目",桐乡新闻
+http://slq888.cn:9999/udp/233.50.201.169:5140
+http://dous.cc:4023/udp/233.50.201.169:5140
+http://zjhuct.icu:8889/udp/233.50.201.169:5140
+http://zjhuct.icu:8889/udp/233.50.201.169:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/dd1c31cdf343.png" group-title="🌉 浙江节目",嘉兴新闻
+http://zjhuct.icu:8889/udp/233.50.201.163:5140
+http://dous.cc:4023/udp/233.50.201.163:5140
+http://slq888.cn:9999/udp/233.50.201.163:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/8ee09b025574.png" group-title="🌉 浙江节目",丽水新闻
+http://family-ph.vividnian.com:8188/udp/233.50.201.162:5140
+http://zjhuct.icu:8889/udp/233.50.201.162:5140
+http://dous.cc:4023/udp/233.50.201.162:5140
+http://slq888.cn:9999/udp/233.50.201.162:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/686bb8299017.png" group-title="🌉 浙江节目",衢州综合
+http://family-ph.vividnian.com:8188/udp/233.50.202.11:5140
+http://dous.cc:4023/udp/233.50.202.11:5140
+http://slq888.cn:9999/udp/233.50.202.11:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/bdabeef0125b.png" group-title="🌉 浙江节目",衢州公共
+http://family-ph.vividnian.com:8188/udp/233.50.202.12:5140
+http://dous.cc:4023/udp/233.50.202.12:5140
+http://slq888.cn:9999/udp/233.50.202.12:5140
+http://zjhuct.icu:8889/udp/233.50.202.12:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/60d53e4a1c41.png" group-title="🌉 浙江节目",绍兴新闻
+http://family-ph.vividnian.com:8188/udp/233.50.201.156:5140
+http://dous.cc:4023/udp/233.50.201.156:5140
+http://slq888.cn:9999/udp/233.50.201.156:5140
+http://zjhuct.icu:8889/udp/233.50.201.156:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/b5240c678f71.png" group-title="🌉 浙江节目",金华新闻
+http://zjhuct.icu:8889/udp/233.50.201.161:5140
+http://dous.cc:4023/udp/233.50.201.161:5140
+http://slq888.cn:9999/udp/233.50.201.161:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/85ca91bb999c.png" group-title="🌉 浙江节目",浙江生活
+http://slq888.cn:9999/udp/233.50.201.133:5140
+http://dous.cc:4023/udp/233.50.201.133:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.133:5140
+http://zjhuct.icu:8889/udp/233.50.201.133:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/3a222c6c6ab1.png" group-title="🌉 浙江节目",浙江纪录
+http://family-ph.vividnian.com:8188/udp/233.50.202.25:5140
+http://dous.cc:4023/udp/233.50.202.25:5140
+http://slq888.cn:9999/udp/233.50.202.25:5140
+http://zjhuct.icu:8889/udp/233.50.202.25:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/7a90b7bdbf21.png" group-title="🌉 浙江节目",浙江教育
+http://dous.cc:4023/udp/233.50.201.134:5140
+http://slq888.cn:9999/udp/233.50.201.134:5140
+http://zjhuct.icu:8889/udp/233.50.201.134:5140
+#EXTINF:-1 group-title="🌉 浙江节目",宁波5
+http://slq888.cn:9999/udp/233.50.201.178:5140
+http://zjhuct.icu:8889/udp/233.50.201.178:5140
+http://dous.cc:4023/udp/233.50.201.178:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/98280c427b18.png" group-title="🌉 浙江节目",中国蓝直播
+http://slq888.cn:9999/udp/233.50.201.108:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.108:5140
+http://zjhuct.icu:8889/udp/233.50.201.108:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/625bedc8516c.png" group-title="🌍 IPTV频道",睛彩竞技
+http://slq888.cn:9999/udp/233.50.202.26:5140
+http://zjhuct.icu:8889/udp/233.50.201.193:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.193:5140
+http://slq888.cn:9999/udp/233.50.201.193:5140
+http://zjhuct.icu:8889/udp/233.50.202.26:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/0acd9b3aaaeb.png" group-title="🌍 IPTV频道",睛彩广场舞
+http://family-ph.vividnian.com:8188/udp/233.50.202.29:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.226:5140
+http://slq888.cn:9999/udp/233.50.201.226:5140
+http://zjhuct.icu:8889/udp/233.50.202.29:5140
+http://slq888.cn:9999/udp/233.50.202.29:5140
+http://zjhuct.icu:8889/udp/233.50.201.226:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/a018057c4228.png" group-title="🌍 IPTV频道",睛彩篮球
+http://slq888.cn:9999/udp/233.50.202.27:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.194:5140
+http://family-ph.vividnian.com:8188/udp/233.50.202.27:5140
+http://slq888.cn:9999/udp/233.50.201.194:5140
+http://zjhuct.icu:8889/udp/233.50.202.27:5140
+http://zjhuct.icu:8889/udp/233.50.201.194:5140
+#EXTINF:-1 group-title="🌍 IPTV频道",睛彩青少
+http://family-ph.vividnian.com:8188/rtp/233.50.202.28:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/c5fa25247c0f.png" group-title="🌍 IPTV频道",睛彩羽毛球
+http://slq888.cn:9999/udp/233.50.202.28:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.195:5140
+http://zjhuct.icu:8889/udp/233.50.201.195:5140
+http://family-ph.vividnian.com:8188/udp/233.50.202.28:5140
+http://slq888.cn:9999/udp/233.50.201.195:5140
+http://zjhuct.icu:8889/udp/233.50.202.28:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/32c3a89ac802.png" group-title="📌 其他频道",购物
+http://family-ph.vividnian.com:8188/udp/233.50.201.91:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.93:5140
+http://slq888.cn:9999/udp/233.50.201.93:5140
+http://slq888.cn:9999/udp/233.50.201.91:5140
+http://zjhuct.icu:8889/udp/233.50.201.93:5140
+http://zjhuct.icu:8889/udp/233.50.201.91:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/b421d2b18b1d.png" group-title="📌 其他频道",少儿
+http://slq888.cn:9999/udp/233.50.201.20:5140
+http://zjhuct.icu:8889/udp/233.50.201.20:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.20:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/313b0b93da32.png" group-title="📌 其他频道",未知节目
+http://family-ph.vividnian.com:8188/rtp/233.50.201.224:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/9d17831fe4bc.png" group-title="📌 其他频道",旅游之声广播
+http://family-ph.vividnian.com:8188/udp/233.50.201.84:5140
+http://slq888.cn:9999/udp/233.50.201.84:5140
+http://zjhuct.icu:8889/udp/233.50.201.84:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/702e63881a45.png" group-title="📌 其他频道",民生资讯广播
+http://family-ph.vividnian.com:8188/udp/233.50.201.86:5140
+http://slq888.cn:9999/udp/233.50.201.86:5140
+http://zjhuct.icu:8889/udp/233.50.201.86:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/0fbd93f2d060.png" group-title="📌 其他频道",城市之声广播
+http://slq888.cn:9999/udp/233.50.201.85:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.85:5140
+http://zjhuct.icu:8889/udp/233.50.201.85:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/d09645c837e9.png" group-title="📌 其他频道",浙江之声广播
+http://dous.cc:4023/udp/233.50.201.79:5140
+http://slq888.cn:9999/udp/233.50.201.79:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.79:5140
+http://zjhuct.icu:8889/udp/233.50.201.79:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/c135e22c5be9.png" group-title="📌 其他频道",交通之声广播
+http://family-ph.vividnian.com:8188/udp/233.50.201.83:5140
+http://slq888.cn:9999/udp/233.50.201.83:5140
+http://zjhuct.icu:8889/udp/233.50.201.83:5140
+#EXTINF:-1 group-title="📌 其他频道",浙江新闻广播
+http://dous.cc:4023/udp/233.50.201.80:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.80:5140
+http://slq888.cn:9999/udp/233.50.201.80:5140
+http://zjhuct.icu:8889/udp/233.50.201.80:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/af11d355623d.png" group-title="📌 其他频道",经济频道广播
+http://slq888.cn:9999/udp/233.50.201.81:5140
+http://zjhuct.icu:8889/udp/233.50.201.81:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/8eea91b5a0ac.png" group-title="📌 其他频道",音乐调频广播
+http://family-ph.vividnian.com:8188/udp/233.50.201.82:5140
+http://slq888.cn:9999/udp/233.50.201.82:5140
+http://zjhuct.icu:8889/udp/233.50.201.82:5140
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/eb775020af52.png" group-title="📌 其他频道",高清直播
+http://family-ph.vividnian.com:8188/udp/233.50.200.223:5140
+http://slq888.cn:9999/udp/233.50.200.223:5140
+http://zjhuct.icu:8889/udp/233.50.200.223:5140
+#EXTINF:-1 group-title="📌 其他频道",茶频道台高清
+http://slq888.cn:9999/udp/233.50.200.124:5140
+http://slq888.cn:9999/udp/233.50.201.188:5140
+http://family-ph.vividnian.com:8188/udp/233.50.201.188:5140
+http://family-ph.vividnian.com:8188/udp/233.50.200.124:5140
+http://zjhuct.icu:8889/udp/233.50.200.124:5140
+http://zjhuct.icu:8889/udp/233.50.201.188:5140

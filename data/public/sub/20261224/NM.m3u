@@ -1,0 +1,53 @@
+#EXTM3U
+#EXTINF:-1 group-title="📺 央视频道",CCTV1
+http://tv.zhangzp.top:4022/udp/239.125.2.66:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.177:4130
+#EXTINF:-1 group-title="📺 央视频道",CCTV2
+http://tv.zhangzp.top:4022/udp/239.125.2.65:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.118:4130
+#EXTINF:-1 group-title="📺 央视频道",CCTV3
+http://tv.zhangzp.top:4022/udp/239.125.2.52:4120
+#EXTINF:-1 group-title="📺 央视频道",CCTV4
+http://tv.zhangzp.top:4022/udp/239.125.2.64:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.141:4130
+#EXTINF:-1 group-title="📺 央视频道",CCTV4欧洲
+http://tv.zhangzp.top:4022/udp/239.125.2.196:4120
+#EXTINF:-1 group-title="📺 央视频道",CCTV4美洲
+http://tv.zhangzp.top:4022/udp/239.125.2.197:4120
+#EXTINF:-1 group-title="📺 央视频道",CCTV5
+http://tv.zhangzp.top:4022/udp/239.125.2.54:4120
+#EXTINF:-1 group-title="📺 央视频道",CCTV5+
+http://tv.zhangzp.top:4022/udp/239.125.1.57:5000
+#EXTINF:-1 group-title="📺 央视频道",CCTV6
+http://tv.zhangzp.top:4022/udp/239.125.2.56:4120
+#EXTINF:-1 group-title="📺 央视频道",CCTV7
+http://tv.zhangzp.top:4022/udp/239.125.2.63:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.131:4130
+#EXTINF:-1 group-title="📺 央视频道",CCTV8
+http://tv.zhangzp.top:4022/udp/239.125.2.58:4120
+#EXTINF:-1 group-title="📺 央视频道",CCTV9
+http://tv.zhangzp.top:4022/udp/239.125.2.62:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.142:4130
+#EXTINF:-1 group-title="📺 央视频道",CCTV10
+http://tv.zhangzp.top:4022/udp/239.125.2.61:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.143:4130
+#EXTINF:-1 group-title="📺 央视频道",CCTV11
+http://tv.zhangzp.top:4022/udp/239.125.1.101:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.134:4130
+#EXTINF:-1 group-title="📺 央视频道",CCTV12
+http://tv.zhangzp.top:4022/udp/239.125.2.60:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.161:4130
+#EXTINF:-1 group-title="📺 央视频道",CCTV13
+http://tv.zhangzp.top:4022/udp/239.125.1.53:4120
+#EXTINF:-1 group-title="📺 央视频道",CCTV14
+http://tv.zhangzp.top:4022/udp/239.125.2.59:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.162:4130
+#EXTINF:-1 group-title="📺 央视频道",CCTV15
+http://tv.zhangzp.top:4022/udp/239.125.1.102:4120
+http://tv.zhangzp.top:4022/udp/239.125.1.163:4130
+#EXTINF:-1 group-title="📺 央视频道",CCTV16
+http://tv.zhangzp.top:4022/udp/239.125.2.206:4120
+#EXTINF:-1 group-title="📺 央视频道",CCTV17
+http://tv.zhangzp.top:4022/udp/239.125.2.204:4120
+#EXTINF:-1 group-title="📺 央视频道",CETV1
+http://tv.zhangzp.top:4022/udp/239.125.1.139:4130

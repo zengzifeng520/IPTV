@@ -1,0 +1,586 @@
+#EXTM3U x-tvg-url="https://39-108-79-79.sslip.io/epg/t.xml.gz"
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/3d8e093d50b1.png" group-title="📺 央视频道",CCTV1
+http://woc.iiiya.cn:18888/rtp/239.61.3.60:9878
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.61:9884
+http://woc.iiiya.cn:18888/rtp/239.61.3.61:9884
+http://remote.jackye.site:8000/rtp/239.61.3.61:9884
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.60:9878
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.60:9878
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.61:9884
+http://nas01.misaka.show:5000/rtp/239.61.3.60:9878
+http://remote.jackye.site:8000/rtp/239.61.3.60:9878
+http://nas01.misaka.show:5000/rtp/239.61.3.61:9884
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/7f0f7630ebd9.png" group-title="📺 央视频道",CCTV2
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.174:9032
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.174:9032
+http://woc.iiiya.cn:18888/rtp/239.61.2.174:9032
+http://remote.jackye.site:8000/rtp/239.61.2.174:9032
+http://remote.jackye.site:8000/rtp/239.61.2.174:9032
+http://nas01.misaka.show:5000/rtp/239.61.2.174:9032
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/eef05976d14b.png" group-title="📺 央视频道",CCTV3
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.34:9722
+http://remote.jackye.site:8000/rtp/239.61.3.34:9722
+http://remote.jackye.site:8000/rtp/239.61.3.34:9722
+http://nas01.misaka.show:5000/rtp/239.61.3.34:9722
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.34:9722
+http://woc.iiiya.cn:18888/rtp/239.61.3.34:9722
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c05a594b6869.png" group-title="📺 央视频道",CCTV4
+http://woc.iiiya.cn:18888/rtp/239.61.2.206:9224
+http://remote.jackye.site:8000/rtp/239.61.2.206:9224
+http://remote.jackye.site:8000/rtp/239.61.2.206:9224
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.206:9224
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.206:9224
+http://nas01.misaka.show:5000/rtp/239.61.2.206:9224
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/dcef7eaddaa9.png" group-title="📺 央视频道",CCTV5
+http://woc.iiiya.cn:18888/rtp/239.61.3.35:9728
+http://remote.jackye.site:8000/rtp/239.61.3.35:9728
+http://remote.jackye.site:8000/rtp/239.61.3.35:9728
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.35:9728
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.35:9728
+http://nas01.misaka.show:5000/rtp/239.61.3.35:9728
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/52f0fc31a05c.png" group-title="📺 央视频道",CCTV5+
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.171:9014
+http://woc.iiiya.cn:18888/rtp/239.61.2.171:9014
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.171:9014
+http://remote.jackye.site:8000/rtp/239.61.2.171:9014
+http://remote.jackye.site:8000/rtp/239.61.2.171:9014
+http://nas01.misaka.show:5000/rtp/239.61.2.171:9014
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/b642fd0c10e5.png" group-title="📺 央视频道",CCTV6
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.36:9734
+http://woc.iiiya.cn:18888/rtp/239.61.3.36:9734
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.36:9734
+http://nas01.misaka.show:5000/rtp/239.61.3.36:9734
+http://remote.jackye.site:8000/rtp/239.61.3.36:9734
+http://remote.jackye.site:8000/rtp/239.61.3.36:9734
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/42206af12ae3.png" group-title="📺 央视频道",CCTV7
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.175:9038
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.175:9038
+http://nas01.misaka.show:5000/rtp/239.61.2.175:9038
+http://remote.jackye.site:8000/rtp/239.61.2.175:9038
+http://remote.jackye.site:8000/rtp/239.61.2.175:9038
+http://woc.iiiya.cn:18888/rtp/239.61.2.175:9038
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/9ff989f42195.png" group-title="📺 央视频道",CCTV8
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.37:9740
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.37:9740
+http://nas01.misaka.show:5000/rtp/239.61.3.37:9740
+http://woc.iiiya.cn:18888/rtp/239.61.3.37:9740
+http://remote.jackye.site:8000/rtp/239.61.3.37:9740
+http://remote.jackye.site:8000/rtp/239.61.3.37:9740
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/bf747874f5d0.png" group-title="📺 央视频道",CCTV9
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.172:9020
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.172:9020
+http://woc.iiiya.cn:18888/rtp/239.61.2.172:9020
+http://remote.jackye.site:8000/rtp/239.61.2.172:9020
+http://remote.jackye.site:8000/rtp/239.61.2.172:9020
+http://nas01.misaka.show:5000/rtp/239.61.2.172:9020
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2538c1b412bd.png" group-title="📺 央视频道",CCTV10
+http://woc.iiiya.cn:18888/rtp/239.61.2.176:9044
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.176:9044
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.176:9044
+http://remote.jackye.site:8000/rtp/239.61.2.176:9044
+http://remote.jackye.site:8000/rtp/239.61.2.176:9044
+http://nas01.misaka.show:5000/rtp/239.61.2.176:9044
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/19133fadde9b.png" group-title="📺 央视频道",CCTV11
+http://remote.jackye.site:8000/rtp/239.61.2.21:8120
+http://remote.jackye.site:8000/rtp/239.61.2.21:8120
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.21:8120
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.21:8120
+http://woc.iiiya.cn:18888/rtp/239.61.2.21:8120
+http://nas01.misaka.show:5000/rtp/239.61.2.21:8120
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/859d4106cefb.png" group-title="📺 央视频道",CCTV12
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.177:9050
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.177:9050
+http://remote.jackye.site:8000/rtp/239.61.2.177:9050
+http://remote.jackye.site:8000/rtp/239.61.2.177:9050
+http://woc.iiiya.cn:18888/rtp/239.61.2.177:9050
+http://nas01.misaka.show:5000/rtp/239.61.2.177:9050
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/0846adebefbf.png" group-title="📺 央视频道",CCTV13
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.23:8132
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.23:8132
+http://remote.jackye.site:8000/rtp/239.61.2.23:8132
+http://remote.jackye.site:8000/rtp/239.61.2.23:8132
+http://woc.iiiya.cn:18888/rtp/239.61.2.23:8132
+http://nas01.misaka.show:5000/rtp/239.61.2.23:8132
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/afd5aeeff096.png" group-title="📺 央视频道",CCTV14
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.178:9056
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.178:9056
+http://remote.jackye.site:8000/rtp/239.61.2.178:9056
+http://remote.jackye.site:8000/rtp/239.61.2.178:9056
+http://woc.iiiya.cn:18888/rtp/239.61.2.178:9056
+http://nas01.misaka.show:5000/rtp/239.61.2.178:9056
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2f1e65b31fde.png" group-title="📺 央视频道",CCTV15
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.25:8144
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.25:8144
+http://remote.jackye.site:8000/rtp/239.61.2.25:8144
+http://remote.jackye.site:8000/rtp/239.61.2.25:8144
+http://woc.iiiya.cn:18888/rtp/239.61.2.25:8144
+http://nas01.misaka.show:5000/rtp/239.61.2.25:8144
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/7e30e8167039.png" group-title="📺 央视频道",CCTV17
+http://woc.iiiya.cn:18888/rtp/239.61.3.9:9572
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.9:9572
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.9:9572
+http://nas01.misaka.show:5000/rtp/239.61.3.9:9572
+http://remote.jackye.site:8000/rtp/239.61.3.9:9572
+http://remote.jackye.site:8000/rtp/239.61.3.9:9572
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5dac0041b94f.png" group-title="📺 央视频道",CETV1
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.167:8990
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.167:8990
+http://remote.jackye.site:8000/rtp/239.61.2.167:8990
+http://remote.jackye.site:8000/rtp/239.61.2.167:8990
+http://woc.iiiya.cn:18888/rtp/239.61.2.167:8990
+http://nas01.misaka.show:5000/rtp/239.61.2.167:8990
+#EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/59775e060bb6.png" group-title="📺 央视频道",CETV2
+http://remote.jackye.site:8000/rtp/239.61.3.6:9554
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.6:9554
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.6:9554
+http://woc.iiiya.cn:18888/rtp/239.61.3.6:9554
+http://nas01.misaka.show:5000/rtp/239.61.3.6:9554
+#EXTINF:-1 tvg-id="CETV4" tvg-name="CETV4" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c280107756f5.png" group-title="📺 央视频道",CETV4
+http://remote.jackye.site:8000/rtp/239.61.3.15:9608
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.15:9608
+http://woc.iiiya.cn:18888/rtp/239.61.3.15:9608
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.15:9608
+http://nas01.misaka.show:5000/rtp/239.61.3.15:9608
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/0f309f23d0eb.png" group-title="📺 央视频道",CGTN
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.19:8108
+http://woc.iiiya.cn:18888/rtp/239.61.2.19:8108
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.19:8108
+http://nas01.misaka.show:5000/rtp/239.61.2.19:8108
+http://remote.jackye.site:8000/rtp/239.61.2.19:8108
+http://remote.jackye.site:8000/rtp/239.61.2.19:8108
+#EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN俄语" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/95471a96da7d.png" group-title="📺 央视频道",CGTN俄语
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.45:9788
+http://woc.iiiya.cn:18888/rtp/239.61.3.45:9788
+http://woc.iiiya.cn:18888/rtp/239.61.3.45:9788
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.45:9788
+http://nas01.misaka.show:5000/rtp/239.61.3.45:9788
+http://remote.jackye.site:8000/rtp/239.61.3.45:9788
+#EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN法语" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/357adaf3dc0f.png" group-title="📺 央视频道",CGTN法语
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.44:9782
+http://woc.iiiya.cn:18888/rtp/239.61.3.44:9782
+http://woc.iiiya.cn:18888/rtp/239.61.3.44:9782
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.44:9782
+http://nas01.misaka.show:5000/rtp/239.61.3.44:9782
+http://remote.jackye.site:8000/rtp/239.61.3.44:9782
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN德语" tvg-logo="https://39-108-79-79.sslip.io/logos/f26ed800e25c.png" group-title="📺 央视频道",CGTN德语
+http://remote.jackye.site:8000/rtp/239.61.3.43:9776
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.43:9776
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.43:9776
+http://woc.iiiya.cn:18888/rtp/239.61.3.43:9776
+http://nas01.misaka.show:5000/rtp/239.61.3.43:9776
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5731a167d79c.png" group-title="📡 卫视频道",重庆卫视
+http://nas01.misaka.show:5000/rtp/239.61.2.250:9488
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.250:9488
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.250:9488
+http://remote.jackye.site:8000/rtp/239.61.2.250:9488
+http://remote.jackye.site:8000/rtp/239.61.2.250:9488
+http://woc.iiiya.cn:18888/rtp/239.61.2.250:9488
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/322fa7b66243.png" group-title="📡 卫视频道",江苏卫视
+http://remote.jackye.site:8000/rtp/239.61.2.30:8174
+http://remote.jackye.site:8000/rtp/239.61.2.30:8174
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.30:8174
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.30:8174
+http://woc.iiiya.cn:18888/rtp/239.61.2.30:8174
+http://nas01.misaka.show:5000/rtp/239.61.2.30:8174
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/590e187a8799.png" group-title="📡 卫视频道",浙江卫视
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.29:8168
+http://remote.jackye.site:8000/rtp/239.61.2.29:8168
+http://remote.jackye.site:8000/rtp/239.61.2.29:8168
+http://woc.iiiya.cn:18888/rtp/239.61.2.29:8168
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.29:8168
+http://nas01.misaka.show:5000/rtp/239.61.2.29:8168
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/b0977d8b1d2a.png" group-title="📡 卫视频道",东方卫视
+http://woc.iiiya.cn:18888/rtp/239.61.2.28:8162
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.28:8162
+http://remote.jackye.site:8000/rtp/239.61.2.28:8162
+http://remote.jackye.site:8000/rtp/239.61.2.28:8162
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.28:8162
+http://nas01.misaka.show:5000/rtp/239.61.2.28:8162
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/20831bb807a4.png" group-title="📡 卫视频道",深圳卫视
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.46:9794
+http://woc.iiiya.cn:18888/rtp/239.61.3.46:9794
+http://remote.jackye.site:8000/rtp/239.61.3.46:9794
+http://remote.jackye.site:8000/rtp/239.61.3.46:9794
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.46:9794
+http://nas01.misaka.show:5000/rtp/239.61.3.46:9794
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/db47125bc6c6.png" group-title="📡 卫视频道",北京卫视
+http://woc.iiiya.cn:18888/rtp/239.61.2.32:8186
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.32:8186
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.32:8186
+http://remote.jackye.site:8000/rtp/239.61.2.32:8186
+http://remote.jackye.site:8000/rtp/239.61.2.32:8186
+http://nas01.misaka.show:5000/rtp/239.61.2.32:8186
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/28502a1b6bf5.png" group-title="📡 卫视频道",山东卫视
+http://woc.iiiya.cn:18888/rtp/239.61.2.119:8708
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.119:8708
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.119:8708
+http://remote.jackye.site:8000/rtp/239.61.2.119:8708
+http://remote.jackye.site:8000/rtp/239.61.2.119:8708
+http://nas01.misaka.show:5000/rtp/239.61.2.119:8708
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5927c7a6dd31.png" group-title="📡 卫视频道",天津卫视
+http://woc.iiiya.cn:18888/rtp/239.61.2.180:9068
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.180:9068
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.180:9068
+http://remote.jackye.site:8000/rtp/239.61.2.180:9068
+http://remote.jackye.site:8000/rtp/239.61.2.180:9068
+http://nas01.misaka.show:5000/rtp/239.61.2.180:9068
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5a7d01661b5d.png" group-title="📡 卫视频道",贵州卫视
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.159:8942
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.159:8942
+http://woc.iiiya.cn:18888/rtp/239.61.2.159:8942
+http://remote.jackye.site:8000/rtp/239.61.2.159:8942
+http://remote.jackye.site:8000/rtp/239.61.2.159:8942
+http://nas01.misaka.show:5000/rtp/239.61.2.159:8942
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/b82fa4086c9a.png" group-title="📡 卫视频道",四川卫视
+http://woc.iiiya.cn:18888/rtp/239.61.2.251:9494
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.251:9494
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.251:9494
+http://remote.jackye.site:8000/rtp/239.61.2.251:9494
+http://remote.jackye.site:8000/rtp/239.61.2.251:9494
+http://nas01.misaka.show:5000/rtp/239.61.2.251:9494
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c786da29f0f5.png" group-title="📡 卫视频道",云南卫视
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.61:8360
+http://woc.iiiya.cn:18888/rtp/239.61.2.61:8360
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.61:8360
+http://remote.jackye.site:8000/rtp/239.61.2.61:8360
+http://remote.jackye.site:8000/rtp/239.61.2.61:8360
+http://nas01.misaka.show:5000/rtp/239.61.2.61:8360
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5cbb108dbf59.png" group-title="📡 卫视频道",广西卫视
+http://remote.jackye.site:8000/rtp/239.61.2.48:8282
+http://remote.jackye.site:8000/rtp/239.61.2.48:8282
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.48:8282
+http://nas01.misaka.show:5000/rtp/239.61.2.48:8282
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.48:8282
+http://woc.iiiya.cn:18888/rtp/239.61.2.48:8282
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/1ce026a774db.png" group-title="📡 卫视频道",黑龙江卫视
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.34:8198
+http://nas01.misaka.show:5000/rtp/239.61.2.34:8198
+http://woc.iiiya.cn:18888/rtp/239.61.2.34:8198
+http://remote.jackye.site:8000/rtp/239.61.2.34:8198
+http://remote.jackye.site:8000/rtp/239.61.2.34:8198
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.34:8198
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5b0447ba48db.png" group-title="📡 卫视频道",安徽卫视
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.248:9476
+http://woc.iiiya.cn:18888/rtp/239.61.2.248:9476
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.248:9476
+http://remote.jackye.site:8000/rtp/239.61.2.248:9476
+http://remote.jackye.site:8000/rtp/239.61.2.248:9476
+http://nas01.misaka.show:5000/rtp/239.61.2.248:9476
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2aeb585ccaca.png" group-title="📡 卫视频道",山西卫视
+http://remote.jackye.site:8000/rtp/239.61.2.224:9332
+http://nas01.misaka.show:5000/rtp/239.61.2.224:9332
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.224:9332
+http://woc.iiiya.cn:18888/rtp/239.61.2.224:9332
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.224:9332
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/535765a19ab5.png" group-title="📡 卫视频道",江西卫视
+http://woc.iiiya.cn:18888/rtp/239.61.2.182:9080
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.182:9080
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.182:9080
+http://remote.jackye.site:8000/rtp/239.61.2.182:9080
+http://remote.jackye.site:8000/rtp/239.61.2.182:9080
+http://nas01.misaka.show:5000/rtp/239.61.2.182:9080
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/55fc65ef82e9.png" group-title="📡 卫视频道",湖北卫视
+http://woc.iiiya.cn:18888/rtp/239.61.2.120:8714
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.120:8714
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.120:8714
+http://remote.jackye.site:8000/rtp/239.61.2.120:8714
+http://remote.jackye.site:8000/rtp/239.61.2.120:8714
+http://nas01.misaka.show:5000/rtp/239.61.2.120:8714
+#EXTINF:-1 tvg-id="旅游卫视" tvg-name="旅游卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/0d7b5dfe999f.png" group-title="📡 卫视频道",旅游卫视
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.42:8246
+http://woc.iiiya.cn:18888/rtp/239.61.2.42:8246
+http://woc.iiiya.cn:18888/rtp/239.61.2.42:8246
+http://remote.jackye.site:8000/rtp/239.61.2.42:8246
+http://remote.jackye.site:8000/rtp/239.61.2.42:8246
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.42:8246
+http://nas01.misaka.show:5000/rtp/239.61.2.42:8246
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/eb7330e363ce.png" group-title="📡 卫视频道",陕西卫视
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.38:8222
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.38:8222
+http://woc.iiiya.cn:18888/rtp/239.61.2.38:8222
+http://remote.jackye.site:8000/rtp/239.61.2.38:8222
+http://remote.jackye.site:8000/rtp/239.61.2.38:8222
+http://nas01.misaka.show:5000/rtp/239.61.2.38:8222
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/0b54da973aaa.png" group-title="📡 卫视频道",东南卫视
+http://woc.iiiya.cn:18888/rtp/239.61.2.132:8708
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.132:8708
+http://nas01.misaka.show:5000/rtp/239.61.2.132:8708
+http://remote.jackye.site:8000/rtp/239.61.2.132:8708
+http://remote.jackye.site:8000/rtp/239.61.2.132:8708
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.132:8708
+#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/6519e05b08f0.png" group-title="📡 卫视频道",厦门卫视
+http://woc.iiiya.cn:18888/rtp/239.61.2.11:8060
+http://woc.iiiya.cn:18888/rtp/239.61.2.11:8060
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.11:8060
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.11:8060
+http://remote.jackye.site:8000/rtp/239.61.2.11:8060
+http://remote.jackye.site:8000/rtp/239.61.2.11:8060
+http://nas01.misaka.show:5000/rtp/239.61.2.11:8060
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/45392a8be644.png" group-title="📡 卫视频道",吉林卫视
+http://nas01.misaka.show:5000/rtp/239.61.2.223:9326
+http://remote.jackye.site:8000/rtp/239.61.2.223:9326
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.223:9326
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.223:9326
+http://woc.iiiya.cn:18888/rtp/239.61.2.223:9326
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/9291c40ec1ce.png" group-title="📡 卫视频道",辽宁卫视
+http://remote.jackye.site:8000/rtp/239.61.2.181:9074
+http://remote.jackye.site:8000/rtp/239.61.2.181:9074
+http://nas01.misaka.show:5000/rtp/239.61.2.181:9074
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.181:9074
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.181:9074
+http://woc.iiiya.cn:18888/rtp/239.61.2.181:9074
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/03295de40425.png" group-title="📡 卫视频道",内蒙古卫视
+http://woc.iiiya.cn:18888/rtp/239.61.2.226:9344
+http://woc.iiiya.cn:18888/rtp/239.61.2.226:9344
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.226:9344
+http://nas01.misaka.show:5000/rtp/239.61.2.226:9344
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.226:9344
+http://remote.jackye.site:8000/rtp/239.61.2.226:9344
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c39a7a374d88.png" group-title="📡 卫视频道",湖南卫视
+http://woc.iiiya.cn:18888/rtp/239.61.2.31:8180
+http://nas01.misaka.show:5000/rtp/239.61.2.31:8180
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.31:8180
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.31:8180
+http://remote.jackye.site:8000/rtp/239.61.2.31:8180
+http://remote.jackye.site:8000/rtp/239.61.2.31:8180
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c8bf387b1824.png" group-title="📡 卫视频道",广东卫视
+http://woc.iiiya.cn:18888/rtp/239.61.2.33:8192
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.33:8192
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.33:8192
+http://remote.jackye.site:8000/rtp/239.61.2.33:8192
+http://remote.jackye.site:8000/rtp/239.61.2.33:8192
+http://nas01.misaka.show:5000/rtp/239.61.2.33:8192
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/2c8548685634.png" group-title="📡 卫视频道",河南卫视
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.59:8348
+http://woc.iiiya.cn:18888/rtp/239.61.2.59:8348
+http://nas01.misaka.show:5000/rtp/239.61.2.59:8348
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.59:8348
+http://remote.jackye.site:8000/rtp/239.61.2.59:8348
+http://remote.jackye.site:8000/rtp/239.61.2.59:8348
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/ef1fce69a9e1.png" group-title="📡 卫视频道",河北卫视
+http://remote.jackye.site:8000/rtp/239.61.2.57:8336
+http://remote.jackye.site:8000/rtp/239.61.2.57:8336
+http://nas01.misaka.show:5000/rtp/239.61.2.57:8336
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.57:8336
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.57:8336
+http://woc.iiiya.cn:18888/rtp/239.61.2.57:8336
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/a09ab19928a6.png" group-title="📡 卫视频道",宁夏卫视
+http://remote.jackye.site:8000/rtp/239.61.2.56:8330
+http://remote.jackye.site:8000/rtp/239.61.2.56:8330
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.56:8330
+http://nas01.misaka.show:5000/rtp/239.61.2.56:8330
+http://woc.iiiya.cn:18888/rtp/239.61.2.56:8330
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.56:8330
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5ace8ddc54a4.png" group-title="📡 卫视频道",甘肃卫视
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.225:9338
+http://woc.iiiya.cn:18888/rtp/239.61.2.225:9338
+http://remote.jackye.site:8000/rtp/239.61.2.225:9338
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.225:9338
+http://nas01.misaka.show:5000/rtp/239.61.2.225:9338
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/4ec095f1d256.png" group-title="📡 卫视频道",青海卫视
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.60:8354
+http://woc.iiiya.cn:18888/rtp/239.61.2.60:8354
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.60:8354
+http://nas01.misaka.show:5000/rtp/239.61.2.60:8354
+http://remote.jackye.site:8000/rtp/239.61.2.60:8354
+http://remote.jackye.site:8000/rtp/239.61.2.60:8354
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/ad291a233f1f.png" group-title="📡 卫视频道",新疆卫视
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.227:9350
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.227:9350
+http://nas01.misaka.show:5000/rtp/239.61.2.227:9350
+http://remote.jackye.site:8000/rtp/239.61.2.227:9350
+http://woc.iiiya.cn:18888/rtp/239.61.2.227:9350
+http://woc.iiiya.cn:18888/rtp/239.61.2.227:9350
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/feccf21eb7e5.png" group-title="📡 卫视频道",西藏卫视
+http://remote.jackye.site:8000/rtp/239.61.2.229:9362
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.229:9362
+http://woc.iiiya.cn:18888/rtp/239.61.2.229:9362
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.229:9362
+http://nas01.misaka.show:5000/rtp/239.61.2.229:9362
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5ec2992011cb.png" group-title="📡 卫视频道",兵团卫视
+http://woc.iiiya.cn:18888/rtp/239.61.2.228:9356
+http://woc.iiiya.cn:18888/rtp/239.61.2.228:9356
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.228:9356
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.228:9356
+http://remote.jackye.site:8000/rtp/239.61.2.228:9356
+http://nas01.misaka.show:5000/rtp/239.61.2.228:9356
+#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/764e359087f0.png" group-title="📡 卫视频道",三沙卫视
+http://woc.iiiya.cn:18888/rtp/239.61.3.10:9578
+http://woc.iiiya.cn:18888/rtp/239.61.3.10:9578
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.10:9578
+http://remote.jackye.site:8000/rtp/239.61.3.10:9578
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.10:9578
+http://nas01.misaka.show:5000/rtp/239.61.3.10:9578
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/5833ab691e9d.png" group-title="📡 卫视频道",金鹰卡通
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.221:9314
+http://woc.iiiya.cn:18888/rtp/239.61.2.221:9314
+http://remote.jackye.site:8000/rtp/239.61.2.221:9314
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.221:9314
+http://nas01.misaka.show:5000/rtp/239.61.2.221:9314
+#EXTINF:-1 group-title="📡 卫视频道",嘉佳卡通
+http://woc.iiiya.cn:18888/rtp/239.61.2.72:8426
+http://woc.iiiya.cn:18888/rtp/239.61.2.72:8426
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.72:8426
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.72:8426
+http://nas01.misaka.show:5000/rtp/239.61.2.72:8426
+http://remote.jackye.site:8000/rtp/239.61.2.72:8426
+#EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/6c1a0d489a58.png" group-title="📡 卫视频道",卡酷少儿
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.222:9320
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.222:9320
+http://woc.iiiya.cn:18888/rtp/239.61.2.222:9320
+http://woc.iiiya.cn:18888/rtp/239.61.2.222:9320
+http://nas01.misaka.show:5000/rtp/239.61.2.222:9320
+http://remote.jackye.site:8000/rtp/239.61.2.222:9320
+http://remote.jackye.site:8000/rtp/239.61.2.222:9320
+#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c43d13c6d885.png" group-title="📡 卫视频道",海峡卫视
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.151:8894
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.151:8894
+http://woc.iiiya.cn:18888/rtp/239.61.2.151:8894
+http://woc.iiiya.cn:18888/rtp/239.61.2.151:8894
+http://remote.jackye.site:8000/rtp/239.61.2.151:8894
+http://remote.jackye.site:8000/rtp/239.61.2.151:8894
+http://nas01.misaka.show:5000/rtp/239.61.2.151:8894
+#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/afa18d2457e8.png" group-title="💠 中数传媒",CHC动作电影
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.16:9616
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.16:9616
+http://woc.iiiya.cn:18888/rtp/239.61.3.16:9616
+http://woc.iiiya.cn:18888/rtp/239.61.3.16:9616
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.16:9616
+http://remote.jackye.site:8000/rtp/239.61.3.16:9616
+http://nas01.misaka.show:5000/rtp/239.61.3.16:9616
+#EXTINF:-1 tvg-id="梨园" tvg-name="梨园频道" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/331ded2b412a.png" group-title="💠 中数传媒",梨园频道
+http://remote.jackye.site:8000/rtp/239.61.3.19:9634
+http://woc.iiiya.cn:18888/rtp/239.61.3.19:9634
+http://woc.iiiya.cn:18888/rtp/239.61.3.19:9634
+http://nas01.misaka.show:5000/rtp/239.61.3.19:9634
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.19:9634
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.19:9634
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.19:9634
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/1736be1b0640.png" group-title="💠 中数传媒",中学生
+http://remote.jackye.site:8000/rtp/239.61.3.73:9956
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.73:9956
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.73:9956
+http://woc.iiiya.cn:18888/rtp/239.61.3.73:9956
+http://nas01.misaka.show:5000/rtp/239.61.3.73:9956
+#EXTINF:-1 tvg-id="武术世界" tvg-name="武术世界" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c6595306cd1a.png" group-title="💠 中数传媒",武术世界
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.22:9652
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.22:9652
+http://nas01.misaka.show:5000/rtp/239.61.3.22:9652
+http://woc.iiiya.cn:18888/rtp/239.61.3.22:9652
+http://woc.iiiya.cn:18888/rtp/239.61.3.22:9652
+http://remote.jackye.site:8000/rtp/239.61.3.22:9652
+#EXTINF:-1 group-title="💠 中数传媒",金鹰纪实
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.7:9560
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.7:9560
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.7:9560
+http://woc.iiiya.cn:18888/rtp/239.61.3.7:9560
+http://woc.iiiya.cn:18888/rtp/239.61.3.7:9560
+http://nas01.misaka.show:5000/rtp/239.61.3.7:9560
+http://remote.jackye.site:8000/rtp/239.61.3.7:9560
+#EXTINF:-1 tvg-id="环球旅游" tvg-name="环球旅游" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/db0c55e68fcb.png" group-title="💠 中数传媒",环球旅游
+http://woc.iiiya.cn:18888/rtp/239.61.3.66:9914
+http://woc.iiiya.cn:18888/rtp/239.61.3.66:9914
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.66:9914
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.66:9914
+http://remote.jackye.site:8000/rtp/239.61.3.66:9914
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.66:9914
+http://nas01.misaka.show:5000/rtp/239.61.3.66:9914
+#EXTINF:-1 tvg-id="文物宝库" tvg-name="文物宝库" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/79ebee542505.png" group-title="💠 中数传媒",文物宝库
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.21:9646
+http://woc.iiiya.cn:18888/rtp/239.61.3.21:9646
+http://woc.iiiya.cn:18888/rtp/239.61.3.21:9646
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.21:9646
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.21:9646
+http://nas01.misaka.show:5000/rtp/239.61.3.21:9646
+http://remote.jackye.site:8000/rtp/239.61.3.21:9646
+#EXTINF:-1 tvg-logo="https://39-108-79-79.sslip.io/logos/tak/1c65db71102d.png" group-title="💠 中数传媒",中国天气
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.64:8378
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.64:8378
+http://remote.jackye.site:8000/rtp/239.61.2.64:8378
+http://remote.jackye.site:8000/rtp/239.61.2.64:8378
+http://woc.iiiya.cn:18888/rtp/239.61.2.64:8378
+http://nas01.misaka.show:5000/rtp/239.61.2.64:8378
+#EXTINF:-1 tvg-id="优优宝贝" tvg-name="优优宝贝" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/d2808ac68f2f.png" group-title="💠 中数传媒",优优宝贝
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.70:9938
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.70:9938
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.70:9938
+http://woc.iiiya.cn:18888/rtp/239.61.3.70:9938
+http://woc.iiiya.cn:18888/rtp/239.61.3.70:9938
+http://remote.jackye.site:8000/rtp/239.61.3.70:9938
+http://nas01.misaka.show:5000/rtp/239.61.3.70:9938
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/20d2d96308e5.png" group-title="🎌 港台节目",凤凰中文
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.184:9092
+http://remote.jackye.site:8000/rtp/239.61.2.184:9092
+http://woc.iiiya.cn:18888/rtp/239.61.2.184:9092
+http://woc.iiiya.cn:18888/rtp/239.61.2.184:9092
+http://nas01.misaka.show:5000/rtp/239.61.2.184:9092
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.184:9092
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/c23cb91e2854.png" group-title="🎌 港台节目",凤凰资讯
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.183:9086
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.183:9086
+http://remote.jackye.site:8000/rtp/239.61.2.183:9086
+http://woc.iiiya.cn:18888/rtp/239.61.2.183:9086
+http://woc.iiiya.cn:18888/rtp/239.61.2.183:9086
+http://nas01.misaka.show:5000/rtp/239.61.2.183:9086
+#EXTINF:-1 tvg-id="财富天下" tvg-name="财富天下" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/ae50edba97bb.png" group-title="🌸 江苏节目",财富天下
+http://remote.jackye.site:8000/rtp/239.61.3.63:9896
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.63:9896
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.63:9896
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.63:9896
+http://woc.iiiya.cn:18888/rtp/239.61.3.63:9896
+http://woc.iiiya.cn:18888/rtp/239.61.3.63:9896
+http://nas01.misaka.show:5000/rtp/239.61.3.63:9896
+#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/fffee313c1ba.png" group-title="⛵ 福建节目",福建综合
+http://remote.jackye.site:8000/rtp/239.61.3.4:9542
+http://woc.iiiya.cn:18888/rtp/239.61.2.1:8000
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.1:8000
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.4:9542
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.1:8000
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.4:9542
+http://woc.iiiya.cn:18888/rtp/239.61.3.4:9542
+http://nas01.misaka.show:5000/rtp/239.61.3.4:9542
+http://remote.jackye.site:8000/rtp/239.61.2.1:8000
+http://nas01.misaka.show:5000/rtp/239.61.2.1:8000
+#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/fff8be1a1045.png" group-title="⛵ 福建节目",福建新闻
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.4:8018
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.4:8018
+http://woc.iiiya.cn:18888/rtp/239.61.2.4:8018
+http://woc.iiiya.cn:18888/rtp/239.61.2.4:8018
+http://nas01.misaka.show:5000/rtp/239.61.2.4:8018
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.4:8018
+http://remote.jackye.site:8000/rtp/239.61.2.4:8018
+http://remote.jackye.site:8000/rtp/239.61.2.4:8018
+#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/4c334d84d0b6.png" group-title="⛵ 福建节目",福建少儿
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.9:8048
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.9:8048
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.9:8048
+http://remote.jackye.site:8000/rtp/239.61.2.9:8048
+http://remote.jackye.site:8000/rtp/239.61.2.9:8048
+http://woc.iiiya.cn:18888/rtp/239.61.2.9:8048
+http://woc.iiiya.cn:18888/rtp/239.61.2.9:8048
+http://nas01.misaka.show:5000/rtp/239.61.2.9:8048
+#EXTINF:-1 group-title="⛵ 福建节目",福建旅游
+http://remote.jackye.site:8000/rtp/239.61.2.6:8030
+http://remote.jackye.site:8000/rtp/239.61.2.6:8030
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.6:8030
+http://woc.iiiya.cn:18888/rtp/239.61.2.6:8030
+http://woc.iiiya.cn:18888/rtp/239.61.2.6:8030
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.6:8030
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.6:8030
+http://nas01.misaka.show:5000/rtp/239.61.2.6:8030
+#EXTINF:-1 tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" group-title="⛵ 福建节目",福建教育
+http://woc.iiiya.cn:18888/rtp/239.61.2.173:9026
+http://woc.iiiya.cn:18888/rtp/239.61.2.173:9026
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.173:9026
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.173:9026
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.173:9026
+http://remote.jackye.site:8000/rtp/239.61.2.173:9026
+http://remote.jackye.site:8000/rtp/239.61.2.173:9026
+http://nas01.misaka.show:5000/rtp/239.61.2.173:9026
+#EXTINF:-1 tvg-id="四海钓鱼" tvg-name="四海钓鱼" tvg-logo="https://39-108-79-79.sslip.io/logos/tak/fcc33dd9f06a.png" group-title="🏙 地方频道",四海钓鱼
+http://e1.woc.iiiya.cn:18888/rtp/239.61.3.69:9932
+http://woc.iiiya.cn:18888/rtp/239.61.3.69:9932
+http://woc.iiiya.cn:18888/rtp/239.61.3.69:9932
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.69:9932
+http://nas01.misaka.show:5000/rtp/239.61.3.69:9932
+http://remote.jackye.site:8000/rtp/239.61.3.69:9932
