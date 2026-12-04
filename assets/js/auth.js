@@ -283,7 +283,7 @@
 
     // 带时间戳绕过 Pages 的 CDN 缓存：否则刚开通/刚撤销都可能读到旧状态
     var metaUrl =
-      "data/users/" + tokenOf(mySid) + "/meta.json?_=" + Date.now();
+      (window.MCAST_ORIGIN || "") + "/mcast/static/tv/data/users/" + tokenOf(mySid) + "/meta.json?_=" + Date.now();
     return fetch(metaUrl, { cache: "no-store" })
       .then(function (res) {
         // 服务端明确回 404：这个赞助码从来没被开通 → 不能继续当会员
