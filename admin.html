@@ -475,13 +475,15 @@
   var API = "/mcast/admin/api";
   /* _LISTTICK 带一次性票据打开源仓库/证据页，避开浏览器残留 cookie Path 不随导航发送的问题 */
   function openTicket(href) {
-    fetch(API + "/listticket?to=" + encodeURIComponent(href), { credentials: "same-origin" })
+    var origin = window.MCAST_ORIGIN || "";
+    var path = href.indexOf(origin) === 0 ? href.slice(origin.length) : href;
+    fetch(API + "/listticket?to=" + encodeURIComponent(path), { credentials: "same-origin" })
       .then(function (r) { return r.json(); })
       .then(function (d) {
-        if (d && d.ok && d.k) { location.href = (window.MCAST_ORIGIN || "") + href + "?k=" + encodeURIComponent(d.k); }
-        else { location.href = (window.MCAST_ORIGIN || "") + href; }
+        if (d && d.ok && d.k) { location.href = origin + path + "?k=" + encodeURIComponent(d.k); }
+        else { location.href = origin + path; }
       })
-      .catch(function () { location.href = href; });
+      .catch(function () { location.href = origin + path; });
     return false;
   }
   window.openTicket = openTicket;
