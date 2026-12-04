@@ -1,4 +1,4 @@
-/* 地区频道页：公开浏览各地区频道名与订阅文件 */
+/* 地区频道页：按登录账号的地区权限展示频道地址与订阅 */
 (function () {
   "use strict";
 
@@ -124,8 +124,8 @@
       " 台中转服务器</span>";
 
     el.side.innerHTML =
-      '<span class="ts-side-tip">公开频道列表</span>' +
-      '<a class="btn btn-primary" href="account.html">订阅中心</a>';
+      '<span class="ts-side-tip">喜欢就支持一下</span>' +
+      '<a class="btn btn-primary" href="account.html">' + THUMB + '开通会员</a>';
   }
 
   function renderChips() {
@@ -148,11 +148,11 @@
 
     el.chips.innerHTML = html;
     el.regionSub.textContent =
-      "全部 " + state.regions.length + " 个地区，频道名免费浏览";
+      "全部 " + state.regions.length + " 个地区，开通后统一解锁";
   }
 
   function renderSubscribe() {
-    // 订阅引导卡已隐藏；公开订阅文件直接通过 data/public/ 获取
+    // 页面不再有订阅引导卡；订阅地址只在会员中心发放
     state.subPath = "";
     if (el.subSec) el.subSec.hidden = true;
   }
@@ -205,7 +205,7 @@
 
     state.regionKey = key;
 
-    // 公开目录里只有名字和条数；完整订阅文件在 data/public/ 下
+    // 公开目录里只有名字和条数；地址由会员自己的 urls/<地区>.json 提供
     state.channels = (state.pub.channels || [])
       .filter(function (ch) {
         return ch.regions && ch.regions[key];
@@ -277,8 +277,7 @@
   function boot() {
     state.user = window.IVAUTH.user();
     var params = new URLSearchParams(location.search);
-    el.acctLink.innerHTML = "<span>订阅中心</span>";
-    el.acctLink.href = "account.html";
+    el.acctLink.innerHTML = THUMB + "<span>会员中心</span>";
 
     // 公开目录：含地区与频道统计
     fetch("data/public/channels.json", { cache: "no-cache" })

@@ -95,21 +95,24 @@
     '<path d="M12 13.6c-4.1 0-7.4 2.2-7.4 4.9v1.7h14.8v-1.7c0-2.7-3.3-4.9-7.4-4.9Z"/>' +
     "</svg>";
 
-  /* ---------------------------------------------------------- 站点信息条 */
+  /* ---------------------------------------------------------- 会员状态条 */
 
   function renderAccount() {
-    el.navAcct.innerHTML = THUMB + "<span>订阅中心</span>";
+    var u = state.user;
+    if (!u) return;
+
+    el.navAcct.innerHTML = THUMB + "<span>会员中心</span>";
     el.navAcct.href = "account.html";
 
     el.cta.innerHTML =
       '<div class="cta-row">' +
       '<div class="cta-text">' +
-      "<h2>" + THUMB + "频道与订阅</h2>" +
-      "<p>全国各地区频道列表免费浏览，M3U 订阅地址公开获取，" +
-      "适配 PotPlayer / VLC / TiviMate / APTV 等主流播放器。</p>" +
+      "<h2>" + THUMB + "开通会员</h2>" +
+      "<p>频道与 M3U 订阅在线查看，付费订阅稳定省心。" +  // _NOPAYFREE
+      "选择套餐 → 付款 → 自动开通，订阅链接立刻可用。</p>" +
       "</div>" +
       '<div class="cta-acts">' +
-      '<a class="btn btn-primary btn-lg" href="account.html">' + THUMB + "查看订阅地址</a>" +
+      '<a class="btn btn-primary btn-lg" href="account.html">' + THUMB + "立即开通会员</a>" +  // _RMCHAN 频道页入口已移除
       "</div>" +
       "</div>";
   }

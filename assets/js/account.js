@@ -1,4 +1,4 @@
-/* 订阅中心：公开订阅地址列表 */
+/* 会员中心：开通入口 + 付费订阅 */
 (function () {
   "use strict";
 
@@ -44,6 +44,74 @@
   function baseUrl() {
     return location.origin + location.pathname.replace(/[^/]*$/, "");
   }
+
+  /* ---------------------------------------------------------- 二维码大图 + 支付宝一键跳转 / 微信长按识别 */
+
+  // 支付宝收款码里的真实链接：点一下就能打开收钱页（微信不支持外链跳转，走长按识别）
+  var ALI_PAY_URI = "https://qr.alipay.com/fkx14447du0gjilqkkmaqdd";
+  var WX_ADD_URI = "https://u.wechat.com/MMTlOeJfgPy7VAR0ejDoTqg?s=3";  // _WXCARD 微信加好友
+  var DY_URI = "https://v.douyin.com/l-aU7jABkEs/";
+  var UA = navigator.userAgent || "";
+  var IS_MOBILE =
+    /Android|iPhone|iPad|iPod|HarmonyOS|Windows Phone|Mobile/i.test(UA) ||
+    (navigator.maxTouchPoints > 1 && /Mac/.test(UA));
+
+  // 手机直接在当前标签跳（交给系统唤起 App），桌面开新标签
+  function openExternal(url, e) {
+    if (e) e.preventDefault();
+    if (IS_MOBILE) location.href = url;
+    else window.open(url, "_blank", "noopener");
+  }
+
+  function initQrZoom() {
+    var box = document.getElementById("qrLightbox");
+    var bigImg = document.getElementById("qrBigImg");
+    var bigTip = document.getElementById("qrBigTip");
+
+    function openBig(node) {
+      if (!box || !bigImg) return;
+      bigImg.src = node.dataset.qr;
+      bigImg.alt = node.dataset.title || "二维码";
+      bigImg.classList.toggle("is-round", node.dataset.round === "1");
+      if (bigTip) bigTip.textContent = "点击任意处关闭 · 长按可保存图片";
+      box.classList.add("show");
+    }
+
+    document.addEventListener("click", function (e) {
+      // 两个开通入口
+      if (e.target.closest("#wxAdd")) {
+        openExternal(WX_ADD_URI, e);
+        return;
+      }
+      if (e.target.closest("#dyOpen")) {
+        openExternal(DY_URI, e);
+        return;
+      }
+
+      var node = e.target.closest("[data-qr]");
+      if (!node) return;
+
+      // 微信码点击 = 放大（方便长按保存/扫码）；抖音码点击 = 进主页
+      if (node.classList.contains("code-dy")) {
+        openExternal(DY_URI, e);
+        return;
+      }
+
+      openBig(node);
+    });
+
+    if (box) {
+      box.addEventListener("click", function () {
+        box.classList.remove("show");
+      });
+    }
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && box) box.classList.remove("show");
+    });
+  }
+
+  initQrZoom();
 
   /* ---------------------------------------------------------- 渲染 */
 

@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f2f3f5">
-<title>订阅中心 · IPTV直播源分发系统</title>
+<title>会员中心 · IPTV直播源分发系统</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%236366f1'/><stop offset='1' stop-color='%23ec4899'/></linearGradient></defs><rect width='100' height='100' rx='24' fill='url(%23g)'/><rect x='25' y='29' width='50' height='42' rx='8' fill='%231e1b4b'/><path d='M41 40l22 10-22 10z' fill='white'/></svg>">
 <link rel="stylesheet" href="assets/css/app.css?v=20261124M">
 <script src="assets/js/theme.js?v=20261124D"></script>
@@ -34,15 +34,77 @@
 </header>
 
 <main class="wrap narrow">
-  <!-- 公开订阅地址 -->
-  <section class="panel">
-    <div class="panel-head">
-      <h2>订阅地址</h2>
-      <span class="pill pill-ok">公开获取</span>
+
+  <!-- 会员中心 -->
+  <section class="panel donate-panel">
+    <div class="donate-head">
+      <h1 class="donate-title">会员中心 <span class="donate-thumb"><svg class="ico-thumb" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.4a4.4 4.4 0 1 1 0 8.8 4.4 4.4 0 0 1 0-8.8Z"/><path d="M12 13.6c-4.1 0-7.4 2.2-7.4 4.9v1.7h14.8v-1.7c0-2.7-3.3-4.9-7.4-4.9Z"/></svg></span></h1>
+      <p class="donate-sub">频道在线查看，<b>付费订阅</b>稳定省心。<br><b>付费订阅 ¥8 起开通；可先免费试用，试用链接只有一天时效</b>，详见下方「付费订阅」。<br>加微信可直接咨询、开通或续费。</p>
     </div>
-    <p class="upgrade-desc">下面的订阅地址可直接复制或下载，粘贴到 PotPlayer / VLC / TiviMate / APTV 的「订阅 / 远程列表」即可使用。</p>
-    <div class="sub-list" id="subList"></div>
+
+    <!-- 支付宝：点一下直接打开收钱页；抖音：扫码关注 _NOPAYFREE -->
+    <div class="donate-codes">
+      <div class="code-card">
+        <div class="code-img code-wx" data-qr="assets/img/wechat_add_qr.png?v=3" data-title="微信添加好友二维码">
+          <img src="assets/img/wechat_add_qr.png?v=3" alt="微信添加好友二维码" loading="eager">
+        </div>
+        <div class="code-title">微信</div>
+        <div class="code-tip">扫码加好友<br>微信转账</div>
+        <a class="code-pay code-pay-main" id="wxAdd" href="https://u.wechat.com/MMTlOeJfgPy7VAR0ejDoTqg?s=3" target="_blank" rel="noopener">加我微信 →</a>
+        <div class="code-hint">微信里点一下直接加</div>
+      </div>
+      <div class="code-card">
+        <div class="code-img code-dy" data-qr="assets/img/douyin_qr.png" data-round="1" data-title="抖音码">
+          <img src="assets/img/douyin_qr.png" alt="抖音码" loading="eager">
+        </div>
+        <div class="code-title">抖音关注</div>
+        <div class="code-tip">点按钮直接<br>打开抖音主页</div>
+        <a class="code-pay" id="dyOpen" href="https://v.douyin.com/l-aU7jABkEs/" target="_blank" rel="noopener">打开我的抖音 →</a>
+        <div class="code-hint">手机点一下直接跳转</div>
+      </div>
+    </div>
+
+    <p class="donate-thanks">有问题随时联系，看到会尽快回复。</p>
   </section>
+
+  <!-- 付费订阅 _PAYORDER -->
+  <section class="panel" id="payPanel">
+    <div class="panel-head">
+      <h2>付费订阅</h2>
+      <span class="pill pill-ok">支付宝扫码 · 付款后自动开通</span>
+    </div>
+    <p class="upgrade-desc">
+      填手机号 → 选套餐 → 用支付宝扫下方二维码，<b>按页面显示的精确金额付款</b>（精确到分，用于自动识别）→ 付款后 <b>几秒内自动开通</b>，订阅链接直接显示。凭手机号可随时找回。<!-- _PAYUI -->
+    </p>
+    <div style="margin:12px 0;display:flex;gap:8px;flex-wrap:wrap">  <!-- _PAYPHONE -->
+      <input id="payPhone" placeholder="输入手机号（下单必填，用于找回订单）" maxlength="11" inputmode="numeric" spellcheck="false"
+             style="flex:1;min-width:200px;padding:10px 12px;border-radius:10px;border:1px solid var(--line,#2a2a35);background:transparent;color:inherit">
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px">
+      <button class="btn" data-pay-tier="trial" type="button">免费试用</button>
+      <button class="btn" data-pay-tier="m1" type="button">¥8<br><b>1 个月</b></button>
+      <button class="btn" data-pay-tier="m3" type="button">¥20<br><b>3 个月</b></button>
+      <button class="btn" data-pay-tier="m6" type="button">¥40<br><b>6 个月</b></button>
+      <button class="btn" data-pay-tier="m12" type="button">¥80<br><b>12 个月</b></button>
+    </div>
+    <p style="font-size:12.5px;color:var(--text-3);margin:8px 0 0">免费试用链接只有一天时效，到期自动失效；同一手机号每天可领一次。</p>
+    <div id="payBox" hidden style="margin-top:14px;border:1px solid var(--line,#2a2a35);border-radius:12px;padding:14px">
+      <div id="payBoxBody"></div>
+    </div>
+    <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">
+      <input id="payOrderId" placeholder="输入订单号查询 / 领取订阅" spellcheck="false"
+             style="flex:1;min-width:200px;padding:10px 12px;border-radius:10px;border:1px solid var(--line,#2a2a35);background:transparent;color:inherit">
+      <button class="btn" id="payQueryBtn" type="button">查询订单</button>
+    </div>
+    <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">  <!-- _PAYPHONE 忘记订单号用手机号找回 -->
+      <input id="payPhoneQ" placeholder="忘记订单号？输入手机号找回订单和订阅" maxlength="11" inputmode="numeric" spellcheck="false"
+             style="flex:1;min-width:200px;padding:10px 12px;border-radius:10px;border:1px solid var(--line,#2a2a35);background:transparent;color:inherit">
+      <button class="btn" id="payPhoneBtn" type="button">手机号查询</button>
+    </div>
+    <div id="payResult" style="margin-top:10px"></div>
+  </section>
+
+
 </main>
 
 <footer class="foot">
@@ -53,6 +115,11 @@
   </div>
 </footer>
 
+<div class="qr-lightbox" id="qrLightbox">
+  <img id="qrBigImg" src="" alt="二维码">
+  <div class="qr-lightbox-tip" id="qrBigTip">点击任意处关闭</div>
+</div>
+
 <div class="toast" id="toast"></div>
 
 <script src="assets/js/auth.js?v=20261124D"></script>
@@ -60,6 +127,237 @@
 <script src="assets/js/account.js?v=20261124F"></script>
 <script src="assets/js/hit.js?v=20261124D" defer></script>
 
+<script>
+/* 付费订阅交互 _PAYORDER */
+(function () {
+  function post(p, data) {
+    return fetch("/mcast/pay/" + p, { method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(data || {}) }).then(function (r) { return r.json(); });
+  }
+  function esc(x) { return String(x == null ? "" : x).replace(/[<>&"]/g, function (c) {
+    return { "<": "&lt;", ">": "&gt;", "&": "&amp;", '"': "&quot;" }[c]; }); }
+  function copyTxt(t, btn) {  // _PAYCOPY
+    function ok() { if (btn) { var o = btn.textContent; btn.textContent = "已复制 ✓"; setTimeout(function () { btn.textContent = o; }, 1500); } }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(t).then(ok, function () { fb(); });
+    } else fb();
+    function fb() {
+      var ta = document.createElement("textarea");
+      ta.value = t; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); ok(); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+  }
+  function showLinks(d) {
+    var base = location.origin;
+    var u1 = base + (d.url || ("/mcast/sub/" + d.token + ".m3u"));
+    return '<p style="margin:6px 0"><b>订阅已开通</b> · 有效期至 ' + esc(d.expire) + '</p>' +
+      '<div style="word-break:break-all;font-size:13px;line-height:1.9">' +
+      '订阅链接：<code>' + esc(u1) + '</code> <button class="btn btn-sm" data-paycopy="' + esc(u1) + '" type="button">复制</button></div>' +
+      '<div style="margin-top:10px"><a class="btn btn-sm" target="_blank" rel="noopener" href="/mcast/dev?t=' + esc(d.token) + '">设备管理（2 台上限）</a>' +
+      '<span style="font-size:12px;color:var(--text-3);margin-left:8px">换设备播不了时在这里解绑</span></div>' +
+      '<p style="font-size:12.5px;color:var(--text-3)">粘贴到播放器的「订阅 / 远程列表」即可；请截图保存本页。</p>';
+  }
+  // _PAYRESUME 手机号回填 + 待支付订单自动恢复
+  (function () {
+    try {
+      var _p = localStorage.getItem("mcast_phone");
+      var _pi = document.getElementById("payPhone");
+      if (_p && _pi && !_pi.value) _pi.value = _p;
+    } catch (e) {}
+    var raw = null;
+    try { raw = JSON.parse(localStorage.getItem("mcast_pay") || "null"); } catch (e) { raw = null; }
+    if (!raw || !raw.oid) return;
+    var bx = document.getElementById("payBox"), bd = document.getElementById("payBoxBody");
+    if (!bx || !bd) return;
+    var stopped = false;
+    function showPaid(st) {
+      try { localStorage.removeItem("mcast_pay"); } catch (e) {}
+      bx.hidden = false;
+      bd.innerHTML = "<p><b>✅ 已收到付款，订阅自动开通</b></p>" + showLinks(st);
+    }
+    function poll(n) {
+      if (stopped) return;
+      fetch("/mcast/pay/qr_check?id=" + encodeURIComponent(raw.oid), { cache: "no-store" })
+        .then(function (r) { return r.json(); })
+        .then(function (st) {
+          if (st.status === "paid") { showPaid(st); return; }
+          if (st.status === "expired" || st.status === "rejected") {
+            stopped = true;
+            try { localStorage.removeItem("mcast_pay"); } catch (e) {}
+            var m = document.getElementById("payPollMsg");
+            if (m) m.innerHTML = '<span style="color:#f59e0b">这笔订单已结束，请重新选择套餐</span>';
+            return;
+          }
+          if (n < 150) setTimeout(function () { poll(n + 1); }, 5000);
+        }).catch(function () { if (n < 150) setTimeout(function () { poll(n + 1); }, 8000); });
+    }
+    fetch("/mcast/pay/qr_check?id=" + encodeURIComponent(raw.oid), { cache: "no-store" })
+      .then(function (r) { return r.json(); })
+      .then(function (st) {
+        if (st.status === "paid") { showPaid(st); return; }
+        bx.hidden = false;
+        bd.innerHTML = '<p><b>你有一笔待完成的订单</b> · 订单号 <code>' + raw.oid + '</code></p>' +
+          '<p style="font-size:13px;color:#f59e0b">金额 ¥' + Number(raw.amt || 0).toFixed(2) + '，付款后会自动开通。</p>' +
+          '<p id="payPollMsg" style="font-size:13px;color:var(--text-3)">正在自动检测到账…</p>' +
+          '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">' +
+          '<button class="btn btn-sm" id="payResumeCheck" type="button">我已付款，立即刷新</button>' +
+          '<button class="btn btn-sm" id="payResumeDrop" type="button">放弃这笔，重新下单</button></div>' +
+          '<p style="font-size:12.5px;color:var(--text-3);margin-top:8px">想用别的手机号买，直接点下方套餐即可；这笔不付款 10 分钟后自动关闭。</p>';
+        var _chk = document.getElementById("payResumeCheck");
+        if (_chk) _chk.addEventListener("click", function () {
+          var m = document.getElementById("payPollMsg");
+          if (m) m.textContent = "正在查询…";
+          poll(0);
+        });
+        var _drp = document.getElementById("payResumeDrop");
+        if (_drp) _drp.addEventListener("click", function () {
+          stopped = true;
+          try { localStorage.removeItem("mcast_pay"); } catch (e) {}
+          bx.hidden = true;
+          bd.innerHTML = "";
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+        if (st.status !== "expired" && st.status !== "rejected") poll(0);
+      }).catch(function () {});
+  })();
 
+  document.querySelectorAll("[data-pay-tier]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var tier = b.getAttribute("data-pay-tier");
+      var box = document.getElementById("payBox");
+      var body = document.getElementById("payBoxBody");
+      var _ph = (document.getElementById("payPhone").value || "").trim();  // _PAYPHONE
+      try { localStorage.setItem("mcast_phone", _ph); } catch (e) {}
+      if (!/^1\d{10}$/.test(_ph)) { body.innerHTML = '<p style="color:#f59e0b">请先在上方填写正确的 11 位手机号（凭手机号可找回订单和订阅）</p>'; box.hidden = false; return; }
+      post(tier === "trial" ? "order_create" : "qr_create", { tier: tier, phone: _ph }).then(function (d) {
+        if (!d.ok) { body.innerHTML = '<p style="color:#f59e0b">' + esc(d.msg || "创建失败，请稍后再试") + '</p>'; box.hidden = false; return; }
+        if (d.mode === "qr") {
+          body.innerHTML =
+            '<p><b>套餐：' + esc(d.label) + '</b> · 订单号 <code>' + esc(d.order_id) + '</code> ' +
+            '<button class="btn btn-sm" data-paycopy="' + esc(d.order_id) + '" type="button">复制订单号</button></p>' +
+            '<div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin:12px 0">' +
+            '<div style="flex:1;min-width:200px">' +
+            '<p style="font-size:15px;margin:0 0 8px">用支付宝扫码，付款 <b style="font-size:25px;color:#e11d48">¥' + esc(d.amount) + '</b></p>' +
+            '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">' +
+            (d.pay_url ? '<a class="btn btn-primary btn-sm" href="' + esc(d.pay_url) + '" target="_blank" rel="noopener" style="text-decoration:none">打开支付宝付款 →</a>' : '') +
+            '<button class="btn btn-sm" data-paycopy="' + esc(d.amount) + '" type="button">复制金额</button></div>' +
+            '<p style="font-size:12.5px;color:var(--text-3);margin:6px 0 0">跳转后在支付宝里输入金额 <b>¥' + Number(d.amount).toFixed(2) + '</b>（可先点「复制金额」再粘贴）</p>' +
+            (d.mon === false ? '<p style="font-size:12.5px;color:#f59e0b;margin:6px 0 0">⚠️ 自动到账检测暂时离线，付款后若 2 分钟没出链接，请加微信找作者手动开通，钱不会丢。</p>' : '') +
+            (Number(d.amount) === Number(d.base)
+              ? ''
+              : '<p style="color:#f59e0b;font-size:13px;line-height:1.75;margin:10px 0 6px">本次应付 <b>¥' + Number(d.amount).toFixed(2) + '</b>（整数金额已被其他未完成订单占用），请按此金额精确付款。</p>') +
+            '<p id="payPollMsg" style="font-size:13px;color:var(--text-3)">正在自动检测到账…</p>' +
+            '</div>' +
+            '<img src="' + esc(d.qr) + '" alt="支付宝收款码" style="width:150px;height:150px;border-radius:12px;background:#fff;padding:8px;box-sizing:border-box;object-fit:contain">' +
+            '</div>' +
+            '<p style="font-size:12.5px;color:var(--text-3)">付款后本页会自动开通并显示订阅链接，请勿关闭页面（10 分钟内有效）。</p>';
+          var _oid = d.order_id, _n = 0;
+          try { localStorage.setItem("mcast_pay", JSON.stringify({ oid: _oid, amt: d.amount })); } catch (e) {}
+          var pollQr = function () {
+            fetch("/mcast/pay/qr_check?id=" + encodeURIComponent(_oid), { cache: "no-store" })
+              .then(function (r) { return r.json(); })
+              .then(function (st) {
+                if (st.status === "paid") {
+                  try { localStorage.removeItem("mcast_pay"); } catch (e) {}
+                  body.innerHTML = "<p><b>✅ 已收到付款，订阅自动开通</b></p>" + showLinks(st);
+                  return;
+                }
+                if (st.status === "expired") {
+                  var m = document.getElementById("payPollMsg");
+                  if (m) m.innerHTML = '<span style="color:#f59e0b">订单已超时，请重新选择套餐下单</span>';
+                  return;
+                }
+                _n++;
+                if (_n < 170) setTimeout(pollQr, 4000);
+              })
+              .catch(function () { _n++; if (_n < 170) setTimeout(pollQr, 6000); });
+          };
+          setTimeout(pollQr, 2500);
+        } else if (d.mode === "trial") {
+          body.innerHTML = "<p><b>✅ 免费试用已开通，链接只有一天时效</b></p>" + showLinks(d);
+        } else {
+          body.innerHTML =
+            '<p><b>套餐：' + esc(d.label) + ' · ¥' + d.amount + '</b></p>' +
+            '<p>订单号：<code style="font-size:15px">' + esc(d.order_id) + '</code> ' +
+            '<button class="btn btn-sm" id="payCopyOid" type="button">复制订单号</button></p>' +
+            '<p style="font-size:13.5px;line-height:1.9">第 1 步：点下面按钮打开支付宝付款，金额 <b>¥' + d.amount + '</b>，转账留言里<b>备注订单号</b>。<br>' +
+            '第 2 步：付完点「我已付款」提交订单，<b>管理员核对到账后开通</b>，届时用订单号在下方查询领取订阅。</p>' +
+            '<a class="btn code-pay-main" href="' + esc(d.pay_url) + '" target="_blank" rel="noopener" style="display:inline-block;margin:4px 0">打开支付宝付款 ¥' + d.amount + ' →</a> ' +
+            '<button class="btn" id="payDoneBtn" type="button">我已付款，提交订单</button>' +
+            '<p id="payDoneMsg" style="font-size:12.5px;color:var(--text-3);margin-top:6px"></p>';
+          document.getElementById("payCopyOid").addEventListener("click", function () {
+            if (navigator.clipboard) navigator.clipboard.writeText(d.order_id);
+            this.textContent = "已复制";
+          });
+          document.getElementById("payDoneBtn").addEventListener("click", function () {  // _PAYREVIEW 人工审核
+            document.getElementById("payDoneMsg").textContent =
+              "已提交 ✅ 管理员核对到账后开通，届时用订单号「" + d.order_id + "」在下方查询领取订阅链接。";
+            try { localStorage.setItem("pay_order_" + d.order_id, d.label); } catch (e) {}
+          });
+        }
+        box.hidden = false;
+        box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }).catch(function () {
+        body.innerHTML = "<p>网络错误，请稍后再试</p>";
+        box.hidden = false;
+      });
+    });
+  });
+  document.addEventListener("click", function (e) {  // _PAYCOPY
+    var b = e.target.closest("[data-paycopy]");
+    if (b) copyTxt(b.getAttribute("data-paycopy"), b);
+  });
+  var qb = document.getElementById("payQueryBtn");
+  if (qb) qb.addEventListener("click", function () {
+    var id = (document.getElementById("payOrderId").value || "").trim();
+    var out = document.getElementById("payResult");
+    if (!id) { out.innerHTML = '<p style="color:#f59e0b">请输入订单号</p>'; return; }
+    fetch("/mcast/pay/order_query?id=" + encodeURIComponent(id)).then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (!d.ok) { out.innerHTML = '<p style="color:#f59e0b">订单不存在，请核对订单号</p>'; return; }
+        if (d.status === "paid") { out.innerHTML = showLinks(d); }
+        else if (d.status === "pending") {
+          out.innerHTML = '<p>订单 <code>' + esc(d.id) + '</code>（' + esc(d.label) + ' ¥' + d.amount + '）已提交，<b>等待管理员确认</b>。付款留言请备注订单号。</p>';
+        } else {
+          out.innerHTML = '<p style="color:#9ca3af">订单已被拒绝，如有疑问请联系管理员。</p>';
+        }
+      }).catch(function () { out.innerHTML = '<p style="color:#f59e0b">网络错误</p>'; });
+  });
+  // _PAYPHONE 手机号找回订单
+  var pb = document.getElementById("payPhoneBtn");
+  if (pb) pb.addEventListener("click", function () {
+    var ph = (document.getElementById("payPhoneQ").value || "").trim();
+    var out = document.getElementById("payResult");
+    if (!/^1\d{10}$/.test(ph)) { out.innerHTML = '<p style="color:#f59e0b">请输入正确的 11 位手机号</p>'; return; }
+    out.innerHTML = '<p style="color:var(--text-3)">正在查找…</p>';
+    fetch("/mcast/pay/order_byphone?phone=" + ph).then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (!d.ok || !(d.orders || []).length) {
+          out.innerHTML = '<p style="color:#f59e0b">该手机号没有订单记录。请确认下单时填的手机号一致，或联系管理员。</p>';
+          return;
+        }
+        var parts = ['<p><b>找回 ' + d.orders.length + ' 笔订单</b>（手机号 ' + esc(d.phone) + '）</p>'];
+        d.orders.forEach(function (o) {
+          if (o.status === "paid") {
+            parts.push('<div style="border:1px solid var(--line,#2a2a35);border-radius:10px;padding:10px;margin:8px 0">' +
+              '<p style="margin:0 0 6px"><b>' + esc(o.label) + '</b> ¥' + o.amount + ' · 订单号 <code>' + esc(o.id) + '</code> · 下单 ' + esc(o.created || "") + '</p>' +
+              showLinks(o) + '</div>');
+          } else if (o.status === "pending") {
+            parts.push('<div style="border:1px solid var(--line,#2a2a35);border-radius:10px;padding:10px;margin:8px 0">' +
+              '<p style="margin:0"><b>' + esc(o.label) + '</b> ¥' + o.amount + ' · 订单号 <code>' + esc(o.id) + '</code> · 下单 ' + esc(o.created) + '<br>' +
+              '<span style="color:#f59e0b">待管理员确认，付款留言备注此订单号</span></p></div>');
+          } else {
+            parts.push('<div style="border:1px solid var(--line,#2a2a35);border-radius:10px;padding:10px;margin:8px 0">' +
+              '<p style="margin:0;color:#9ca3af">' + esc(o.label) + ' ¥' + o.amount + ' · 订单号 <code>' + esc(o.id) + '</code> · 已拒绝</p></div>');
+          }
+        });
+        out.innerHTML = parts.join("");
+      }).catch(function () { out.innerHTML = '<p style="color:#f59e0b">网络错误</p>'; });
+  });
+})();
+</script>
 </body>
 </html>
