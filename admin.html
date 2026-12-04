@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07080c">
+<title>后台管理 · IPTV直播源分发系统</title>
+<link rel="stylesheet" href="assets/css/app.css?v=20261124K">
+<style>
+  /* 后台表格：铺满屏幕宽度、压缩列间距，保证「状态 / 操作」列始终可见 */
+  .wrap, .admin-main { max-width: 100%; padding-left: 18px; padding-right: 18px; }
+  .admin-table-wrap { overflow-x: auto; }
+  .admin-table { width: 100%; min-width: 0; table-layout: auto; }
+  .admin-table th, .admin-table td { padding: 8px 6px; font-size: 12.5px; white-space: nowrap; }
+  .admin-table th:first-child, .admin-table td:first-child { padding-left: 12px; }
+  .admin-table th:last-child, .admin-table td:last-child { padding-right: 12px; }
+  .admin-table .tok { font-size: 11.5px; }
+  .admin-table input[type="date"] { width: 132px; padding: 4px 7px; font-size: 12px; }
+  .admin-table .btn.btn-sm { padding: 3px 8px; font-size: 12px; }
+  .admin-table .pill { font-size: 11px; padding: 1px 7px; }
+  .admin-toolbar input { min-width: 200px; flex: 0 1 260px; }
+  @media (max-width: 720px) {
+    .admin-table th:nth-child(2), .admin-table td:nth-child(2) { display: none; }
+  }
+
+
+
+  /* _DATEBOX 日期框暗色化
+     原生 input[type=date] 不继承页面配色，深色下会渲染成白底白框，
+     跟整页深色完全不搭；color-scheme 同时管住日历弹层与图标颜色 */
+  input[type="date"].date-in,
+  #addExpire {
+    color-scheme: dark;
+    background: var(--input-bg, #0a0a0d);
+    border: 1px solid var(--border-strong, rgba(255,255,255,.16));
+    border-radius: 8px;
+    color: var(--text, #eef0f6);
+    font-family: inherit;
+    padding: 4px 8px;
+    line-height: 1.4;
+    outline: none;
+    transition: border-color .15s, background .15s;
+  }
+  input[type="date"].date-in:hover,
+  #addExpire:hover { border-color: rgba(255,255,255,.3); }
+  input[type="date"].date-in:focus,
+  #addExpire:focus {
+    border-color: rgba(139,92,246,.72);
+    background: var(--input-focus, #0c0c10);
+  }
+  /* 日历小图标：暗底上默认是深灰，几乎看不见，提亮一点 */
+  input[type="date"]::-webkit-calendar-picker-indicator {
+    opacity: .55; cursor: pointer; transition: opacity .15s;
+  }
+  input[type="date"]:hover::-webkit-calendar-picker-indicator,
+  input[type="date"]:focus::-webkit-calendar-picker-indicator { opacity: .9; }
+  input[type="date"]::-webkit-datetime-edit { padding: 0; }
+  input[type="date"]::-webkit-datetime-edit-fields-wrapper { padding: 0; }
+  input[type="date"]::-webkit-datetime-edit-text,
+  input[type="date"]::-webkit-datetime-edit-month-field,
+  input[type="date"]::-webkit-datetime-edit-day-field,
+  input[type="date"]::-webkit-datetime-edit-year-field { color: var(--text, #eef0f6); }
+
+  /* 浅色主题下走回原生浅色，别把白底又搞成黑底 */
+  [data-theme="light"] input[type="date"].date-in,
+  [data-theme="light"] #addExpire {
+    color-scheme: light;
+    background: #fff;
+    color: #16181d;
+    border-color: rgba(0,0,0,.14);
+  }
+  [data-theme="light"] input[type="date"]::-webkit-datetime-edit-text,
+  [data-theme="light"] input[type="date"]::-webkit-datetime-edit-month-field,
+  [data-theme="light"] input[type="date"]::-webkit-datetime-edit-day-field,
+  [data-theme="light"] input[type="date"]::-webkit-datetime-edit-year-field { color: #16181d; }
+
+  /* _SUBMENU 订阅链接菜单（m3u / txt × 复制 / 下载） */
+  .sub-menu{position:fixed;z-index:1200;min-width:252px;padding:6px;border-radius:14px;
+    background:#151a24;border:1px solid rgba(255,255,255,.12);
+    box-shadow:0 18px 44px rgba(0,0,0,.55);animation:subIn .12s ease-out}
+  @keyframes subIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+  .sub-menu[hidden]{display:none}
+  .sm-who{padding:7px 10px 8px;font-size:12px;color:#8b93a7;border-bottom:1px solid rgba(255,255,255,.08);
+    margin-bottom:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .sm-item{display:flex;align-items:center;gap:9px;width:100%;padding:9px 10px;border:0;border-radius:9px;
+    background:transparent;color:#e9edf5;font-size:13px;text-align:left;cursor:pointer;font-family:inherit}
+  .sm-item span{white-space:nowrap}
+  .sm-item:hover{background:rgba(255,255,255,.07)}
+  .sm-item b{flex:0 0 auto;font-size:11px;font-weight:700;letter-spacing:.4px;padding:3px 6px;border-radius:6px;
+    background:rgba(120,140,255,.18);color:#9fb0ff}
+  .sm-item b.t{background:rgba(90,200,150,.16);color:#6fd6a6}
+  .sm-item i{margin-left:auto;padding-left:10px;font-style:normal;color:#697285;font-size:11px;white-space:nowrap}
+  .sm-sep{height:1px;background:rgba(255,255,255,.08);margin:5px 6px}
+  .sm-item:hover i{color:#8b93a7}
+  @media (max-width:760px){
+    .sub-menu{min-width:0;width:calc(100vw - 24px);left:12px !important;right:12px}
+  }
+  /* _MEMBER 会员表 */
+  .mb-sub{display:block;font-style:normal;color:#8b93a7;font-size:11px;margin-top:1px}
+  .mb-mut{color:#8b93a7}
+  .mb-red{color:#e05c5c}
+  .mb-ops .btn+.btn{margin-left:4px}
+  @media (max-width:760px){
+    .admin-table.mbr{display:block;width:100%}
+    .admin-table.mbr thead{display:none}
+    .admin-table.mbr tbody,.admin-table.mbr tr{display:block;width:100%}
+    .admin-table.mbr tr{border:1px solid rgba(255,255,255,.1);border-radius:12px;margin:0 0 10px;padding:10px 12px;background:rgba(255,255,255,.035)}
+    .admin-table.mbr td{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:5px 0;border:0;white-space:normal;font-size:12.5px;text-align:right}
+    .admin-table.mbr td::before{content:attr(data-l);color:#8b93a7;font-size:12px;flex:0 0 auto;text-align:left}
+    .admin-table.mbr td:first-child{display:block;text-align:left;border-bottom:1px solid rgba(255,255,255,.08);padding-bottom:7px;margin-bottom:4px}
+    .admin-table.mbr td:first-child::before{display:none}
+    .admin-table.mbr td:last-child{display:block;text-align:left;padding-top:8px;border-top:1px solid rgba(255,255,255,.08);margin-top:4px}
+    .admin-table.mbr td:last-child::before{display:none}
+    .admin-table.mbr .mb-ops{display:flex;flex-wrap:wrap;gap:6px}
+    .admin-table.mbr input[type=date]{width:auto;max-width:130px}
+  }
+  /* _MEMBER2 卡片细化 */
+  .mb-btns{display:inline-flex;gap:6px}
+  @media (max-width:760px){
+    .admin-table.mbr tr{border:1px solid var(--border-strong, rgba(125,125,125,.28));background:var(--surface, rgba(125,125,125,.06));padding:9px 12px}
+    .admin-table.mbr td{padding:3px 0;line-height:1.5}
+    .admin-table.mbr td:first-child{padding-bottom:6px;margin-bottom:2px}
+    .admin-table.mbr td:last-child{padding-top:7px}
+    .admin-table.mbr td[data-l="到期日"] input{max-width:134px;min-width:114px}
+    .admin-table.mbr td[data-l="订阅"]{justify-content:space-between}
+  }
+  /* _MBCARD 手机端会员卡片压缩：8 行并为 5 行 */
+  @media (max-width:760px){
+    .admin-table.mbr tr{
+      display:grid;grid-template-columns:1fr auto;
+      grid-template-areas:"n s" "e l" "p a" "b b" "o o";
+      column-gap:10px;row-gap:1px;padding:9px 12px 8px;
+    }
+    .admin-table.mbr td{display:flex;align-items:center;justify-content:flex-start;gap:6px;padding:1px 0;border:0;min-width:0;line-height:1.45}
+    .admin-table.mbr td::before{font-size:11.5px;color:#8b93a7;flex:0 0 auto;line-height:1.45}
+    .admin-table.mbr td:nth-child(1){grid-area:n;display:block;padding:0 0 5px;margin:0;border:0}
+    .admin-table.mbr td:nth-child(1)::before{display:none}
+    .admin-table.mbr td:nth-child(1) b{font-size:14.5px;line-height:1.3}
+    .admin-table.mbr td:nth-child(1) .mb-sub{display:inline;margin:0 0 0 6px}
+    .admin-table.mbr td:nth-child(5){grid-area:s;justify-content:flex-end;padding-bottom:5px}
+    .admin-table.mbr td:nth-child(5)::before{display:none}
+    .admin-table.mbr td:nth-child(3){grid-area:e;white-space:nowrap}
+    .admin-table.mbr td:nth-child(4){grid-area:l;justify-content:flex-end;white-space:nowrap}
+    .admin-table.mbr td:nth-child(2){grid-area:p;min-width:0}
+    .admin-table.mbr td:nth-child(2) .mb-sub{display:inline;margin-left:6px}
+    .admin-table.mbr td:nth-child(7){grid-area:a;justify-content:flex-end}
+    .admin-table.mbr td:nth-child(6){grid-area:b;padding:5px 0 0}
+    .admin-table.mbr td:nth-child(6)::before{display:none}
+    .admin-table.mbr td:nth-child(8){grid-area:o;display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-start;padding:7px 0 0;margin-top:5px;border-top:1px solid var(--border,rgba(125,125,125,.16))}
+    .admin-table.mbr td:nth-child(8)::before{display:none}
+    .admin-table.mbr td[data-l="到期日"] input{max-width:112px;height:30px}
+    .admin-table.mbr td[data-l="订阅"]{justify-content:flex-start}
+  }
+  /* _MBCARD2 手机端压缩：按 data-l 定位（不依赖列序），设备并入订阅行，操作按钮强制单行 */
+  .mb-dev{display:none}
+  .mb-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:#5b6478;margin-right:5px;vertical-align:1px}
+  @media (max-width:760px){
+    .admin-table.mbr tr{
+      display:grid;
+      grid-template-columns:minmax(0,1fr) auto auto;
+      grid-template-areas:"n n s" "e e l" "p b b" "o o o";
+      column-gap:8px;row-gap:0;
+      padding:7px 10px 6px;border-radius:10px;margin-bottom:7px;
+      box-sizing:border-box;max-width:100%;width:100%;
+    }
+    .admin-table.mbr td{min-width:0;padding:0;line-height:1.4}
+
+    .admin-table.mbr td[data-l="手机号"]{grid-area:n;display:block;padding:0 0 2px!important;margin:0!important;border:0!important}
+    .admin-table.mbr td[data-l="手机号"]::before{display:none}
+    .admin-table.mbr td[data-l="手机号"] b{font-size:14px;line-height:1.25}
+    .admin-table.mbr td[data-l="手机号"] .mb-sub{font-size:11px;margin:0 0 0 5px;line-height:1.2}
+
+    .admin-table.mbr td[data-l="状态"]{grid-area:s;justify-content:flex-end;padding:0 0 2px!important}
+    .admin-table.mbr td[data-l="状态"]::before{display:none}
+    .admin-table.mbr td[data-l="状态"] .pill{padding:0 7px;font-size:10.5px;line-height:1.7}
+
+    .admin-table.mbr td[data-l="到期日"]{grid-area:e;gap:5px}
+    .admin-table.mbr td[data-l="到期日"]::before{font-size:11px;color:#8b93a7}
+    .admin-table.mbr td[data-l="到期日"] input{max-width:100px;height:24px;font-size:11.5px;padding:0 3px;border-radius:6px}
+
+    .admin-table.mbr td[data-l="剩余"]{grid-area:l;justify-content:flex-end;white-space:nowrap;font-size:11.5px}
+
+    .admin-table.mbr td[data-l="套餐"]{grid-area:p;font-size:11.5px;gap:4px;
+      white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .admin-table.mbr td[data-l="套餐"]::before{font-size:11px;color:#8b93a7}
+    .admin-table.mbr td[data-l="套餐"] .mb-sub{display:inline;font-size:11px;margin:0;overflow:hidden;text-overflow:ellipsis}
+
+    .admin-table.mbr td[data-l="累计"]{display:none!important}
+
+    .admin-table.mbr td[data-l="订阅"]{grid-area:b;padding:4px 0 0!important;justify-content:flex-end;flex-wrap:nowrap}
+    .admin-table.mbr td[data-l="订阅"]::before{display:none}
+    .admin-table.mbr td[data-l="订阅"] .btn{padding:2px 8px;font-size:11px;line-height:1.7;border-radius:7px}
+    .admin-table.mbr .mb-dev{display:inline-flex;align-items:center;padding:2px 7px;font-size:11px;margin-left:5px;
+      color:inherit;line-height:1.7;background:rgba(125,125,125,.10);
+      border:1px solid rgba(125,125,125,.22);border-radius:7px}
+
+    .admin-table.mbr td[data-l="设备"]{display:none!important}
+
+    .admin-table.mbr td[data-l="操作"]{
+      grid-area:o;display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));
+      gap:4px;padding:4px 0 0!important;margin-top:4px;
+      border-top:1px solid rgba(125,125,125,.14);
+    }
+    .admin-table.mbr td[data-l="操作"]::before{display:none}
+    .admin-table.mbr td[data-l="操作"] .btn{
+      min-width:0;padding:2px 0;font-size:10.5px;line-height:1.75;text-align:center;
+      white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-radius:7px;
+    }
+  }
+  /* _GRPUI 分组列表 */
+  .grp-list{max-height:46vh;overflow:auto;margin:0 0 12px;border:1px solid var(--border-strong, rgba(125,125,125,.2));border-radius:10px;padding:2px 12px}
+  .grp-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--border, rgba(125,125,125,.14));cursor:pointer}
+  .grp-item:last-child{border-bottom:0}
+  .grp-n{font-size:13px}
+  .grp-n i{display:block;font-style:normal;font-size:11px;color:#8b93a7;margin-top:1px}
+  .grp-item input{width:20px;height:20px;accent-color:var(--accent, #7c5cff);flex:0 0 auto}
+  /* _TOPFIT 窄屏顶栏压缩，避免按钮溢出屏幕 */
+  @media (max-width: 560px){
+    .topbar .wrap{gap:10px}
+    .brand{gap:7px}
+    .brand-mark{width:28px;height:28px;border-radius:8px}
+    .brand-text b{font-size:13.5px;line-height:1.2}
+    .brand-text i{display:none}
+    .top-actions{gap:6px}
+    .top-actions .btn{padding:0 9px;font-size:12.5px;height:32px}
+    .theme-toggle{width:32px;height:32px}
+  }
+  /* _TOPFIT2 超窄屏只留图标，保证四个按钮不溢出 */
+  @media (max-width: 400px){  /* _TOPFIT3 提高特异性盖过 app.css */
+    .topbar .brand-text{display:none}
+    .top-actions .btn{padding:0 8px;font-size:12px}
+  }
+
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 18v3"/></svg>
+      </span>
+      <span class="brand-text">
+        <b>IPTV直播源分发系统</b>
+        <i>后台管理</i>
+      </span>
+    </a>
+    <div class="top-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换主题"></button>
+      <a class="btn" href="index.html">回首页</a>
+      <a class="btn" href="/mcast/list" onclick="return openTicket(this.href)">源仓库</a>
+      <a class="btn" href="/mcast/evidence" onclick="return openTicket(this.href)">验流证据</a>
+      <button class="btn" id="logoutBtn" type="button" hidden>退出</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap admin-main">
+
+  <!-- 登录 -->
+  <section class="panel admin-login" id="loginPanel">
+    <div class="panel-head">
+      <h2>管理员登录</h2>
+      <span class="pill pill-warn">仅站长使用</span>
+    </div>
+    <p class="admin-tip">
+      登录后可查看订阅人数与状态、修改会员到期时间、删除用户。
+      改动保存后约 1 分钟生效。
+    </p>
+    <label class="admin-field">
+      <span>管理员账号</span>
+      <input type="text" id="userInput" value="admin" autocomplete="username" spellcheck="false">
+    </label>
+    <label class="admin-field">
+      <span>密码</span>
+      <input type="password" id="passInput" placeholder="请输入密码" autocomplete="current-password">
+    </label>
+    <label class="admin-check">
+      <input type="checkbox" id="rememberChk" checked>
+      <span>在本机记住登录状态</span>
+    </label>
+    <button class="btn btn-primary btn-block btn-lg" id="loginBtn" type="button">登录后台</button>
+    <p class="admin-tip admin-tip-sm" id="loginMsg">
+      首次「保存」时会让你填一次管理密钥，用来取得写入权限，只存在本机，不会上传。
+    </p>
+  </section>
+
+  <!-- 后台主体 -->
+  <div id="dash" hidden>
+    <div class="admin-stats" id="adminStats"></div>
+
+    <!-- 访问统计 -->
+    <section class="panel visit-panel">
+      <div class="panel-head">
+        <h2>访问统计</h2>
+        <span class="hint" id="visitHint">正在读取…</span>
+        <span class="admin-grow"></span>
+        <button class="btn btn-sm" id="visitReload" type="button">刷新</button>
+      </div>
+
+      <div class="visit-cards" id="visitCards">
+        <div class="visit-card"><b>—</b><span>累计访客</span></div>
+        <div class="visit-card"><b>—</b><span>总访问量</span></div>
+        <div class="visit-card"><b>—</b><span>今日访客</span></div>
+        <div class="visit-card"><b>—</b><span>今日访问</span></div>
+      </div>
+
+      <div class="visit-chart-head">
+        <span>最近 7 天访问量</span>
+        <span class="visit-chart-max" id="visitChartMax"></span>
+      </div>
+      <div class="visit-chart" id="visitChart"></div>
+
+      <p class="visit-note">
+        统计覆盖首页、地区页、酒店源页、会员中心页，后台本身不计入；
+        总访问量记在服务端并每天存档进仓库，换设备、清缓存、重装浏览器都不会清零；同一浏览器只算一位访客，按北京时间自然日切换。
+      </p>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>付费订单</h2>
+        <span class="hint" id="ordHint">核对支付宝到账后点「通过开通」</span>
+        <button class="btn btn-sm" id="ordReload" type="button">刷新</button>
+        <span class="hint" style="font-size:11px;opacity:.55">v1124</span>
+      </div>
+      <div id="ordList" style="display:grid;gap:10px"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>收款监控</h2>
+        <span class="hint" id="pmHint">检测中…</span>
+        <button class="btn btn-sm" id="pmReload" type="button">刷新</button>
+      </div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start">
+        <div style="text-align:center">
+        </div>
+        <div style="flex:1;min-width:220px">
+          <p id="pmStatus" style="margin:0 0 8px">—</p>
+          <p id="pmGaps" class="hint" style="margin:0 0 8px;font-size:12.5px"></p>
+          <p class="hint" style="font-size:12.5px;line-height:1.9">
+            配置文本：<code id="pmCfg">—</code>
+            <button class="btn btn-sm" id="pmCopy" type="button">复制</button><br>
+            手机装 App 后点「扫码配置」扫左边二维码，或点「手动配置」粘贴上面的文本。<!-- _PAYMONITOR -->
+          </p>
+          <div id="pmHits" style="margin-top:8px;font-size:13px"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>会员管理</h2>
+        <span class="hint" id="saveHint">改动后点右侧「保存并发布」</span>
+      </div>
+
+      <div class="admin-toolbar">
+        <input type="text" id="searchInput" placeholder="搜索手机号 / 标识 / Token" spellcheck="false">
+        <button class="btn btn-sm" id="addBtn" type="button">+ 新增用户</button>
+        <button class="btn btn-sm" id="reloadBtn" type="button">重新读取</button>
+        <button class="btn btn-sm" id="onlyPaidBtn" type="button" style="white-space:nowrap">只看付费：开</button>
+        <span class="admin-grow"></span>
+        <button class="btn btn-primary btn-sm" id="saveBtn" type="button" disabled>保存并发布</button>
+      </div>
+
+      <div class="admin-table-wrap">
+        <table class="admin-table mbr">
+          <thead>
+            <tr>
+              <th>手机号 / 标识</th>
+              <th>套餐</th>
+              <th>到期日</th>
+              <th>剩余</th>
+              <th>状态</th>
+              <th>订阅链接</th>
+              <th>累计</th>
+              <th>设备</th>
+              <th class="ta-right">操作</th>
+            </tr>
+          </thead>
+          <tbody id="userBody">
+            <tr><td colspan="9" class="empty-inline">正在读取…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>说明</h2>
+      </div>
+      <ul class="admin-note">
+        <li>保存后会自动重建订阅，<b>约 1 分钟</b>生效，用户刷新页面即可看到新状态。</li>
+        <li><b>改到期日</b>：直接改日期框，或点「+30 天 / +90 天」在原到期日上顺延。</li>
+        <li><b>停用</b>：把到期日改成昨天，订阅立刻变空；想恢复就重新设日期或点 +30 天。</li>
+        <li><b>删除</b>：用户从订阅名单移除，他的专属链接会被删除，变成 404。</li>
+        <li><b>到期</b>：文件不会被删除，而是改写成空列表，播放器刷新后就是 0 个频道。</li>
+        <li><b>新增用户</b>：标识随便填（中文、昵称、手机尾号都行），不填会自动生成一个；到期日可以直接选任意日期，或点「+7/+30/+90/+1 年」快捷按钮。</li>
+        <li>不再需要用户提供 12 位赞助码，加进来就能用；标识只是后台自己认人的名字。</li>
+      </ul>
+    </section>
+  </div>
+
+</main>
+
+<!-- _GRPUI 订阅分组弹窗 -->
+<div class="admin-modal" id="grpModal" hidden>
+  <div class="admin-modal-box">
+    <h3>订阅分组 · <span id="grpWho"></span></h3>
+    <p class="am-tip">关掉的分组不会出现在这个会员的订阅里；全部关掉等于订阅为空。</p>
+    <div class="am-quick">
+      <button class="btn btn-sm" type="button" id="grpAll">全开</button>
+      <button class="btn btn-sm" type="button" id="grpNone">全关</button>
+    </div>
+    <div id="grpHint" class="am-tip"></div>
+    <div class="grp-list" id="grpList"></div>
+    <div class="am-acts">
+      <button class="btn" type="button" id="grpCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="grpSave">保存</button>
+    </div>
+  </div>
+</div>
+
+<!-- 新增用户弹窗 -->
+<div class="admin-modal" id="addModal" hidden>
+  <div class="admin-modal-box">
+    <h3>新增订阅用户</h3>
+    <label class="am-field">
+      <span>用户标识 / 备注</span>
+      <input type="text" id="addName" placeholder="随便填，如：张三、老同学、VIP001（留空自动生成）" maxlength="24" spellcheck="false">
+    </label>
+    <label class="am-field">
+      <span>到期日（可任意设置）</span>
+      <input type="date" id="addExpire">
+    </label>
+    <div class="am-quick">
+      <button class="btn btn-sm" type="button" data-quick="7">+7 天</button>
+      <button class="btn btn-sm" type="button" data-quick="30">+30 天</button>
+      <button class="btn btn-sm" type="button" data-quick="90">+90 天</button>
+      <button class="btn btn-sm" type="button" data-quick="365">+1 年</button>
+      <button class="btn btn-sm" type="button" data-quick="3650">+10 年</button>
+    </div>
+    <p class="am-tip" id="addTip">日期可以改到任意一天；到期后订阅会自动变成 0 个频道。</p>
+    <div class="am-acts">
+      <button class="btn btn-primary" id="addOk" type="button">确定添加</button>
+      <button class="btn" id="addCancel" type="button">取消</button>
+    </div>
+  </div>
+</div>
+
+<!-- _SUBMENU 订阅链接菜单 -->
+<div class="sub-menu" id="subMenu" hidden>
+  <div class="sm-who" id="subWho"></div>
+  <button class="sm-item" type="button" data-fmt="m3u" data-act="copy"><b>M3U</b><span>复制订阅链接</span><i>台标+EPG</i></button>
+  <button class="sm-item" type="button" data-fmt="txt" data-act="copy"><b class="t">TXT</b><span>复制订阅链接</span><i>频道名+地址</i></button>
+  <div class="sm-sep"></div>
+  <button class="sm-item" type="button" data-fmt="m3u" data-act="down"><b>M3U</b><span>下载订阅文件</span><i>保存到本地</i></button>
+  <button class="sm-item" type="button" data-fmt="txt" data-act="down"><b class="t">TXT</b><span>下载订阅文件</span><i>保存到本地</i></button>
+</div>
+
+<div class="toast" id="toast"></div>
+
+
+<script src="assets/js/theme.js?v=20261124G"></script>
+<script>
+(function () {
+  "use strict";
+  var API = "/mcast/admin/api";
+  /* _LISTTICK 带一次性票据打开源仓库/证据页，避开浏览器残留 cookie Path 不随导航发送的问题 */
+  function openTicket(href) {
+    fetch(API + "/listticket?to=" + encodeURIComponent(href), { credentials: "same-origin" })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (d && d.ok && d.k) { location.href = href + "?k=" + encodeURIComponent(d.k); }
+        else { location.href = href; }
+      })
+      .catch(function () { location.href = href; });
+    return false;
+  }
+  window.openTicket = openTicket;
+  var state = { users: [], orders: [], stats: {}, dirty: false, filter: "" };  /* _MEMBER */
+
+  function el(id) { return document.getElementById(id); }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+  function toast(m) {
+    var t = el("toast"); if (!t) return; t.textContent = m; t.classList.add("show");
+    clearTimeout(t._t); t._t = setTimeout(function () { t.classList.remove("show"); }, 2200);
+  }
+  // _DAYFIX 剩余天数按“日历日”算：到期日 - 今天（试用 1 天就显示 1 天，不再向上取整成 2 天）
+  function days(exp) {
+    if (!exp) return -9999;
+    var t = new Date(exp + "T00:00:00");
+    var n = new Date(); n.setHours(0, 0, 0, 0);
+    return Math.round((t - n) / 86400000);
+  }
+  function newToken() {
+    var s = "abcdefghijklmnopqrstuvwxyz0123456789", o = "";
+    for (var i = 0; i < 12; i++) o += s[Math.floor(Math.random() * s.length)];
+    return o;
+  }
+
+  /* 登录 */
+  el("loginBtn").addEventListener("click", function () {
+    var pw = el("passInput").value;
+    fetch(API + "/login", { method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({ password: pw }) }).then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (!d.ok) { el("loginMsg").textContent = d.error || "密码错误"; return; }
+        el("loginMsg").textContent = "";
+        // _LISTNEXT 从源仓库被踢回登录页时，登录成功后直接回到目标页
+        var _nx = new URLSearchParams(location.search).get("next");
+        if (_nx && _nx.indexOf("/mcast/") === 0) { location.href = _nx; return; }
+        showDash();
+      }).catch(function () { el("loginMsg").textContent = "网络错误"; });
+  });
+  // _LOGOUT 退出：先让服务端作废会话，再清掉本地 cookie 并重载；任何异常都强制回到登录页
+  el("logoutBtn").addEventListener("click", function () {
+    var done = false;
+    function fin() {
+      if (done) return;
+      done = true;
+      try { document.cookie = "mcadmin=; Path=/; Max-Age=0; SameSite=Lax"; } catch (e) {}
+      location.replace(location.pathname + "?t=" + Date.now());
+    }
+    try {
+      fetch(API + "/logout", { method: "POST", credentials: "same-origin" }).then(fin, fin);
+    } catch (e) { fin(); }
+    setTimeout(fin, 1500);   // 兜底：接口无响应也退出
+  });
+
+  function showDash() {  /* _DASHRELOAD 登录后补拉各面板 */
+    el("loginPanel").hidden = true;
+    el("dash").hidden = false;
+    el("logoutBtn").hidden = false;
+    load();
+    try { loadVisits(); } catch (e) {}
+    try { loadOrders(); } catch (e) {}
+    try { loadPayMonitor(); } catch (e) {}
+  }
+
+  function load() {
+    return fetch(API + "/users", { cache: "no-store" }).then(function (r) {
+      if (r.status === 401) { el("loginPanel").hidden = false; el("dash").hidden = true; return null; }
+      return r.json();
+    }).then(function (d) {
+      if (!d || !d.ok) return null;
+      el("logoutBtn").hidden = false;
+      state.users = d.users || [];
+      state.stats = d.stats || {};
+      state.dirty = false;
+      return fetch(API + "/orders", { cache: "no-store" }).then(function (r2) { return r2.json(); })
+        .then(function (o) { state.orders = (o && o.orders) || []; })
+        .catch(function () { state.orders = []; });
+    }).then(function () { renderStats(state.stats); render(); });
+  }
+
+  var MBVIEW = null;  // _PAIDONLY 列表当前展示范围内的统计
+  function renderStats(s) {
+    s = s || {};
+    var income = (state.orders || []).reduce(function (a, o) {
+      return a + (o.status === "paid" ? Number(o.amount_f || o.amount || 0) : 0);
+    }, 0);
+    var _t = MBVIEW ? MBVIEW.total : state.users.length;
+    var _a = MBVIEW ? MBVIEW.active : (s.active || 0);
+    var _e = MBVIEW ? MBVIEW.expired : (s.expired || 0);
+    el("adminStats").innerHTML =
+      card(_t, "会员总数") +
+      card(_a, "有效") +
+      card(_e, "已到期") +
+      card("¥" + (income % 1 ? income.toFixed(2) : income), "累计收款");
+    function card(v, t) { return '<div class="admin-stat"><b>' + v + "</b><span>" + t + "</span></div>"; }
+  }
+
+  /* _MEMBER 会员视图 */
+  var MB = { byP: {}, byT: {} };
+  function buildAgg() {
+    MB = { byP: {}, byT: {} };
+    (state.orders || []).forEach(function (o) {
+      if (o.status !== "paid") return;
+      if (o.phone) (MB.byP[o.phone] = MB.byP[o.phone] || []).push(o);
+      if (o.token) (MB.byT[o.token] = MB.byT[o.token] || []).push(o);
+    });
+  }
+  function info(u) {
+    // _TRIALFIX 先按 token 精确对齐；试用号没有订单，不能再去按手机号聚合付费单
+    var isTrial = /^试用/.test(u.name || "");
+    var list = (u.token && MB.byT[u.token]) || [];
+    if (!list.length && !isTrial && u.phone) list = MB.byP[u.phone] || [];
+    var amt = 0, last = null;
+    list.forEach(function (o) {
+      amt += Number(o.amount_f || o.amount || 0);
+      if (!last || String(o.created) > String(last.created)) last = o;
+    });
+    if (!list.length && isTrial) return { label: "免费试用", amount: 0, n: 0 };
+    return { label: last ? (last.label || "") : "", amount: amt, n: list.length };
+  }
+  function render() {
+    buildAgg();
+    var q = (state.filter || "").toLowerCase();
+    var onlyPaid = (state.onlyPaid !== false);  // _PAIDONLY 默认只列付过费的会员
+    var rows = state.users.filter(function (u) {
+      var inf = info(u);
+      if (onlyPaid && !inf.n && !u.manual) return false;  // 手动新增的号保留可见
+      var blob = ((u.name || "") + " " + (u.phone || "") + " " + (u.token || "") + " " + inf.label).toLowerCase();
+      return !q || blob.indexOf(q) >= 0;
+    });
+    var _act = 0;
+    rows.forEach(function (u) { if (days(u.expire) >= 0) _act++; });
+    MBVIEW = { total: rows.length, active: _act, expired: rows.length - _act };
+    renderStats(state.stats);
+    if (!rows.length) {
+      el("userBody").innerHTML = '<tr><td colspan="9" class="empty-inline">' +
+        (onlyPaid ? '当前没有付费会员；点上方「只看付费：开」可切到全部（含试用号）' : '没有匹配的会员，点「+ 新增用户」') + '</td></tr>';
+      el("saveBtn").disabled = !state.dirty;
+      return;
+    }
+    el("userBody").innerHTML = rows.map(function (u) {
+      var i = state.users.indexOf(u), d = days(u.expire), ok = d >= 0, inf = info(u);
+      return '<tr>' +
+        '<td data-l="手机号"><b>' + esc(u.phone || u.name || "-") + "</b>" +
+          (u.phone && u.name ? '<i class="mb-sub">' + esc(u.name) + "</i>" : "") + "</td>" +
+        '<td data-l="套餐">' + (inf.label ? esc(inf.label) : '<span class="mb-mut">手动</span>') +
+          (Array.isArray(u.groups) ? '<span class="mb-sub">' + (u.groups.length ? (u.groups.length + ' 个分组') : '<span class="mb-red">分组全关</span>') + '</span>' : '') + "</td>" +
+        '<td data-l="到期日"><input type="date" class="date-in" data-i="' + i + '" value="' + esc(u.expire || "") + '"></td>' +
+        '<td data-l="剩余">' + (ok ? (d === 0 ? "今天到期" : d + " 天") : '<span class="mb-red">已到期</span>') + "</td>" +
+        '<td data-l="状态"><span class="pill ' + (ok ? "pill-ok" : "pill-err") + '">' + (ok ? "有效" : "到期") + "</span></td>" +
+        '<td data-l="订阅"><span class="mb-btns">' +
+          '<button class="btn btn-sm" data-sub="' + i + '" title="复制链接 / 下载 m3u、txt">订阅 ▾</button>' +
+          (u.token ? '<a class="btn btn-sm mb-dev" target="_blank" rel="noopener" title="查看在线设备 / 解绑" href="/mcast/dev?t=' + encodeURIComponent(u.token) + '">' +
+            '<i class="mb-dot" style="background:' + ((u.dev_used || 0) > 0 ? '#31d07a' : '#5b6478') + '"></i>' +
+            (u.dev_used || 0) + "/" + (u.dev_limit || 2) + '</a>' : '') +
+          '</span></td>' +
+        '<td data-l="累计">' + (inf.amount ? "¥" + (inf.amount % 1 ? inf.amount.toFixed(2) : inf.amount) : '<span class="mb-mut">—</span>') + "</td>" +
+        '<td data-l="设备" class="mb-dev-col">' + (u.token
+          ? '<a class="btn btn-sm" target="_blank" rel="noopener" title="查看在线设备 / 解绑" href="/mcast/dev?t=' + encodeURIComponent(u.token) + '">' +
+            (u.dev_used || 0) + "/" + (u.dev_limit || 2) + '</a>'
+          : '<span class="mb-mut">—</span>') + "</td>" +
+        '<td data-l="操作" class="ta-right mb-ops">' +
+          '<button class="btn btn-sm" data-grp="' + i + '">分组</button>' +
+          '<button class="btn btn-sm" data-add30="' + i + '">+30天</button>' +
+          '<button class="btn btn-sm" data-add90="' + i + '">+90天</button>' +
+          '<button class="btn btn-sm" data-stop="' + i + '">停用</button>' +
+          '<button class="btn btn-sm" data-del="' + i + '">删除</button>' +
+        "</td></tr>";
+    }).join("");
+
+    el("userBody").querySelectorAll("[data-grp]").forEach(function (b) {
+      b.onclick = function () { openGrp(state.users[+b.dataset.grp]); };
+    });
+    el("userBody").querySelectorAll("[data-add30]").forEach(function (b) {
+      b.onclick = function () {
+        var u = state.users[+b.dataset.add30];
+        var base = u.expire && days(u.expire) >= 0 ? new Date(u.expire + "T00:00:00") : new Date();
+        base.setDate(base.getDate() + 30);
+        u.expire = base.toISOString().slice(0, 10);
+        state.dirty = true; render(); save(false);
+      };
+    });
+    el("userBody").querySelectorAll("[data-add90]").forEach(function (b) {
+      b.onclick = function () {
+        var u = state.users[+b.dataset.add90];
+        var base = u.expire && days(u.expire) >= 0 ? new Date(u.expire + "T00:00:00") : new Date();
+        base.setDate(base.getDate() + 90);
+        u.expire = base.toISOString().slice(0, 10);
+        state.dirty = true; render(); save(false);
+      };
+    });
+    el("userBody").querySelectorAll("[data-stop]").forEach(function (b) {
+      // _DEL2STEP 停用同样不用弹窗，点两次生效
+      b.onclick = function () {
+        if (b.getAttribute("data-armed") !== "1") {
+          b.setAttribute("data-armed", "1");
+          b.textContent = "再点一次";
+          setTimeout(function () { b.removeAttribute("data-armed"); b.textContent = "停用"; }, 4000);
+          return;
+        }
+        b.removeAttribute("data-armed");
+        var u = state.users[+b.dataset.stop];
+        var d = new Date(); d.setDate(d.getDate() - 1);
+        u.expire = d.toISOString().slice(0, 10);
+        state.dirty = true; render(); save(false);
+      };
+    });
+    el("userBody").querySelectorAll("[data-del]").forEach(function (b) {
+      // _DEL2STEP 不用 confirm 弹窗（浏览器会拦），改成点两次确认
+      b.onclick = function () {
+        if (b.getAttribute("data-armed") !== "1") {
+          b.setAttribute("data-armed", "1");
+          b.textContent = "再点一次";
+          setTimeout(function () { b.removeAttribute("data-armed"); b.textContent = "删除"; }, 4000);
+          return;
+        }
+        b.removeAttribute("data-armed");
+        var u = state.users[+b.dataset.del];
+        if (!u || !u.token) { toast("这个会员没有 token，删不掉"); return; }
+        fetch(API + "/user_del", { method: "POST", headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({ token: u.token }) })
+          .then(function (r) { return r.json(); })
+          .then(function (d) {
+            if (d && d.ok && d.removed > 0) toast("已删除，链接立即失效");
+            else if (d && d.ok) toast("没找到这个会员，可能已经删过了");
+            else toast("删除失败，请刷新后重试");
+            load();
+          })
+          .catch(function () { toast("删除失败，请检查网络"); });
+      };
+    });
+    /* _SUBMENU 订阅链接：m3u / txt 两种格式，可复制可下载 */
+    el("userBody").querySelectorAll("[data-sub]").forEach(function (b) {
+      b.onclick = function (ev) {
+        ev.stopPropagation();
+        var u = state.users[+b.dataset.sub];
+        if (!u || !u.token) { toast("这个会员没有 token"); return; }
+        subUser = u;
+        var m = el("subMenu");
+        el("subWho").textContent = (u.phone || u.name || u.token) +
+          (u.expire ? " · " + u.expire + " 到期" : "");
+        m.hidden = false; m.style.visibility = "hidden";
+        var r = b.getBoundingClientRect(), w = m.offsetWidth, h = m.offsetHeight;
+        var left = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), innerWidth - w - 8);
+        var top = r.bottom + 8;
+        if (top + h > innerHeight - 8) top = Math.max(8, r.top - h - 8);
+        m.style.left = left + "px"; m.style.top = top + "px";
+        m.style.visibility = "";
+      };
+    });
+    el("userBody").querySelectorAll(".date-in").forEach(function (inp) {
+      inp.onchange = function () {
+        state.users[+inp.dataset.i].expire = inp.value;
+        state.dirty = true; render(); save(false);
+      };
+    });
+    el("saveBtn").disabled = !state.dirty;
+  }
+
+  el("searchInput") && el("searchInput").addEventListener("input", function (e) {
+    state.filter = e.target.value; render();
+  });
+  /* _GRPUI 分组开关 */
+  var grpUser = null;
+  function openGrp(u) {
+    grpUser = u;
+    el("grpWho").textContent = u.phone || u.name || u.token;
+    el("grpModal").hidden = false;
+    el("grpList").innerHTML = '<div class="am-tip">加载分组…</div>';
+    el("grpHint").textContent = "";
+    fetch(API + "/groups", { cache: "no-store" }).then(function (r) { return r.json(); })
+      .then(function (d) { state.groupList = (d && d.groups) || []; renderGrpList(); })
+      .catch(function () { el("grpList").innerHTML = '<div class="am-tip">分组读取失败，点取消重试</div>'; });
+  }
+  function renderGrpList() {
+    var u = grpUser, lst = state.groupList || [];
+    if (!u) return;
+    if (!lst.length) { el("grpList").innerHTML = '<div class="am-tip">没有可用分组</div>'; return; }
+    var cur = Array.isArray(u.groups) ? u.groups : null;
+    el("grpList").innerHTML = lst.map(function (g) {
+      var on = cur === null || cur.indexOf(g.name) >= 0;
+      return '<label class="grp-item"><span class="grp-n">' + esc(g.name) +
+        '<i>' + g.count + ' 个频道</i></span>' +
+        '<input type="checkbox" class="grp-ck" value="' + esc(g.name) + '"' + (on ? " checked" : "") + '></label>';
+    }).join("");
+    el("grpList").querySelectorAll(".grp-ck").forEach(function (c) { c.onchange = grpHint; });
+    grpHint();
+  }
+  function grpHint() {
+    var all = el("grpList").querySelectorAll(".grp-ck");
+    var n = el("grpList").querySelectorAll(".grp-ck:checked").length;
+    el("grpHint").textContent = n === all.length ? "全部开启（默认）" :
+      (n === 0 ? "全部关闭，该会员订阅将为空" : "已开启 " + n + " / " + all.length + " 个分组");
+  }
+  el("grpAll").addEventListener("click", function () {
+    el("grpList").querySelectorAll(".grp-ck").forEach(function (c) { c.checked = true; }); grpHint();
+  });
+  el("grpNone").addEventListener("click", function () {
+    el("grpList").querySelectorAll(".grp-ck").forEach(function (c) { c.checked = false; }); grpHint();
+  });
+  el("grpCancel").addEventListener("click", function () { el("grpModal").hidden = true; });
+  el("grpSave").addEventListener("click", function () {
+    var u = grpUser; if (!u) return;
+    var all = el("grpList").querySelectorAll(".grp-ck"), sel = [];
+    all.forEach(function (c) { if (c.checked) sel.push(c.value); });
+    if (sel.length === all.length) { u.groups = null; } else { u.groups = sel; }  /* _GRPSUB2 */
+    el("grpModal").hidden = true;
+    state.dirty = true; render();
+    save(true).then(function () { toast("已保存，订阅立即生效"); });
+  });
+
+  // _SESSION 登录态失效时统一切回登录面板
+  function showLogin(msg) {
+    try {
+      el("loginPanel").hidden = false;
+      el("dash").hidden = true;
+      el("loginMsg").textContent = msg || "登录已过期，请重新登录";
+      el("passInput").focus();
+    } catch (e) {}
+  }
+
+  function save(silent) {
+    return fetch(API + "/users", { method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({ users: state.users }) })
+      .then(function (r) {
+        if (r.status === 401) { showLogin("登录已过期，请重新登录后再保存"); throw new Error("401"); }
+        return r.json();
+      })
+      .then(function (d) {
+        if (!d || !d.ok) { toast("保存失败：" + ((d && d.error) || "未知错误")); return; }
+        state.dirty = false;
+        el("saveBtn").disabled = true;
+        if (!silent) toast("已保存，订阅立即生效");
+      }).catch(function () { toast("网络错误"); });
+  }
+  el("saveBtn").addEventListener("click", function () { save(false); });
+  el("reloadBtn").addEventListener("click", load);
+
+  el("addBtn").addEventListener("click", function () {
+    el("addModal").hidden = false;
+    el("addName").value = "";
+    var d = new Date(); d.setDate(d.getDate() + 30);
+    el("addExpire").value = d.toISOString().slice(0, 10);
+    el("addName").focus();
+  });
+  el("addCancel").addEventListener("click", function () { el("addModal").hidden = true; });
+  document.querySelectorAll("[data-quick]").forEach(function (b) {
+    b.onclick = function () {
+      var d = new Date(); d.setDate(d.getDate() + (+b.dataset.quick));
+      el("addExpire").value = d.toISOString().slice(0, 10);
+    };
+  });
+  el("addOk").addEventListener("click", function () {
+    var name = el("addName").value.trim();
+    var expire = el("addExpire").value;
+    el("addOk").disabled = true;
+    fetch(API + "/user_add", { method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({ name: name, expire: expire }) })
+      .then(function (r) {
+        if (r.status === 401) { el("addModal").hidden = true; showLogin("登录已过期，请重新登录后再操作"); throw new Error("401"); }
+        return r.json();
+      })
+      .then(function (d) {
+        if (!d) return;
+        el("addOk").disabled = false;
+        if (!d.ok) { toast("新增失败：" + (d.error || "未知错误")); return; }
+        el("addModal").hidden = true;
+        toast("已新增：" + d.name + "（立即生效）");
+        load();
+      }).catch(function (e) { el("addOk").disabled = false; if (e && e.message !== "401") toast("网络错误"); });
+  });
+
+  function loadVisits() {
+    var hint = el("visitHint");
+    if (hint) hint.textContent = "正在读取…";
+    fetch(API + "/visits", { cache: "no-store" }).then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (!d.ok) { if (hint) hint.textContent = "读取失败"; return; }
+        var cards = el("visitCards");
+        if (cards) {
+          cards.innerHTML =
+            '<div class="visit-card"><b>' + (d.total_visitors || 0) + '</b><span>累计访客</span></div>' +
+            '<div class="visit-card"><b>' + (d.total_views || 0) + '</b><span>总访问量</span></div>' +
+            '<div class="visit-card"><b>' + (d.today_visitors || 0) + '</b><span>今日访客</span></div>' +
+            '<div class="visit-card"><b>' + (d.today_views || 0) + '</b><span>今日访问</span></div>';
+        }
+        var box = el("visitChart");
+        var list = d.series || [];
+        var max = Math.max.apply(null, list.map(function (x) { return x.views; }).concat([1]));
+        if (el("visitChartMax")) el("visitChartMax").textContent = "峰值 " + max + " 次";
+        if (box) {
+          box.innerHTML = list.map(function (x) {
+            var h = Math.max(4, Math.round(x.views / max * 100));
+            return '<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px">' +
+              '<div style="width:100%;max-width:42px;height:' + h + 'px;background:linear-gradient(180deg,#8b5cf6,#22d3ee);' +
+              'border-radius:6px 6px 2px 2px;opacity:.85" title="' + x.views + ' 次 / ' + x.visitors + ' 人"></div>' +
+              '<span style="font-size:11px;color:var(--text-3)">' + x.date.slice(5).replace("-", "/") + '</span></div>';
+          }).join("");
+          box.style.display = "flex";
+          box.style.alignItems = "flex-end";
+          box.style.gap = "10px";
+          box.style.height = "140px";
+        }
+        if (hint) hint.textContent = "统计截至 " + new Date().toLocaleTimeString();
+      }).catch(function () { if (hint) hint.textContent = "读取失败"; });
+  }
+  var vr = el("visitReload");
+  if (vr) vr.addEventListener("click", loadVisits);
+  loadVisits();
+
+
+  function loadOrders() {
+    var hint = el("ordHint");
+    fetch(API + "/orders", { cache: "no-store" }).then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (!d.ok) { if (hint) hint.textContent = "读取失败"; return; }
+        if (hint) hint.textContent = "待确认 " + (d.pending || 0) + " 单 · " + new Date().toLocaleTimeString();
+        var box = el("ordList");
+        if (!box) return;
+        box.innerHTML = (d.orders || []).map(function (o) {
+          var st = o.status === "pending" ? '<span style="color:#f59e0b">待确认</span>'
+                 : o.status === "waitpay" ? '<span style="color:#f59e0b">待支付（等自动到账）</span>'
+                 : o.status === "expired" ? '<span style="color:#9ca3af">已超时</span>'
+                 : o.status === "paid" ? '<span style="color:#10b981">已开通</span>'
+                 : '<span style="color:#9ca3af">已拒绝</span>';  // _PAYST
+          var act = (o.status === "pending" || o.status === "waitpay" || o.status === "expired")
+            ? '<button class="btn btn-sm" data-ok="' + o.id + '" type="button">通过开通</button> ' +
+              '<button class="btn btn-sm" data-no="' + o.id + '" type="button">拒绝</button>'
+            : (o.token ? '<code style="font-size:12px">' + o.token + '</code>（至 ' + o.expire + '）' : "");
+          var _ipx = o.ip ? ' · IP ' + o.ip : "";
+          var _pt = o.paid_at ? ' · 付款时间 ' + o.paid_at : "";  // _PAYAUTO
+          var _phn = o.phone ? ' · 手机 ' + o.phone : "";  // _PAYPHONE
+          return '<div style="border:1px solid var(--line,#2a2a35);border-radius:10px;padding:10px 12px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between">' +
+            '<div><b>' + o.label + '</b> ¥' + o.amount + ' · ' + st + '<br>' +
+            '<span style="font-size:12px;color:var(--text-3)">订单 ' + o.id + ' · ' + o.created + _phn + '</span></div>' +
+            '<div>' + act + ' <button class="btn btn-sm" data-del="' + o.id + '" type="button" style="color:#ef4444">删除</button></div></div>';
+        }).join("") || '<div style="color:var(--text-3)">暂无订单</div>';
+      }).catch(function () { if (hint) hint.textContent = "读取失败"; });
+  }
+  var _onlyPaidBtn = el("onlyPaidBtn");  // _PAIDONLY 切换是否显示试用/手动号
+  if (_onlyPaidBtn) _onlyPaidBtn.addEventListener("click", function () {
+    state.onlyPaid = !(state.onlyPaid !== false);
+    _onlyPaidBtn.textContent = state.onlyPaid ? "只看付费：开" : "只看付费：关";
+    _onlyPaidBtn.style.opacity = state.onlyPaid ? "1" : ".65";
+    render();
+  });
+
+  var _orb = el("ordReload");
+  if (_orb) _orb.addEventListener("click", loadOrders);
+  loadOrders();
+  setInterval(loadOrders, 20000);
+
+  /* _ORDDELEG 订单按钮事件委托：列表每 20 秒重绘也不会丢点击，失败有就地提示 */
+  (function () {
+    var box = el("ordList");
+    if (!box) return;
+    function note(card, msg, color) {
+      if (!card) { if (msg) toast(msg); return; }
+      var s = card.querySelector("[data-omsg]");
+      if (!s) {
+        s = document.createElement("span");
+        s.setAttribute("data-omsg", "1");
+        s.style.cssText = "font-size:12px;margin-left:8px";
+        card.appendChild(s);
+      }
+      s.style.color = color || "var(--text-3)";
+      s.textContent = msg || "";
+    }
+    function call(url, id, b, card, okMsg) {
+      if (b.getAttribute("data-busy") === "1") return;
+      b.setAttribute("data-busy", "1");
+      var old = b.textContent;
+      b.textContent = "处理中…";
+      note(card, "", "");
+      fetch(API + url, { method: "POST", headers: { "Content-Type": "application/json" },
+                         body: JSON.stringify({ id: id }) })
+        .then(function (r) {
+          if (r.status === 401) {
+            el("loginPanel").hidden = false; el("dash").hidden = true;
+            el("loginMsg").textContent = "登录已过期，请重新登录后再操作";
+            throw new Error("401");
+          }
+          return r.json();
+        })
+        .then(function (d2) {
+          b.removeAttribute("data-busy");
+          if (!d2 || !d2.ok) {
+            b.textContent = old;
+            note(card, "失败：" + ((d2 && d2.error) || "未知错误"), "#ef4444");
+            return;
+          }
+          note(card, okMsg, "#10b981");
+          setTimeout(loadOrders, 600);
+        })
+        .catch(function (e) {
+          if (String((e && e.message) || "") === "401") return;
+          b.removeAttribute("data-busy");
+          b.textContent = old;
+          note(card, "网络错误，请重试", "#ef4444");
+        });
+    }
+    box.addEventListener("click", function (ev) {
+      var t = ev.target;
+      var b = (t && t.closest) ? t.closest("button") : null;
+      if (!b || !box.contains(b)) return;
+      var card = b.closest("#ordList > div");
+      var id;
+      if ((id = b.getAttribute("data-ok"))) { call("/order_ok", id, b, card, "已开通"); return; }
+      if ((id = b.getAttribute("data-no"))) { call("/order_no", id, b, card, "已拒绝"); return; }
+      if ((id = b.getAttribute("data-del"))) {
+        if (b.getAttribute("data-armed") !== "1") {
+          b.setAttribute("data-armed", "1");
+          b.textContent = "再点一次删除";
+          setTimeout(function () { b.removeAttribute("data-armed"); b.textContent = "删除"; }, 4000);
+          return;
+        }
+        b.removeAttribute("data-armed");
+        call("/order_del", id, b, card, "已删除");
+      }
+    });
+  })();
+
+  /* _JSERR 前端脚本报错直接显示在页面顶部，方便截图反馈 */
+  (function () {
+    function show(msg) {
+      var d = document.getElementById("jsErrBar");
+      if (!d) {
+        d = document.createElement("div");
+        d.id = "jsErrBar";
+        d.style.cssText = "position:fixed;left:0;right:0;top:0;z-index:9999;background:#dc2626;color:#fff;" +
+                          "font-size:12px;padding:6px 10px;line-height:1.6";
+        document.body.appendChild(d);
+      }
+      d.textContent = "页面脚本报错：" + msg;
+    }
+    window.addEventListener("error", function (e) { show((e && e.message) || "未知错误"); });
+    window.addEventListener("unhandledrejection", function (e) {
+      show("请求异常 " + ((e.reason && e.reason.message) || ""));
+    });
+  })();
+
+
+
+  // _PAYMONITOR 收款监控
+  function loadPayMonitor() {
+    fetch(API + "/paymonitor", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) {
+      if (!d.ok) return;
+      var st = document.getElementById("pmStatus");
+      var hint = document.getElementById("pmHint");
+      if (hint) hint.textContent = d.online ? "监控端在线" : "监控端离线";
+      if (st) {
+        if (d.online) {
+          st.innerHTML = '<span style="color:#10b981">● 手机监控端在线</span> · 最后心跳 ' +
+            d.hb_time + '（' + d.hb_ago + ' 秒前）';
+        } else if (d.hb_time) {
+          st.innerHTML = '<span style="color:#ef4444">● 手机监控端离线</span> · 最后心跳 ' + d.hb_time +
+            '（' + Math.round(d.hb_ago / 60) + ' 分钟前）请检查手机是否熄屏/被杀后台';
+        } else {
+          st.innerHTML = '<span style="color:#ef4444">● 从未连接</span>：请让手机 App 扫码配置并开启监听';
+        }
+      }
+      var gapBox = document.getElementById("pmGaps");
+      if (gapBox) {
+        if (d.gaps_today > 0) {
+          var g0 = (d.gaps && d.gaps.length) ? d.gaps[0] : null;
+          gapBox.innerHTML = '<span style="color:#f59e0b">今日断线 ' + d.gaps_today + ' 次</span>' +
+            (g0 ? '，最近一次 ' + g0.time + ' 停了 ' + Math.max(1, Math.round(g0.gap / 60)) + ' 分钟' : '');
+        } else if (typeof d.gaps_total === "number") {
+          gapBox.innerHTML = '<span style="color:#10b981">今日无断线</span>';
+        }
+      }
+      var cfg = document.getElementById("pmCfg");
+      if (cfg) cfg.textContent = d.config;
+      var box = document.getElementById("pmHits");
+      if (box) {
+        box.innerHTML = '今日到账 <b>' + d.stats.today + '</b> 笔 · 累计 <b>' + d.stats.total + '</b> 笔' +
+          (d.hits.length ? d.hits.map(function (x) {
+            return '<div style="padding:5px 0;border-top:1px solid var(--line,#2a2a35)">¥' +
+              Number(x.price).toFixed(2) + ' · ' + x.time +
+              (x.used_by ? ' · <span style="color:#10b981">已自动开通</span>' : ' · <span style="color:#f59e0b">未匹配订单</span>') +
+              '</div>';
+          }).join("") : '<div class="hint" style="padding-top:6px">暂无到账记录</div>');
+      }
+    }).catch(function () {});
+  }
+  var _pmr = document.getElementById("pmReload");
+  if (_pmr) _pmr.addEventListener("click", loadPayMonitor);
+  var _pmc = document.getElementById("pmCopy");
+  if (_pmc) _pmc.addEventListener("click", function () {
+    var t = (document.getElementById("pmCfg") || {}).textContent || "";
+    var btn = this;
+    try {
+      navigator.clipboard.writeText(t);
+      btn.textContent = "已复制";
+      setTimeout(function () { btn.textContent = "复制"; }, 1500);
+    } catch (e) {}
+  });
+  loadPayMonitor();
+  setInterval(loadPayMonitor, 20000);
+
+  fetch(API + "/users", { cache: "no-store" }).then(function (r) { if (r.ok) showDash(); });
+
+  /* _SUBMENU 菜单事件：复制走剪贴板，下载走 Blob（文件名带会员标识和到期日） */
+  var subUser = null;
+  function subUrl(tok, fmt) { return location.origin + "/mcast/sub/" + tok + (fmt === "txt" ? ".txt" : ".m3u"); }
+  function copyText(t) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(t);
+    return new Promise(function (res, rej) {
+      var ta = document.createElement("textarea");
+      ta.value = t; ta.style.cssText = "position:fixed;top:-9999px;opacity:0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy") ? res() : rej(new Error("copy")); }
+      catch (e) { rej(e); }
+      document.body.removeChild(ta);
+    });
+  }
+  function subDownload(tok, fmt, u) {
+    var url = subUrl(tok, fmt);
+    fetch(url, { cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.text();
+    }).then(function (txt) {
+      var nm = String(u.phone || u.name || tok).replace(/[\\/:*?"<>|\s]+/g, "_");
+      var fn = "订阅-" + nm + (u.expire ? "-" + u.expire : "") + (fmt === "txt" ? ".txt" : ".m3u");
+      var blob = new Blob([txt], { type: fmt === "txt" ? "text/plain;charset=utf-8" : "audio/x-mpegurl;charset=utf-8" });
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob); a.download = fn;
+      document.body.appendChild(a); a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
+      toast("已下载 " + fn);
+    }).catch(function (e) {
+      toast("下载失败：" + (e && e.message ? e.message : "网络错误"));
+    });
+  }
+  document.querySelectorAll("#subMenu [data-fmt]").forEach(function (b) {
+    b.onclick = function (ev) {
+      ev.stopPropagation();
+      if (!subUser) return;
+      var fmt = b.dataset.fmt, act = b.dataset.act, u = subUser;
+      el("subMenu").hidden = true;
+      if (act === "copy") {
+        copyText(subUrl(u.token, fmt)).then(function () {
+          toast("已复制 " + fmt.toUpperCase() + " 订阅链接");
+        }).catch(function () { toast("复制失败，请手动选中链接"); });
+      } else {
+        subDownload(u.token, fmt, u);
+      }
+    };
+  });
+  document.addEventListener("click", function () {
+    var m = el("subMenu"); if (m && !m.hidden) m.hidden = true;
+  });
+  window.addEventListener("resize", function () {
+    var m = el("subMenu"); if (m && !m.hidden) m.hidden = true;
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -125,7 +125,7 @@
 
     el.side.innerHTML =
       '<span class="ts-side-tip">公开频道列表</span>' +
-      '<a class="btn btn-primary" href="data/public/all.m3u">全量订阅</a>';
+      '<a class="btn btn-primary" href="account.html">订阅中心</a>';
   }
 
   function renderChips() {
@@ -277,7 +277,8 @@
   function boot() {
     state.user = window.IVAUTH.user();
     var params = new URLSearchParams(location.search);
-    el.acctLink.innerHTML = "<span>全量订阅</span>";
+    el.acctLink.innerHTML = "<span>订阅中心</span>";
+    el.acctLink.href = "account.html";
 
     // 公开目录：含地区与频道统计
     fetch("data/public/channels.json", { cache: "no-cache" })

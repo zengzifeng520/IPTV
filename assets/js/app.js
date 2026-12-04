@@ -98,8 +98,8 @@
   /* ---------------------------------------------------------- 站点信息条 */
 
   function renderAccount() {
-    el.navAcct.innerHTML = THUMB + "<span>频道列表</span>";
-    el.navAcct.href = "region.html";
+    el.navAcct.innerHTML = THUMB + "<span>订阅中心</span>";
+    el.navAcct.href = "account.html";
 
     el.cta.innerHTML =
       '<div class="cta-row">' +
@@ -109,7 +109,7 @@
       "适配 PotPlayer / VLC / TiviMate / APTV 等主流播放器。</p>" +
       "</div>" +
       '<div class="cta-acts">' +
-      '<a class="btn btn-primary btn-lg" href="region.html">' + THUMB + "查看频道列表</a>" +
+      '<a class="btn btn-primary btn-lg" href="account.html">' + THUMB + "查看订阅地址</a>" +
       "</div>" +
       "</div>";
   }
