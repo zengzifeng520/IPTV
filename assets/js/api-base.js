@@ -14,6 +14,10 @@
   if (rawFetch) {
     window.fetch = function (input, init) {
       var url = typeof input === "string" ? input : (input && input.url) || "";
+      if (url === "data/public/channels.json") {
+        input = ORIGIN + "/mcast/api/site/channels.json";
+        url = input;
+      }
       if (url.indexOf("/mcast/") === 0) {
         init = init || {};
         if (url.indexOf("/mcast/admin/api") === 0 || url.indexOf("/mcast/pay/") === 0) {
