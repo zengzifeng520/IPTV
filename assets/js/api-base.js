@@ -6,6 +6,10 @@
   var ORIGIN = "https://39-108-79-79.sslip.io";
   window.MCAST_ORIGIN = ORIGIN;
 
+  /* 订阅地址单独用备案域名对外（接口/后台/支付仍走 ORIGIN，避免改动跨域 Cookie 行为） */
+  var SUB_ORIGIN = "https://zifengai.cn";
+  window.MCAST_SUB_ORIGIN = SUB_ORIGIN;
+
   function abs(u) {
     return typeof u === "string" && u.indexOf("/mcast/") === 0 ? ORIGIN + u : u;
   }
