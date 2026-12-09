@@ -468,7 +468,7 @@
 
 
 <script src="assets/js/theme.js?v=20261124G"></script>
-<script src="assets/js/api-base.js?v=20261205A"></script>
+<script src="assets/js/api-base.js?v=20261210A"></script>
 <script>
 (function () {
   "use strict";
@@ -1088,7 +1088,7 @@
 
   /* _SUBMENU 菜单事件：复制走剪贴板，下载走 Blob（文件名带会员标识和到期日） */
   var subUser = null;
-  function subUrl(tok, fmt) { return (window.MCAST_ORIGIN || location.origin) + "/mcast/sub/" + tok + (fmt === "txt" ? ".txt" : ".m3u"); }
+  function subUrl(tok, fmt) { return (window.MCAST_SUB_ORIGIN || window.MCAST_ORIGIN || location.origin) + "/mcast/sub/" + tok + (fmt === "txt" ? ".txt" : ".m3u"); }
   function copyText(t) {
     if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(t);
     return new Promise(function (res, rej) {
