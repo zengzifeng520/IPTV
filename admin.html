@@ -241,9 +241,12 @@
       -webkit-overflow-scrolling:touch;
       overscroll-behavior-x:contain;
       scrollbar-width:none;-ms-overflow-style:none;
-      padding:3px 1px;margin-block:-3px;
+      padding:3px 16px 3px 1px;margin-block:-3px;
       scroll-padding-inline:16px;
       scroll-snap-type:x proximity;
+      /* 右缘 16px 渐隐：提示还有按钮可滑，滑到底时渐隐落在留白上 */
+      -webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 16px),transparent 100%);
+      mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 16px),transparent 100%);
     }
     .topbar .top-actions::-webkit-scrollbar{display:none}
     .topbar .top-actions > *{flex:0 0 auto;scroll-snap-align:start}
