@@ -231,6 +231,24 @@
     .top-actions .btn{padding:0 8px;font-size:12px}
   }
 
+  /* _TOPSLIDE 窄屏顶栏按钮横向滑动：按钮排不下时在本行左右滑，不再撑宽整页 */
+  @media (max-width: 720px){
+    .topbar .wrap{min-width:0}
+    .topbar .top-actions{
+      flex:1 1 auto;min-width:0;margin-left:0;
+      flex-wrap:nowrap;
+      overflow-x:auto;overflow-y:hidden;
+      -webkit-overflow-scrolling:touch;
+      overscroll-behavior-x:contain;
+      scrollbar-width:none;-ms-overflow-style:none;
+      padding:3px 1px;margin-block:-3px;
+      scroll-padding-inline:16px;
+      scroll-snap-type:x proximity;
+    }
+    .topbar .top-actions::-webkit-scrollbar{display:none}
+    .topbar .top-actions > *{flex:0 0 auto;scroll-snap-align:start}
+  }
+
 </style>
 </head>
 <body>
